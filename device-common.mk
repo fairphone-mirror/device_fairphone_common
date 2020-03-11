@@ -381,6 +381,11 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += \
     persist.vendor.dpm.feature=11 \
     ro.telephony.sim_slots.count=2
 
+
+PRODUCT_SYSTEM_EXT_PROPERTIES += \
+    telephony.active_modems.max_count=2
+
+
 # Allow users to retain eSIM profiles after factory reset of user data
 PRODUCT_PRODUCT_PROPERTIES += \
     masterclear.allow_retain_esim_profiles_after_fdr=true
