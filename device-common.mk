@@ -234,6 +234,11 @@ PRODUCT_COPY_FILES += \
     $(COMMON_PATH)/configs/public.libraries.system_ext-qti.txt:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/public.libraries-qti.txt
 
 
+# Set support one-handed mode
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.support_one_handed_mode=true
+
+
 # AOSP Packages
 PRODUCT_PACKAGES += \
     DeskClock \
