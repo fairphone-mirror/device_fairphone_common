@@ -38,6 +38,10 @@ PRODUCT_BUILD_USERDATA_IMAGE := false
 PRODUCT_BUILD_VENDOR_IMAGE := false
 
 
+# VNDK support
+PRODUCT_EXTRA_VNDK_VERSIONS := 30
+
+
 # AB configurations
 ENABLE_AB := true # Enable AB partitions by default
 ENABLE_VIRTUAL_AB := true # Enable virtual AB configs by default
