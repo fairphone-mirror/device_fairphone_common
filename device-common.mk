@@ -33,6 +33,9 @@ PRODUCT_MANUFACTURER := Fairphone
 TARGET_BOARD_PLATFORM := qssi
 
 
+RELAX_USES_LIBRARY_CHECK := true
+
+
 # Build only specific images
 PRODUCT_BUILD_BOOT_IMAGE := false
 PRODUCT_BUILD_ODM_IMAGE := false
