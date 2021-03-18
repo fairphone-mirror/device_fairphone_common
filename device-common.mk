@@ -96,6 +96,10 @@ PRODUCT_BUILD_SUPER_PARTITION := false
 TARGET_SKIP_OTA_PACKAGE := true
 
 
+# Skip VINTF checks for kernel configs since we do not have kernel source
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+
+
 # APN
 PRODUCT_COPY_FILES += \
     $(COMMON_PATH)/apns-conf.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/apns-conf.xml
