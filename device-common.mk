@@ -132,6 +132,10 @@ PRODUCT_PACKAGES += \
     libcurl
 
 
+# DebugFS
+PRODUCT_SET_DEBUGFS_RESTRICTIONS := true
+
+
 # e2fsck
 PRODUCT_PACKAGES += \
     e2fsck
