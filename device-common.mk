@@ -317,6 +317,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_BOOT_JARS += \
     telephony-ext
 
+# Allow users to retain eSIM profiles after factory reset of user data
+PRODUCT_PRODUCT_PROPERTIES += \
+    masterclear.allow_retain_esim_profiles_after_fdr=true
+
 
 # tflite
 PRODUCT_PACKAGES += \
