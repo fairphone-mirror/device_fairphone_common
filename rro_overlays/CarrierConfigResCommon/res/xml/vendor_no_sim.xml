@@ -3,4 +3,14 @@
      filtering rules are the same as those in carrier_config*.xml files. This
      file is read after any SIM card is removed or moves to non loaded state.
 -->
-<carrier_config_list />
+
+<carrier_config_list>
+    <carrier_config>
+        <boolean name="allow_emergency_numbers_in_call_log_bool" value="false"/>
+        <string name="time_format">24</string>
+        <boolean name="bluetooth_default_on" value="true"/>
+
+        <!-- default turn off Cell Broadcast -->
+        <boolean name="sms_cell_broadcast_enabled" value="false" />
+    </carrier_config>
+</carrier_config_list>
