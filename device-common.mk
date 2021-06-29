@@ -145,6 +145,10 @@ PRODUCT_COPY_FILES += \
     vendor/fairphone/media/bootanimation/bootanimation.zip:$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation.zip
 
 
+# Blur on app launch
+PRODUCT_SYSTEM_PROPERTIES += ro.launcher.blur.appLaunch=0
+
+
 # Charger
 PRODUCT_PACKAGES += \
     charger_res_images
