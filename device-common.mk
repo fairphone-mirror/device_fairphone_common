@@ -88,6 +88,12 @@ PRODUCT_COPY_FILES += \
 include $(COMMON_PATH)/audio_properties.mk
 
 
+# Automation/ATS
+PRODUCT_PACKAGES += \
+    automation_setup \
+    automation_adb_setup
+
+
 # Skip boot jars check
 SKIP_BOOT_JARS_CHECK := true
 
