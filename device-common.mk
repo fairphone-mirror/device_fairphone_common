@@ -210,6 +210,11 @@ PRODUCT_PACKAGES += \
     ims_ext_common.xml
 
 
+# IORAP
+PRODUCT_SYSTEM_PROPERTIES += \
+    persist.device_config.runtime_native_boot.iorap_perfetto_enable=true
+
+
 # Iproute
 PRODUCT_PACKAGES += \
     libiprouteutil
