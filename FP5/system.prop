@@ -1,3 +1,6 @@
 #
 # system.prop for FP5
 #
+
+# System props for BT
+bluetooth.device.default_name=Fairphone 5 5G

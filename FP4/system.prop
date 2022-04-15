@@ -2,5 +2,8 @@
 # system.prop for FP4
 #
 
+# System props for BT
+bluetooth.device.default_name=Fairphone 4 5G
+
 # HID RAW
 ro.accessibility.support_hidraw=false
