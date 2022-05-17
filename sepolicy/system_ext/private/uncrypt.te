@@ -1,0 +1,5 @@
+allow uncrypt smcd:fd use;
+allow uncrypt smcd:unix_stream_socket { read write };
+allow uncrypt smcd:fifo_file rw_file_perms;
+allow uncrypt sysfs_t2m_onetouchfeedback:dir { search getattr };
+allow uncrypt sysfs_t2m_onetouchfeedback:file { getattr setattr read open write};

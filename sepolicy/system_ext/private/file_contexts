@@ -1,0 +1,7 @@
+#smcd
+/system/bin/smcd            u:object_r:smcd_exec:s0
+/dev/socket/smcd            u:object_r:smcd_socket:s0
+
+#for onetouchfeedback
+/data/endusertest(/.*)?             u:object_r:sysfs_t2m_onetouchfeedback:s0
+/system/bin/smcd_copy_logs.sh       u:object_r:smcd_copy_logs_exec:s0

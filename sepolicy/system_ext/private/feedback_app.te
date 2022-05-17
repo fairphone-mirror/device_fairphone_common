@@ -1,0 +1,198 @@
+type feedback_app, domain, coredomain, mlstrustedsubject;
+
+app_domain(feedback_app)
+net_domain(feedback_app)
+binder_use(feedback_app)
+set_prop(feedback_app, ctl_default_prop)
+set_prop(feedback_app, debug_prop)
+#set_prop(feedback_app, system_radio_prop)
+# set_prop(feedback_app, camera_prop)
+set_prop(feedback_app, system_prop)
+set_prop(feedback_app, shell_prop)
+set_prop(feedback_app, persist_debug_prop)
+
+allow feedback_app system_prop:property_service set;
+allow feedback_app bluetooth_prop:property_service set;
+#allow feedback_app device_logging_prop:file r_file_perms;
+
+
+####add oem access here####
+
+allow feedback_app feedback_app_data_file:file { create_file_perms };
+allow feedback_app feedback_app_data_file:dir { create_dir_perms };
+
+#allow feedback_app gxfp_prop:property_service set;
+
+#allow feedback_app tct_bt_prop:property_service set;
+#allow feedback_app tct_ver_prop:property_service set;
+#allow feedback_app tct_default_prop:property_service set;
+
+#allow feedback_app tct_ver_prop:file r_file_perms;
+#allow feedback_app tct_default_prop:file r_file_perms;
+
+
+
+#################add socket connect access here#################
+
+unix_socket_connect(feedback_app, smcd, smcd);
+allow feedback_app property_socket:sock_file write;
+
+allow feedback_app dnsproxyd_socket:sock_file {write};
+allow feedback_app port:tcp_socket name_connect;
+allow feedback_app self:tcp_socket create_stream_socket_perms;
+allow feedback_app self:udp_socket create_stream_socket_perms;
+allow feedback_app node:tcp_socket node_bind;
+
+#allow feedback_app dpmd:unix_stream_socket connectto;
+#allow feedback_app dpmtcm_socket:sock_file write;
+allow feedback_app self:rawip_socket create;
+allow feedback_app init:unix_stream_socket connectto;
+
+
+
+#################add service access here#################
+
+####add platform access here####
+
+#allow feedback_app { service_manager_type -netd_service }:service_manager find;
+
+allow feedback_app accessibility_service:service_manager find;
+allow feedback_app activity_service:service_manager find;
+allow feedback_app appops_service:service_manager find;
+allow feedback_app audio_service:service_manager find;
+allow feedback_app autofill_service:service_manager find;
+allow feedback_app connectivity_service:service_manager find;
+allow feedback_app content_service:service_manager find;
+allow feedback_app display_service:service_manager find;
+
+allow feedback_app graphicsstats_service:service_manager find;
+#allow feedback_app hal_perf_default:binder call;
+#allow feedback_app hal_perf_hwservice:hwservice_manager find;
+
+allow feedback_app input_method_service:service_manager find;
+allow feedback_app input_service:service_manager find;
+allow feedback_app jobscheduler_service:service_manager find;
+allow feedback_app mount_service:service_manager find;
+
+allow feedback_app network_management_service:service_manager find;
+allow feedback_app radio_service:service_manager find;
+allow feedback_app registry_service:service_manager find;
+
+allow feedback_app surfaceflinger_service:service_manager find;
+
+allow feedback_app uimode_service:service_manager find;
+allow feedback_app textservices_service:service_manager find;
+allow feedback_app notification_service:service_manager find;
+allow feedback_app media_session_service:service_manager find;
+
+allow feedback_app bluetooth_manager_service:service_manager find;
+allow feedback_app sensorservice_service:service_manager find;
+allow feedback_app netpolicy_service:service_manager find;
+allow feedback_app wifi_service:service_manager find;
+
+allow feedback_app launcherapps_service:service_manager find;
+allow feedback_app user_service:service_manager find;
+
+allow feedback_app package_service:service_manager find;
+
+allow feedback_app mediaserver_service:service_manager find;
+allow feedback_app audioserver_service:service_manager find;
+
+allow feedback_app power_service:service_manager find;
+allow feedback_app account_service:service_manager find;
+allow feedback_app trust_service:service_manager find;
+allow feedback_app clipboard_service:service_manager find;
+allow feedback_app device_policy_service:service_manager find;
+allow feedback_app search_service:service_manager find;
+allow feedback_app activity_task_service:service_manager find;
+allow feedback_app vendor_perf_service:service_manager find;
+allow feedback_app game_service:service_manager find;
+allow feedback_app content_capture_service:service_manager find;
+allow feedback_app gpu_service:service_manager find;
+allow feedback_app hint_service:service_manager find;
+
+allow feedback_app netstats_service:service_manager find;
+allow feedback_app virtual_device_service:service_manager find;
+allow feedback_app voiceinteraction_service:service_manager find;
+
+####add oem access here####
+
+#allow feedback_app graft_system_service:service_manager find;
+
+
+
+#################add file/dir access here#################
+
+
+####add platform access here####
+
+allow feedback_app system_app_data_file:file create_file_perms;
+allow feedback_app system_app_data_file:dir create_dir_perms;
+
+#allow feedback_app persist_file:dir search;
+allow feedback_app shell_data_file:dir search;
+allow feedback_app media_rw_data_file:dir search;
+allow feedback_app media_rw_data_file:file open;
+#allow feedback_app app_data_file:dir r_dir_perms;
+#allow feedback_app app_data_file:file r_file_perms;
+
+allow feedback_app proc_net:file r_file_perms;
+
+allow feedback_app system_data_file:dir r_dir_perms;
+allow feedback_app system_data_file:file r_file_perms;
+
+# Added by xianxian.lv.t2m for onetouchfeedback defect:7655874 19/04/2019
+allow feedback_app sysfs_t2m_onetouchfeedback:dir { search write add_name getattr remove_name };
+allow feedback_app sysfs_t2m_onetouchfeedback:file { create read write open getattr unlink };
+allow feedback_app sysfs_t2m_onetouchfeedback:file setattr;
+
+### Ramdump block device.
+allow feedback_app cache_file:dir { create_dir_perms };
+allow feedback_app cache_file:file { create_file_perms };
+allow feedback_app media_rw_data_file:dir { create_dir_perms };
+allow feedback_app media_rw_data_file:file { create_file_perms };
+
+### get status of download mode
+#allow feedback_app sysfs:dir r_dir_perms;
+#allow feedback_app sysfs:file r_file_perms;
+
+
+####add platform access here####
+
+### Ramdump block device.
+allow feedback_app feedback_app_data_file:file {rx_file_perms};
+
+allow feedback_app tct_data_endusertest:dir { create_dir_perms};
+allow feedback_app tct_data_endusertest:file { create_file_perms rw_file_perms };
+
+allow feedback_app system_data_file:dir r_dir_perms;
+allow feedback_app system_data_file:file r_file_perms;
+#allow feedback_app system_data_file:dir { write setattr };
+#allow feedback_app vendor_perf_service:service_manager find;
+
+allow feedback_app sysfs_t2m_onetouchfeedback:dir setattr;
+#allow feedback_app tct_default_prop:file read;
+#userdebug_or_eng(`
+#allow feedback_app vendor_gles_data_file:dir search;
+#')
+#allow feedback_app tct_default_prop:file open;
+#allow feedback_app tct_default_prop:property_service set;
+
+# START 20201006 tommy.kim [#17430] Implemented QXDM logging
+allow feedback_app sysfs:file getattr;
+#allow feedback_app qlogd_data_file:dir { getattr search open read write add_name remove_name rmdir  setattr create };
+#allow feedback_app qlogd_data_file:file { getattr open read write create write setattr };
+allow feedback_app cgroup:file { write open };
+# END 20201006 tommy.kim [#17430] Implemented QXDM logging
+
+# START 20201013 mik.lee [WLAN] Implemented WLAN log feature
+# 20201016 mik.lee [WLAN] Fix errors in WLAN log feature
+get_prop(feedback_app, wifi_prop);
+set_prop(feedback_app, wifi_prop);
+
+#allow feedback_app vendor_wifi_vendor_data_file:dir { getattr read search open };
+#allow feedback_app vendor_wifi_vendor_data_file:file { read getattr open };
+# END 20201013 mik.lee [WLAN] Implemented WLAN log feature
+
+allow feedback_app sysfs:file getattr;
+allow feedback_app system_data_file:dir { search getattr };

@@ -1,0 +1,182 @@
+type smcd, domain,mlstrustedsubject;
+type smcd_exec, exec_type, file_type ,system_file_type;
+
+# add for copy logs
+type smcd_copy_logs_exec, exec_type, file_type, system_file_type;
+
+typeattribute smcd coredomain;
+init_daemon_domain(smcd)
+
+r_dir_file(smcd, proc_kmsg)
+allow smcd self:capability2 syslog;
+allow smcd system_app:dir { r_dir_perms };
+allow smcd system_app:file { r_file_perms };
+allow smcd system_data_file:dir { rw_dir_perms };
+allow smcd system_data_file:file { r_file_perms };
+allow smcd system_file:file execute_no_trans;
+allow smcd system_server:binder call;
+allow smcd system_server:dir { r_dir_perms };
+allow smcd system_server:file { r_file_perms };
+allow smcd shell:dir { r_dir_perms };
+allow smcd shell:file { r_file_perms };
+allow smcd vold:dir { r_dir_perms };
+allow smcd vold:file { r_file_perms };
+allow smcd zygote:dir { r_dir_perms };
+allow smcd zygote:file { r_file_perms };
+allow smcd domain:dir { search open read getattr };
+allow smcd domain:{ file lnk_file } { open read getattr };
+allow smcd adbd:dir { r_dir_perms };
+allow smcd adbd:file { r_file_perms };
+allow smcd anr_data_file:dir { r_dir_perms };
+allow smcd anr_data_file:file { r_file_perms };
+
+allow smcd block_device:dir { r_dir_perms };
+allow smcd cache_file:dir { rw_dir_perms };
+allow smcd cache_file:file { rw_file_perms };
+#allow smcd vendor_cnd:dir { r_dir_perms };
+#allow smcd vendor_cnd:file { r_file_perms };
+allow smcd ctl_default_prop:property_service set;
+allow smcd ctl_dumpstate_prop:property_service set;
+
+allow smcd dumpstate:dir { r_dir_perms };
+allow smcd dumpstate:file { r_file_perms };
+allow smcd dumpstate_socket:sock_file write;
+
+allow smcd kernel:dir { r_dir_perms };
+allow smcd kernel:file { r_file_perms };
+allow smcd kernel:system syslog_mod;
+
+allow smcd logcat_exec:file { r_file_perms };
+
+allow smcd logd:dir { r_dir_perms };
+allow smcd logd:file { r_file_perms };
+allow smcd logdr_socket:sock_file write;
+allow smcd media_rw_data_file:dir {create_dir_perms};
+allow smcd media_rw_data_file:file {create_file_perms};
+allow smcd mediaserver:dir { r_dir_perms };
+allow smcd mediaserver:file { r_file_perms };
+allow smcd mnt_user_file:dir { r_dir_perms };
+allow smcd mnt_user_file:lnk_file read;
+
+allow smcd proc_sysrq:file { w_file_perms };
+
+allow smcd property_socket:sock_file write;
+
+allow smcd self:process { execmem };
+allow smcd socket_device:dir { rw_dir_perms };
+allow smcd storage_file:dir { create_dir_perms };
+allow smcd storage_file:file { create_file_perms };
+allow smcd storage_file:lnk_file read;
+allow smcd tombstone_data_file:dir { r_dir_perms };
+allow smcd tombstone_data_file:file { r_file_perms };
+allow smcd untrusted_app:dir { r_dir_perms };
+allow smcd untrusted_app:file { r_file_perms };
+
+#add for create charging logs in /cache/BugReport
+allow smcd cache_file:dir { create rename rmdir setattr reparent };
+allow smcd cache_file:file { create rename setattr unlink};
+allow smcd tmpfs:dir search;
+
+# read files in external sdcard
+allow smcd vfat:dir r_dir_perms;
+allow smcd vfat:file r_file_perms;
+
+allow smcd cache_recovery_file:dir r_dir_perms;
+allow smcd feedback_app_data_file:dir create_dir_perms;
+allow smcd feedback_app_data_file:file create_file_perms;
+
+#allow smcd app_data_file:file r_file_perms;
+#allow smcd app_data_file:dir r_dir_perms;
+
+# add for tcpdump
+allow smcd self:packet_socket { read getopt create setopt };
+
+# Ramdump block device.
+set_prop(smcd, debug_prop)
+
+# Prop set for camera.
+#set_prop(smcd, camera_prop)
+r_dir_file(smcd, camera_data_file)
+allow smcd camera_data_file:file {open getattr read write create };
+allow smcd camera_data_file:dir {open getattr read write create };
+
+allow smcd sdcardfs:dir { create_dir_perms };
+allow smcd sdcardfs:file { create_file_perms };
+allow smcd self:capability { sys_module };
+allow smcd self:udp_socket { create ioctl };
+
+allow smcd proc_stat:file { r_file_perms };
+
+#add for create charging logs in /cache/BugReport
+allow smcd cache_file:dir create_dir_perms;
+allow smcd cache_file:file create_file_perms;
+
+# rename folder in external sdcard
+allow smcd vfat:dir create_dir_perms;
+allow smcd vfat:file create_file_perms;
+
+allow smcd userdata_block_device:blk_file r_file_perms;
+
+# copy /cache/recovery/* to /sdcard/Bugreport
+allow smcd cache_recovery_file:file { read getattr open };
+
+#catch wifi logs
+allow smcd wifi_data_file:dir search;
+allow smcd wifi_data_file:file { r_file_perms };
+allow smcd alarm_service:service_manager find;
+allow smcd kernel:system syslog_read;
+allow smcd proc_meminfo:file { r_file_perms };
+
+allow smcd rootfs:lnk_file getattr;
+
+allow smcd system_prop:property_service set;
+allow smcd logd:unix_stream_socket connectto;
+#allow smcd traceability_block_device:blk_file {read open};
+allow smcd tct_data_endusertest:file { r_file_perms };
+allow smcd tct_data_endusertest:dir { read write search open};
+allow smcd logcat_exec:file { execute execute_no_trans };
+allow smcd shell_exec:file { read execute open getattr execute_no_trans };
+
+allow smcd batterystats_service:service_manager find;
+allow smcd dumpstate:unix_stream_socket connectto;
+allow smcd proc_interrupts:file {r_file_perms};
+allow smcd servicemanager:binder call;
+#allow smcd sysfs_battery_supply:dir search;
+#allow smcd sysfs_battery_supply:file { read open };
+#allow smcd sysfs_kgsl:file { r_file_perms };
+#allow smcd sysfs_kgsl:dir { r_dir_perms  };
+allow smcd toolbox_exec:file { read getattr open execute execute_no_trans };
+
+#allow smcd regmap_file:file rw_file_perms;
+#allow smcd regmap_file:dir r_dir_perms;
+allow smcd debugfs:dir r_dir_perms;
+allow smcd power_service:service_manager find;
+
+allow smcd account_service:service_manager find;
+allow smcd ashmem_device:chr_file execute;
+allow smcd logd_socket:sock_file write;
+allow smcd package_service:service_manager find;
+allow smcd user_service:service_manager find;
+allow smcd zygote_exec:file { read getattr open execute execute_no_trans };
+allow smcd meminfo_service:service_manager find;
+allow smcd procstats_service:service_manager find;
+
+#allow smcd vendor_toolbox_exec:file getattr;
+
+allow smcd bluetooth_data_file:dir {r_dir_perms};
+allow smcd bluetooth_logs_data_file:dir {r_dir_perms};
+allow smcd bluetooth_logs_data_file:file {r_file_perms};
+allow smcd sysfs_t2m_onetouchfeedback:dir { read write search setattr };
+#userdebug_or_eng(`
+#    permissive smcd;
+#')
+
+# when catch temperature log
+wakelock_use(smcd)
+
+allow smcd sysfs_t2m_onetouchfeedback:dir add_name;
+
+allow smcd shell_exec:file map;
+allow smcd toolbox_exec:file map;
+allow smcd fuse:dir create_dir_perms;
+allow smcd fuse:file create_file_perms;

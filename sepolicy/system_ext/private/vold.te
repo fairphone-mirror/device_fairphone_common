@@ -1,0 +1,7 @@
+allow vold anr_data_file:dir { read getattr open };
+allow vold smcd_copy_logs_exec:file { read entrypoint open };
+allow vold storage_file:lnk_file read;
+allow vold system_data_file:file { getattr open };
+allow vold tombstone_data_file:dir { read getattr open };
+#allow vold vendor_file:file read;
+set_prop(vold, shell_prop)

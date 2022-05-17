@@ -1,0 +1,2 @@
+#Add new domain for onetouchfeedback
+user=system seinfo=platform name=com.tct.endusertest domain=feedback_app type=feedback_app_data_file

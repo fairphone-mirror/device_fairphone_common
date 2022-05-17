@@ -1,0 +1,9 @@
+#tctfeedback
+type sysfs_t2m_onetouchfeedback, file_type, data_file_type, core_data_file_type;
+type feedback_app_data_file, file_type, data_file_type, core_data_file_type, app_data_file_type, mlstrustedobject;
+type smcd_socket, file_type;
+type tct_data_endusertest, file_type, data_file_type, core_data_file_type, mlstrustedobject;
+type wifi_vendor_data_file, file_type, data_file_type;
+type sysfs_sam, fs_type, sysfs_type;
+type sysfs_bat_date, fs_type, sysfs_type;
+type qns_data_file, file_type, data_file_type, core_data_file_type;

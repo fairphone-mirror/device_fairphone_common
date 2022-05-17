@@ -1,0 +1,6 @@
+#add for feedback
+allow init storage_file:lnk_file read;
+allow init mnt_user_file:lnk_file read;
+allow init smcd_copy_logs_exec:file { read getattr open execute };
+allow init qns_data_file:dir create_dir_perms;
+get_prop(init, radio_prop)
