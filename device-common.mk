@@ -392,6 +392,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_BOOT_JARS += \
     telephony-ext
 
+# Turn off mobile data roaming by default, unless enabled per network in CarrierConfig
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.com.android.dataroaming=false
+
 PRODUCT_SYSTEM_EXT_PROPERTIES += \
     persist.vendor.dpm.feature=11 \
     ro.telephony.sim_slots.count=2
