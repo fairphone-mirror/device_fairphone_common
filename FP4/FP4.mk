@@ -1,6 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 # Copyright (C) 2024 FairPhone B.V.
 
+allowed_list += product_manifest.xml Browser2
+
+$(call enforce-product-packages-exist,$(allowed_list))
+
+
 # Set device details
 PRODUCT_DEVICE := FP4
 PRODUCT_MODEL := FP4
