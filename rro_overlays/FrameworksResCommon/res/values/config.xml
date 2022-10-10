@@ -274,6 +274,13 @@
     <bool name="config_wifiDisplaySupportsProtectedBuffers">true</bool>
 
 
+    <!-- Quick Settings -->
+    <!-- Whether this device is supporting the microphone toggle -->
+    <bool name="config_supportsMicToggle">true</bool>
+    <!-- Whether this device is supporting the camera toggle -->
+    <bool name="config_supportsCamToggle">true</bool>
+
+
     <!-- Telephony, IMS, and related. -->
 
     <string-array translatable="false" name="config_telephonyEuiccDeviceCapabilities">
