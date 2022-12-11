@@ -160,6 +160,12 @@
     <bool name="config_showNavigationBar">true</bool>
 
 
+    <!-- Notification -->
+    <!-- Whether to show a notification informing users about notification permission settings
+         upon upgrade to T from a pre-T version -->
+    <bool name="config_notificationReviewPermissions">true</bool>
+
+
     <!-- Round Icons -->
 
     <!-- Set icon mask to circle -->
