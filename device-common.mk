@@ -481,12 +481,11 @@ SOONG_CONFIG_bredr_vs_btadva_bredr_or_btadva := bredr
 
 # display
 SOONG_CONFIG_NAMESPACES += qtidisplaycommonsys
-SOONG_CONFIG_qtidisplaycommonsys := displayconfig_enabled
-SOONG_CONFIG_qtidisplaycommonsys_displayconfig_enabled := true
-
-SOONG_CONFIG_NAMESPACES += qtiunifeddraw
-SOONG_CONFIG_qtiunifeddraw := qtiunifeddraw_enabled
-SOONG_CONFIG_qtiunifeddraw_qtiunifeddraw_enabled := true
+# Soong Keys
+SOONG_CONFIG_qtidisplaycommonsys := displayextension composer3ext
+# Soong Values
+SOONG_CONFIG_qtidisplaycommonsys_displayextension := true
+SOONG_CONFIG_qtidisplaycommonsys_composer3ext := true
 
 
 # Call the vendor setup
