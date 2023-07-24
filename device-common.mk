@@ -278,6 +278,12 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.support_one_handed_mode=true
 
 
+# Opensource components
+PRODUCT_PACKAGES += \
+    FAIRPHONE.html.gz \
+    FAIRPHONE.png
+
+
 # AOSP Packages
 PRODUCT_PACKAGES += \
     DeskClock \
