@@ -61,7 +61,10 @@ TARGET_SYSTEM_PROP += $(COMMON_PATH)/system.prop
 
 # Overlays
 PRODUCT_PACKAGES += \
+    CarrierConfigResCommon \
     FrameworksResCommon \
+    SystemUIResCommon \
+    TelephonyResCommon \
     WifiOverlay
 
 
