@@ -222,11 +222,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += fs_config_files
 
 
-# GZip
-PRODUCT_HOST_PACKAGES += \
-    minigzip
-
-
 # HIDL
 PRODUCT_PACKAGES += \
     android.hidl.base@1.0 \
