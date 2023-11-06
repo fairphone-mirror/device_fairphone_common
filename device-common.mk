@@ -278,6 +278,14 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.support_one_handed_mode=true
 
 
+# ST NFC
+$(call inherit-product, vendor/st/nfc/st21nfc/NfcDeviceConfig.mk)
+
+# NFC config files
+PRODUCT_COPY_FILES += \
+    $(COMMON_PATH)/nfc/libnfc-nci_product.conf:$(TARGET_COPY_OUT_PRODUCT)/etc/libnfc-nci.conf
+
+
 # Opensource components
 PRODUCT_PACKAGES += \
     FAIRPHONE.html.gz \
