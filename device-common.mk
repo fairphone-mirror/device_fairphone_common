@@ -377,7 +377,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_BOOT_JARS += \
     telephony-ext
 
-PRODUCT_SYSTEM_EXT_PROPERTIES += persist.vendor.dpm.feature=11
+PRODUCT_SYSTEM_EXT_PROPERTIES += \
+    persist.vendor.dpm.feature=11 \
+    ro.telephony.sim_slots.count=2
 
 # Allow users to retain eSIM profiles after factory reset of user data
 PRODUCT_PRODUCT_PROPERTIES += \
