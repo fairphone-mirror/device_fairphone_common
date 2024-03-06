@@ -91,6 +91,16 @@ PRODUCT_COPY_FILES += \
 # Audio
 include $(COMMON_PATH)/audio_properties.mk
 
+### Debug-only packages
+
+# tinyalsa test apps
+PRODUCT_PACKAGES_DEBUG +=\
+    tinyplay \
+    tinycap \
+    tinymix \
+    tinypcminfo \
+    cplay
+
 
 # Automation/ATS
 PRODUCT_PACKAGES += \
