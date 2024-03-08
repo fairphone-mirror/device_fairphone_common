@@ -82,6 +82,9 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := true
 # after the merge is created.
 PRODUCT_BUILD_SUPER_PARTITION := false
 
+# Same for OTA, build it only from merged target files, not in split tree.
+TARGET_SKIP_OTA_PACKAGE := true
+
 
 # APN
 PRODUCT_COPY_FILES += \
