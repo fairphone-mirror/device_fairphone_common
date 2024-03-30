@@ -80,6 +80,13 @@
     <bool name="config_setColorTransformAccelerated">true</bool>
 
 
+    <!-- Lock screen clock -->
+    <!-- Provides default value for double line clock in lock screen setting:
+         0 - Don't show double line clock
+         1 - Show double line clock in lock screen (default) -->
+    <integer name="config_doublelineClockDefault">0</integer>
+
+
     <!-- NTP Server -->
 
     <!-- Remote server that can provide NTP responses. -->
