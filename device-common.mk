@@ -342,11 +342,6 @@ PRODUCT_PACKAGES += \
     libtextclassifier
 
 
-# PPP
-PRODUCT_PACKAGES += \
-    ip-up-vpn
-
-
 # Preopt SystemUI.
 PRODUCT_DEXPREOPT_SPEED_APPS += SystemUI  # For AOSP
 
