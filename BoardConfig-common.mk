@@ -147,9 +147,5 @@ ENABLE_VENDOR_IMAGE := true
 TARGET_COPY_OUT_VENDOR := vendor
 
 
-# VNDK
-BOARD_VNDK_VERSION := current
-
-
 # Vendor-specific definitions
 -include vendor/fairphone/common/BoardConfigVendor.mk

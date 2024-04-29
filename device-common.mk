@@ -201,9 +201,6 @@ PRODUCT_PACKAGES += \
 # Enable vndk-sp Libraries
 PRODUCT_COMPATIBLE_PROPERTY_OVERRIDE := true
 
-PRODUCT_PACKAGES += \
-    vndk_package
-
 
 # f2fs utilities
 PRODUCT_PACKAGES += \
