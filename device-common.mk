@@ -447,6 +447,16 @@ PRODUCT_PACKAGES += \
     update_engine_sideload
 
 
+# WFD
+PRODUCT_PACKAGES += \
+    libnl \
+    android.media.audio.common.types-V1-cpp \
+    libqdMetaData.system \
+    libgralloc.system.qti \
+    vendor.display.config@2.0 \
+    libdisplayconfig.system.qti
+
+
 #soong namespace for qssi vs vendor differentiation
 SOONG_CONFIG_NAMESPACES += qssi_vs_vendor
 SOONG_CONFIG_qssi_vs_vendor += qssi_or_vendor

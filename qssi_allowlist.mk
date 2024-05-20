@@ -62,7 +62,11 @@ system/bin/update_engine_client \
 system/lib/android.hardware.secure_element@1.1.so \
 system/lib/android.hardware.secure_element@1.2.so \
 system/lib64/android.hardware.secure_element@1.1.so \
-system/lib64/android.hardware.secure_element@1.2.so
+system/lib64/android.hardware.secure_element@1.2.so \
+system/lib/libnl.so \
+system/lib/android.media.audio.common.types-V1-cpp.so \
+system/lib64/libnl.so \
+system/lib64/android.media.audio.common.types-V1-cpp.so
 
 #Temporarily add thermal hal lib
 PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
