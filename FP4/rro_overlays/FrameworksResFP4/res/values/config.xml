@@ -36,4 +36,9 @@
     <string translatable="false" name="config_mainBuiltInDisplayCutout">
         M -60,0 L -0,81 L 0,81 L 60,0 Z
     </string>
+
+
+    <!-- Quick Settings -->
+    <!-- Whether this device is supporting the camera toggle -->
+    <bool name="config_supportsCamToggle">false</bool>
 </resources>
