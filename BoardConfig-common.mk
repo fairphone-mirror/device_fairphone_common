@@ -146,5 +146,12 @@ ENABLE_VENDOR_IMAGE := true
 TARGET_COPY_OUT_VENDOR := vendor
 
 
+#################################################################################
+# This is the End of BoardConfig.mk file.
+# Now, Pickup other split Board.mk files:
+#################################################################################
+-include vendor/qcom/defs/board-defs/system/*.mk
+#################################################################################
+
 # Vendor-specific definitions
 -include vendor/fairphone/common/BoardConfigVendor.mk

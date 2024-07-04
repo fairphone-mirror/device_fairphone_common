@@ -500,3 +500,7 @@ $(call inherit-product, vendor/fairphone/common/device-vendor.mk)
 $(call inherit-product, device/fairphone/fp-proprietary/device-vendor.mk)
 
 ###################################################################################
+# Now, Pickup other split product.mk files:
+###################################################################################
+$(call inherit-product-if-exists, vendor/qcom/defs/product-defs/system/*.mk)
+###################################################################################
