@@ -86,6 +86,10 @@ TARGET_COPY_OUT_PRODUCT := product
 BOARD_SECCOMP_POLICY := $(FP_PATH)/seccomp
 
 
+# RPC
+TARGET_NO_RPC := true
+
+
 # SEPolicy
 
 # Ensure clearing out policy dirs upon BoardConfig setup. This is a workaround for QCOM build system
