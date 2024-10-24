@@ -457,4 +457,7 @@
 
     <!-- Display low battery warning when battery level dips to this value -->
     <integer name="config_lowBatteryWarningLevel">15</integer>
+
+    <!-- Disable Dual AP Band Support -->
+    <bool name="config_wifi_dual_sap_mode_enabled">false</bool>
 </resources>
