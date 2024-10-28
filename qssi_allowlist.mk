@@ -1,8 +1,5 @@
 # Files common to all SIs
 PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
-system/app/Protips/Protips.apk \
-system/app/Protips/oat/arm64/Protips.odex \
-system/app/Protips/oat/arm64/Protips.vdex \
 system/bin/curl \
 system/etc/apns-conf.xml \
 system/etc/permissions/privapp-permissions-qti.xml \
