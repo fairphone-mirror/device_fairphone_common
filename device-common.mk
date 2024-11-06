@@ -183,6 +183,12 @@ PRODUCT_PACKAGES += \
     libwebviewchromium_plat_support
 
 
+# Credential storage
+# b/344511668
+PRODUCT_PACKAGES += \
+    android.software.credentials.prebuilt.xml
+
+
 # Curl
 PRODUCT_PACKAGES += \
     curl \
