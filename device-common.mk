@@ -177,9 +177,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_SYSTEM_PROPERTIES += ro.launcher.blur.appLaunch=0
 
 
-# Charger
+# Fairphone Charger
 PRODUCT_PACKAGES += \
-    charger_res_images
+    fairphone_charger_animation
 
 
 # Chromium
