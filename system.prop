@@ -168,3 +168,6 @@ persist.vendor.data.iwlan.enable=true
 
 # IPV6
 persist.vendor.data.profile_update=true
+
+# HID RAW
+ro.accessibility.support_hidraw=false
