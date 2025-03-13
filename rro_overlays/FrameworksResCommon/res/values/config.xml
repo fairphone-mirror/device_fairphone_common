@@ -460,4 +460,7 @@
 
     <!-- Disable Dual AP Band Support -->
     <bool name="config_wifi_dual_sap_mode_enabled">false</bool>
+
+    <!-- Indicating if keyboard vibration settings supported or not. -->
+    <bool name="config_keyboardVibrationSettingsSupported">true</bool>
 </resources>
