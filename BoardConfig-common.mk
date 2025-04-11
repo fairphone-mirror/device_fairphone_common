@@ -114,9 +114,22 @@ BOARD_QTI_DYNAMIC_PARTITIONS_PARTITION_LIST := \
     system_ext
 
 
+# Treble
+BOARD_SYSTEMSDK_VERSIONS := $(SHIPPING_API_LEVEL)
+PRODUCT_FULL_TREBLE_OVERRIDE := true
+
+
 # Enable split vendor image
 # Required even though vendor image is not built.
 BOARD_PROPERTY_OVERRIDES_SPLIT_ENABLED := true
 BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE := ext4
 ENABLE_VENDOR_IMAGE := true
 TARGET_COPY_OUT_VENDOR := vendor
+
+
+# VNDK
+BOARD_VNDK_VERSION := current
+
+
+# Vendor-specific definitions
+-include vendor/fairphone/common/BoardConfigVendor.mk

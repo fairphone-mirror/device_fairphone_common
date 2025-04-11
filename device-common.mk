@@ -42,6 +42,9 @@ PRODUCT_BUILD_VENDOR_IMAGE := false
 ENABLE_AB := true # Enable AB partitions by default
 ENABLE_VIRTUAL_AB := true # Enable virtual AB configs by default
 
+PRODUCT_HOST_PACKAGES += \
+    brillo_update_payload
+
 
 # Board platforms lists to be used for
 # TARGET_BOARD_PLATFORM specific featurization
@@ -56,16 +59,188 @@ PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 TARGET_SYSTEM_PROP += $(COMMON_PATH)/system.prop
 
 
+# Dynamic partition
+PRODUCT_USE_DYNAMIC_PARTITIONS := true
+
+# Super partition
+# Disabled now since super image will be built
+# after the merge is created.
+PRODUCT_BUILD_SUPER_PARTITION := false
+
+
+# Skip boot jars check
+SKIP_BOOT_JARS_CHECK := true
+
+
+# ANT
+PRODUCT_PACKAGES += \
+    com.dsi.ant@1.0
+
+
+# Boot animation
+TARGET_SCREEN_HEIGHT := 2340
+TARGET_SCREEN_WIDTH := 1080
+
+PRODUCT_COPY_FILES += \
+    vendor/fairphone/media/bootanimation/bootanimation.zip:$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation.zip
+
+
+# Charger
+PRODUCT_PACKAGES += \
+    charger_res_images
+
+
+# Chromium
+PRODUCT_PACKAGES += \
+    libwebviewchromium_loader \
+    libwebviewchromium_plat_support
+
+
+# Curl
+PRODUCT_PACKAGES += \
+    curl \
+    libcurl
+
+
+# e2fsck
+PRODUCT_PACKAGES += \
+    e2fsck
+
+
+# Enable vndk-sp Libraries
+PRODUCT_COMPATIBLE_PROPERTY_OVERRIDE := true
+
+PRODUCT_PACKAGES += \
+    vndk_package
+
+
+# f2fs utilities
+PRODUCT_PACKAGES += \
+    check_f2fs \
+    f2fs_io \
+    sg_write_buffer
+
+
+# framework detect libs
+PRODUCT_PACKAGES += \
+    libqti_vndfwk_detect \
+    libvndfwk_detect_jni.qti
+
+
+# fs Config
+PRODUCT_PACKAGES += fs_config_files
+
+
+# GZip
+PRODUCT_HOST_PACKAGES += \
+    minigzip
+
+
+# HIDL
+PRODUCT_PACKAGES += \
+    android.hidl.base@1.0 \
+    libhidltransport \
+    libhwbinder
+
+
+# IMS
+PRODUCT_PACKAGES += \
+    ims-ext-common \
+    ims_ext_common.xml
+
+
+# Iproute
+PRODUCT_PACKAGES += \
+    libiprouteutil
+
+
+# IPTables
+PRODUCT_PACKAGES += \
+    libext \
+    iptables
+
+
+# Libion
+PRODUCT_PACKAGES += \
+    libion
+
+
+# Liblz4
+PRODUCT_PACKAGES += \
+    liblz4
+
+
+# Libpsi
+PRODUCT_PACKAGES += \
+    libpsi
+
+
+# Libxml2
+PRODUCT_PACKAGES += \
+    libxml2
+
+
+# Logwrapper
+PRODUCT_PACKAGES += \
+    liblogwrap
+
+
+# Media
+PRODUCT_PACKAGES += \
+    libavservices_minijail
+
+
+# MKE2FS
+TARGET_USES_MKE2FS := true
+
+
 # Native libraries
 # copy system_ext specific whitelisted libraries to system_ext/etc
 PRODUCT_COPY_FILES += \
     $(COMMON_PATH)/configs/public.libraries.system_ext-qti.txt:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/public.libraries-qti.txt
 
 
+# AOSP Packages
+PRODUCT_PACKAGES += \
+    DeskClock \
+    Calendar \
+    CalendarProvider \
+    Camera2 \
+    CertInstaller \
+    Gallery2 \
+    LatinIME \
+    Launcher3 \
+    LiveWallpapersPicker \
+    Music \
+    netutils-wrapper-1.0 \
+    Provision \
+    Protips \
+    QuickAccessWallet \
+    QuickSearchBox \
+    Settings \
+    Stk \
+    SystemUI
+
+
+# Perf
+PRODUCT_PACKAGES += \
+    libtextclassifier
+
+
+# PPP
+PRODUCT_PACKAGES += \
+    ip-up-vpn
+
+
 # Priv-app permissions
 PRODUCT_COPY_FILES += \
     $(COMMON_PATH)/configs/privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-qti.xml \
     $(COMMON_PATH)/configs/privapp-permissions-qti-system-ext.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-qti-system-ext.xml
+
+
+# Protobuf
+PRODUCT_PACKAGES += \
+    libprotobuf-cpp-full
 
 
 # QSSI Whitelist
@@ -80,3 +255,75 @@ PRODUCT_COPY_FILES += \
 
 # include additional build utilities
 -include vendor/qcom/opensource/core-utils/build/utils.mk
+
+
+# Secure element
+PRODUCT_PACKAGES += \
+    android.hardware.secure_element@1.2
+
+
+# System helper
+PRODUCT_PACKAGES += \
+    vendor.qti.hardware.systemhelper@1.0
+
+
+# SDCard
+# default is nosdcard, S/W button enabled in resource
+PRODUCT_CHARACTERISTICS := nosdcard
+
+
+# tcmiface for tcm support
+PRODUCT_PACKAGES += \
+    tcmiface
+
+PRODUCT_BOOT_JARS += \
+    tcmiface
+
+
+# Telephony wrappers
+PRODUCT_PACKAGES += \
+    qti-telephony-hidl-wrapper \
+    qti_telephony_hidl_wrapper.xml \
+    qti-telephony-utils \
+    qti_telephony_utils.xml \
+    telephony-ext
+
+PRODUCT_BOOT_JARS += \
+    telephony-ext
+
+
+# tflite
+PRODUCT_PACKAGES += \
+    libtflite
+
+
+# Treble
+TARGET_MOUNT_POINTS_SYMLINKS := false
+
+
+# Updater/OTA engine, client, verifier
+PRODUCT_PACKAGES += \
+    update_engine \
+    update_engine_client \
+    update_engine_sideload
+
+
+#soong namespace for qssi vs vendor differentiation
+SOONG_CONFIG_NAMESPACES += qssi_vs_vendor
+SOONG_CONFIG_qssi_vs_vendor += qssi_or_vendor
+SOONG_CONFIG_qssi_vs_vendor_qssi_or_vendor := qssi
+
+# display
+SOONG_CONFIG_NAMESPACES += qtidisplaycommonsys
+SOONG_CONFIG_qtidisplaycommonsys := displayconfig_enabled
+SOONG_CONFIG_qtidisplaycommonsys_displayconfig_enabled := true
+
+
+# Call the vendor setup
+$(call inherit-product, vendor/fairphone/common/device-vendor.mk)
+
+
+# Inherit the proprietary setup
+$(call inherit-product, device/fairphone/fp-proprietary/device-vendor.mk)
+
+###################################################################################
