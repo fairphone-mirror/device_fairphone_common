@@ -68,6 +68,24 @@ TARGET_COPY_OUT_PRODUCT := product
 BOARD_SECCOMP_POLICY := $(FP_PATH)/seccomp
 
 
+# SEPolicy
+
+# Ensure clearing out policy dirs upon BoardConfig setup. This is a workaround for QCOM build system
+# pulling in BoardConfig.mk twice. These lines are no-op on open source builds.
+SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS :=
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS :=
+PRODUCT_PUBLIC_SEPOLICY_DIRS :=
+PRODUCT_PRIVATE_SEPOLICY_DIRS :=
+
+include device/qcom/sepolicy/SEPolicy.mk
+
+# SEPolicy: optionally amend public/private policies per partition
+SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/system_ext/public
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/system_ext/private
+PRODUCT_PUBLIC_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/product/public
+PRODUCT_PRIVATE_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/product/private
+
+
 # System partition
 BOARD_SYSTEMIMAGE_FILE_SYSTEM_TYPE := ext4
 
