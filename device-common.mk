@@ -54,3 +54,29 @@ PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 
 # System prop file
 TARGET_SYSTEM_PROP += $(COMMON_PATH)/system.prop
+
+
+# Native libraries
+# copy system_ext specific whitelisted libraries to system_ext/etc
+PRODUCT_COPY_FILES += \
+    $(COMMON_PATH)/configs/public.libraries.system_ext-qti.txt:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/public.libraries-qti.txt
+
+
+# Priv-app permissions
+PRODUCT_COPY_FILES += \
+    $(COMMON_PATH)/configs/privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-qti.xml \
+    $(COMMON_PATH)/configs/privapp-permissions-qti-system-ext.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-qti-system-ext.xml
+
+
+# QSSI Whitelist
+$(call inherit-product, $(COMMON_PATH)/qssi_allowlist.mk)
+PRODUCT_ARTIFACT_PATH_REQUIREMENT_IGNORE_PATHS := /system/system_ext/
+PRODUCT_ENFORCE_ARTIFACT_PATH_REQUIREMENTS := true
+
+PRODUCT_COPY_FILES += \
+    $(COMMON_PATH)/configs/qti_allowlist.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/qti_allowlist.xml \
+    $(COMMON_PATH)/configs/qti_allowlist_system_ext.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/qti_allowlist_system_ext.xml
+
+
+# include additional build utilities
+-include vendor/qcom/opensource/core-utils/build/utils.mk
