@@ -59,6 +59,11 @@ PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 TARGET_SYSTEM_PROP += $(COMMON_PATH)/system.prop
 
 
+# Overlays
+PRODUCT_PACKAGES += \
+    FrameworksResCommon
+
+
 # Dynamic partition
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
