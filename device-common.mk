@@ -1,6 +1,8 @@
 # SPDX-License-Identifier: Apache-2.0
 # Copyright (C) 2024 FairPhone B.V.
 
+COMMON_PATH := device/fairphone/common
+
 
 # Inherit Virtual AB configs
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota.mk)
@@ -49,3 +51,6 @@ QCOM_BOARD_PLATFORMS += qssi
 # Display Properties
 PRODUCT_AAPT_CONFIG := normal
 PRODUCT_AAPT_PREF_CONFIG := xxhdpi
+
+# System prop file
+TARGET_SYSTEM_PROP += $(COMMON_PATH)/system.prop

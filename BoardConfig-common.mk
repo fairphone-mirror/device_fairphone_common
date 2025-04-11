@@ -40,6 +40,11 @@ BOARD_EXT4_SHARE_DUP_BLOCKS := true
 TARGET_NO_BOOTLOADER := true
 
 
+# HIDL
+DEVICE_FRAMEWORK_MANIFEST_FILE := $(COMMON_PATH)/framework_manifest.xml
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := vendor/qcom/opensource/core-utils/vendor_framework_compatibility_matrix.xml
+
+
 # Kernel
 TARGET_NO_KERNEL := true
 
