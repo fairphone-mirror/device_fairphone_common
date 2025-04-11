@@ -73,6 +73,10 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := true
 PRODUCT_BUILD_SUPER_PARTITION := false
 
 
+# Audio
+include $(COMMON_PATH)/audio_properties.mk
+
+
 # Skip boot jars check
 SKIP_BOOT_JARS_CHECK := true
 
