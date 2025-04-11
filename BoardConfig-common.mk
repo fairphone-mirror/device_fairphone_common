@@ -18,3 +18,74 @@ TARGET_2ND_ARCH_VARIANT := armv7-a-neon
 TARGET_2ND_CPU_ABI := armeabi-v7a
 TARGET_2ND_CPU_ABI2 := armeabi
 TARGET_2ND_CPU_VARIANT := cortex-a9
+
+
+# A/B partition configs
+AB_OTA_UPDATER := true
+
+AB_OTA_PARTITIONS += \
+    product \
+    system \
+    system_ext \
+    vbmeta \
+    vbmeta_system
+
+
+# Enable AVB 2.0
+BOARD_AVB_ENABLE := true
+
+
+# Board
+BOARD_EXT4_SHARE_DUP_BLOCKS := true
+TARGET_NO_BOOTLOADER := true
+
+
+# Kernel
+TARGET_NO_KERNEL := true
+
+
+# Metadata partition
+# Define BOARD_USES_METADATA_PARTITION to create metadata mount point in system image
+BOARD_USES_METADATA_PARTITION := true
+
+
+# Others
+BOARD_USES_GENERIC_AUDIO := true
+
+
+# Product partition
+BOARD_PRODUCTIMAGE_FILE_SYSTEM_TYPE := ext4
+BOARD_USES_PRODUCTIMAGE := true
+TARGET_COPY_OUT_PRODUCT := product
+
+
+# Seccomp
+BOARD_SECCOMP_POLICY := $(FP_PATH)/seccomp
+
+
+# System partition
+BOARD_SYSTEMIMAGE_FILE_SYSTEM_TYPE := ext4
+
+
+# System_ext partition
+BOARD_SYSTEM_EXTIMAGE_FILE_SYSTEM_TYPE := ext4
+TARGET_COPY_OUT_SYSTEM_EXT := system_ext
+
+
+# Super partition
+BOARD_QTI_DYNAMIC_PARTITIONS_SIZE := 6438256640
+BOARD_SUPER_PARTITION_GROUPS := qti_dynamic_partitions
+BOARD_SUPER_PARTITION_SIZE := 6442450944
+
+BOARD_QTI_DYNAMIC_PARTITIONS_PARTITION_LIST := \
+    product \
+    system \
+    system_ext
+
+
+# Enable split vendor image
+# Required even though vendor image is not built.
+BOARD_PROPERTY_OVERRIDES_SPLIT_ENABLED := true
+BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE := ext4
+ENABLE_VENDOR_IMAGE := true
+TARGET_COPY_OUT_VENDOR := vendor
