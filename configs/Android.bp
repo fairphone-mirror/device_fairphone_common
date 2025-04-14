@@ -1,0 +1,36 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (C) 2025 Fairphone B.V.
+
+
+prebuilt_etc {
+    name: "privapp-permissions-qti.xml",
+    src: "privapp-permissions-qti.xml",
+    relative_install_path: "permissions",
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-qti-system-ext.xml",
+    src: "privapp-permissions-qti-system-ext.xml",
+    relative_install_path: "permissions",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "public.libraries-qti.txt",
+    src: "public.libraries.system_ext-qti.txt",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "qti_allowlist.xml",
+    src: "qti_allowlist.xml",
+    sub_dir: "sysconfig",
+}
+
+prebuilt_etc {
+    name: "qti_allowlist_system_ext.xml",
+    src: "qti_allowlist_system_ext.xml",
+    sub_dir: "sysconfig",
+    system_ext_specific: true,
+}
+

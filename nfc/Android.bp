@@ -1,0 +1,10 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (C) 2025 Fairphone B.V.
+
+
+prebuilt_etc {
+    name: "libnfc-nci.conf",
+    src: "libnfc-nci_product.conf",
+    product_specific: true,
+}
+

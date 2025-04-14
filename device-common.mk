@@ -102,8 +102,8 @@ PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
 
 
 # APN
-PRODUCT_COPY_FILES += \
-    $(COMMON_PATH)/apns-conf.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/apns-conf.xml
+PRODUCT_PACKAGES += \
+    apns-conf.xml
 
 
 # Audio
@@ -169,8 +169,8 @@ PRODUCT_PACKAGES += \
 TARGET_SCREEN_HEIGHT := 2340
 TARGET_SCREEN_WIDTH := 1080
 
-PRODUCT_COPY_FILES += \
-    vendor/fairphone/media/bootanimation/bootanimation.zip:$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation.zip
+PRODUCT_PACKAGES += \
+    fp4-bootanimation
 
 
 # Blur on app launch
@@ -295,8 +295,8 @@ TARGET_USES_MKE2FS := true
 
 # Native libraries
 # copy system_ext specific whitelisted libraries to system_ext/etc
-PRODUCT_COPY_FILES += \
-    $(COMMON_PATH)/configs/public.libraries.system_ext-qti.txt:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/public.libraries-qti.txt
+PRODUCT_PACKAGES += \
+    public.libraries-qti.txt
 
 
 # Set support one-handed mode
@@ -308,8 +308,8 @@ PRODUCT_PRODUCT_PROPERTIES += \
 $(call inherit-product, vendor/st/nfc/st21nfc/NfcDeviceConfig.mk)
 
 # NFC config files
-PRODUCT_COPY_FILES += \
-    $(COMMON_PATH)/nfc/libnfc-nci_product.conf:$(TARGET_COPY_OUT_PRODUCT)/etc/libnfc-nci.conf
+PRODUCT_PACKAGES += \
+    libnfc-nci.conf
 
 
 # Opensource components
@@ -350,9 +350,9 @@ PRODUCT_DEXPREOPT_SPEED_APPS += SystemUI  # For AOSP
 
 
 # Priv-app permissions
-PRODUCT_COPY_FILES += \
-    $(COMMON_PATH)/configs/privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-qti.xml \
-    $(COMMON_PATH)/configs/privapp-permissions-qti-system-ext.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-qti-system-ext.xml
+PRODUCT_PACKAGES += \
+    privapp-permissions-qti.xml \
+    privapp-permissions-qti-system-ext.xml
 
 
 # Protobuf
@@ -365,9 +365,9 @@ $(call inherit-product, $(COMMON_PATH)/qssi_allowlist.mk)
 PRODUCT_ARTIFACT_PATH_REQUIREMENT_IGNORE_PATHS := /system/system_ext/
 PRODUCT_ENFORCE_ARTIFACT_PATH_REQUIREMENTS := true
 
-PRODUCT_COPY_FILES += \
-    $(COMMON_PATH)/configs/qti_allowlist.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/qti_allowlist.xml \
-    $(COMMON_PATH)/configs/qti_allowlist_system_ext.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/qti_allowlist_system_ext.xml
+PRODUCT_PACKAGES += \
+    qti_allowlist.xml \
+    qti_allowlist_system_ext.xml
 
 
 # include additional build utilities
