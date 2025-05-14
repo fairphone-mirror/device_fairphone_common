@@ -1654,10 +1654,6 @@
         mnc="01" mvno_match_data="" mvno_type="" password="" port="" protocol="IP" proxy=""
         roaming_protocol="IP" server=""
         type="xcap" user="" user_editable="false" user_visible="false" />
-    <apn apn="mms.sunrise.ch" carrier="Sunrise MMS" class="" mcc="228" mmsc="http://mmsc.sunrise.ch"
-        mmsport="8080" mmsproxy="212.35.34.75" mnc="02" mvno_match_data="" mvno_type=""
-        password="mms" port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
-        type="mms" user="mms" user_editable="true" user_visible="true" />
     <apn apn="internet" carrier="Sunrise INTERNET" class="" mcc="228" mmsc="" mmsport=""
         mmsproxy="" mnc="02" mvno_match_data="" mvno_type="" password="" port="" protocol="IP"
         proxy="" roaming_protocol="IP" server="" type="default,supl" user=""
