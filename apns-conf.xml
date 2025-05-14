@@ -1629,10 +1629,6 @@
         mnc="10" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV6" proxy=""
         roaming_protocol="IPV6" server=""
         type="ims" user="" user_editable="false" user_visible="false" />
-    <apn apn="event.swisscom.ch" authtype="0" carrier="Swisscom MMS" class="" mcc="228"
-        mmsc="http://mms.natel.ch:8079" mmsport="8080" mmsproxy="192.168.210.2" mnc="01" mvno_match_data=""
-        mvno_type="" password="" port="" protocol="IP" proxy="" roaming_protocol="IP"
-        server="" type="mms" user="" user_editable="false" user_visible="true" />
     <apn apn="gprs.swisscom.ch" authtype="0" carrier="Swisscom Services" class="" mcc="228"
         mmsc="" mmsport="" mmsproxy="" mnc="01" mvno_match_data="" mvno_type="" password="" port=""
         protocol="IP" proxy="" roaming_protocol="IP" server="" type="default,supl"
