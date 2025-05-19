@@ -452,7 +452,7 @@
         mmsc="http://mmsc.proximus.be/mms" mmsport="8080" mmsproxy="10.55.14.75" mnc="01" mvno_match_data=""
         mvno_type="" password="mms" port="" protocol="IP" proxy="" roaming_protocol="IP"
         server="" type="mms" user="mms" user_editable="true" user_visible="true" />
-    <apn apn="ims" carrier="Proximus IMS" mcc="206" mnc="01" protocol="IPV4V6" roaming_protocol="IPV4V6"
+    <apn apn="ims" carrier="Proximus IMS" mcc="206" mnc="01" protocol="IPV4V6" roaming_protocol="IP"
         type="ims" />
     <apn apn="sos" carrier="Proximus EMERGENCY" class="" mcc="206" mmsc="" mmsport="" mmsproxy="" mnc="01"
         mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6" proxy=""
