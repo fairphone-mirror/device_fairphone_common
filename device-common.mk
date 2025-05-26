@@ -74,6 +74,11 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := true
 PRODUCT_BUILD_SUPER_PARTITION := false
 
 
+# APN
+PRODUCT_COPY_FILES += \
+    $(COMMON_PATH)/apns-conf.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/apns-conf.xml
+
+
 # Audio
 include $(COMMON_PATH)/audio_properties.mk
 
