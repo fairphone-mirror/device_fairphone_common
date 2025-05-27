@@ -1,0 +1,3 @@
+#Grant sysfs access to system_server
+allow system_server vendor_sysfs_battery_supply:file { read open getattr };
+allow system_server vendor_sysfs_usb_supply:file { open read getattr };

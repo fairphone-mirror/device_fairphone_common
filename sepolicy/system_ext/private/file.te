@@ -7,3 +7,6 @@ type wifi_vendor_data_file, file_type, data_file_type;
 type sysfs_sam, fs_type, sysfs_type;
 type sysfs_bat_date, fs_type, sysfs_type;
 type qns_data_file, file_type, data_file_type, core_data_file_type;
+
+type vendor_sysfs_battery_supply;
+type vendor_sysfs_usb_supply;
