@@ -166,9 +166,6 @@ PRODUCT_PACKAGES += \
 
 
 # Boot animation
-TARGET_SCREEN_HEIGHT := 2340
-TARGET_SCREEN_WIDTH := 1080
-
 PRODUCT_PACKAGES += \
     fp4-bootanimation
 
