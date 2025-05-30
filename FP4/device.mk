@@ -4,6 +4,9 @@
 # Include the common makefile setup
 $(call inherit-product, device/fairphone/common/device-common.mk)
 
+# Introduce override for product name in fingerprint
+TARGET_PRODUCT_OVERRIDE := FP4eea
+
 # System partition product properties can be initialized separately, no need for custom override.
 PRODUCT_SYSTEM_MODEL := FP4     # ro.product.system.model
 PRODUCT_SYSTEM_NAME := FP4eea   # ro.product.system.name
