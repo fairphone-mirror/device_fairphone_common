@@ -1,3 +1,6 @@
 #
 # system.prop for FP4
 #
+
+# HID RAW
+ro.accessibility.support_hidraw=false
