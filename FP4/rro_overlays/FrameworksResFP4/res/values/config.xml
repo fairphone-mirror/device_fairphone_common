@@ -30,4 +30,10 @@
 
 <resources>
 
+    <!-- Screen and Display -->
+
+    <!-- Display cutout configuration -->
+    <string translatable="false" name="config_mainBuiltInDisplayCutout">
+        M -60,0 L -0,81 L 0,81 L 60,0 Z
+    </string>
 </resources>
