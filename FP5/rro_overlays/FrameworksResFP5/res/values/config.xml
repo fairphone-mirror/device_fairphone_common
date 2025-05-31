@@ -36,4 +36,130 @@
     <string translatable="false" name="config_mainBuiltInDisplayCutout">
         M -30,0 L -30,110 L 30,110 L 30,0 Z
     </string>
+
+    <!-- Array of light sensor LUX values to define our levels for auto backlight brightness support.
+         The N entries of this array define N + 1 control points as follows:
+         (1-based arrays)
+
+         Point 1:            (0, value[1]):             lux <= 0
+         Point 2:     (level[1], value[2]):  0        < lux <= level[1]
+         Point 3:     (level[2], value[3]):  level[2] < lux <= level[3]
+         ...
+         Point N+1: (level[N], value[N+1]):  level[N] < lux
+
+         The control points must be strictly increasing.  Each control point
+         corresponds to an entry in the brightness backlight values arrays.
+         For example, if LUX == level[1] (first element of the levels array)
+         then the brightness will be determined by value[2] (second element
+         of the brightness values array).
+
+         Spline interpolation is used to determine the auto-brightness
+         backlight values for LUX levels between these control points.
+
+         Must be overridden in platform specific overlays -->
+    <integer-array name="config_autoBrightnessLevels">
+        <item>1</item>
+        <item>5</item>
+        <item>10</item>
+        <item>25</item>
+        <item>50</item>
+        <item>100</item>
+        <item>200</item>
+        <item>500</item>
+        <item>1000</item>
+        <item>2000</item>
+        <item>3000</item>
+        <item>4000</item>
+        <item>5000</item>
+        <item>6000</item>
+        <item>8000</item>
+        <item>10000</item>
+        <item>20000</item>
+    </integer-array>
+
+    <array name="config_autoBrightnessDisplayValuesNits">
+        <item>6.0</item>    <!-- 0 -->
+        <item>15</item>     <!-- 0-1 -->
+        <item>20</item>     <!-- 1-5 -->
+        <item>31</item>     <!-- 5-10 -->
+        <item>65</item>     <!-- 10-25 -->
+        <item>70</item>     <!-- 25-50 -->
+        <item>80</item>     <!-- 50-100 -->
+        <item>100</item>    <!-- 100-200 -->
+        <item>120</item>    <!-- 200-500 -->
+        <item>170</item>    <!-- 500-1000 -->
+        <item>280</item>    <!-- 1000-2000 -->
+        <item>350</item>    <!-- 2000-3000 -->
+        <item>400</item>    <!-- 3000-4000 -->
+        <item>450</item>    <!-- 4000-5000 -->
+        <item>500</item>    <!-- 5000-6000 -->
+        <item>550</item>    <!-- 6000-8000 -->
+        <item>600</item>    <!-- 8000-10000 -->
+        <item>800</item>    <!-- 10000-20000 -->
+    </array>
+
+    <!-- An array describing the screen's backlight values corresponding to the brightness
+         values in the config_screenBrightnessNits array.
+
+         This array should be equal in size to config_screenBrightnessBacklight. -->
+    <integer-array name="config_screenBrightnessBacklight">
+        <item>1</item>
+        <item>11</item>
+        <item>43</item>
+        <item>57</item>
+        <item>91</item>
+        <item>95</item>
+        <item>102</item>
+        <item>118</item>
+        <item>150</item>
+        <item>325</item>
+        <item>615</item>
+        <item>790</item>
+        <item>1110</item>
+        <item>1440</item>
+        <item>1740</item>
+        <item>2030</item>
+        <item>2047</item>
+        <item>3399</item>
+    </integer-array>
+
+    <!-- An array of floats describing the screen brightness in nits corresponding to the backlight
+         values in the config_screenBrightnessBacklight array.  On OLED displays these  values
+         should be measured with an all white image while the display is in the fully on state.
+         Note that this value should *not* reflect the maximum brightness value for any high
+         brightness modes but only the maximum brightness value obtainable in a sustainable manner.
+
+         This array should be equal in size to config_screenBrightnessBacklight -->
+    <array name="config_screenBrightnessNits">
+        <item>6</item>
+        <item>15</item>
+        <item>20</item>
+        <item>31</item>
+        <item>65</item>
+        <item>70</item>
+        <item>80</item>
+        <item>100</item>
+        <item>120</item>
+        <item>170</item>
+        <item>280</item>
+        <item>350</item>
+        <item>400</item>
+        <item>450</item>
+        <item>500</item>
+        <item>550</item>
+        <item>600</item>
+        <item>800</item>
+    </array>
+
+    <integer name="config_autoBrightnessBrighteningLightDebounce">1000</integer>
+    <integer name="config_autoBrightnessDarkeningLightDebounce">1000</integer>
+    <integer name="config_screenBrightnessSettingMaximum">3399</integer>
+    <integer name="config_screenBrightnessForVrSettingMaximum">4095</integer>
+    <integer name="config_screenBrightnessSettingMinimum">30</integer>
+    <integer name="config_screenBrightnessSettingDefault">1639</integer>
+    <integer translatable="false" name="config_brightness_ramp_rate_fast">5000</integer>
+    <integer translatable="false" name="config_brightness_ramp_rate_slow">2200</integer>
+
+    <dimen name="config_screenBrightnessSettingMinimumFloat">0.007083538</dimen>
+    <dimen name="config_screenBrightnessSettingMaximumFloat">0.8299950</dimen>
 </resources>
