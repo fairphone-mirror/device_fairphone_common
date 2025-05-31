@@ -165,11 +165,6 @@ PRODUCT_PACKAGES += \
     com.dsi.ant@1.0
 
 
-# Boot animation
-PRODUCT_PACKAGES += \
-    fp4-bootanimation
-
-
 # Blur on app launch
 PRODUCT_SYSTEM_PROPERTIES += ro.launcher.blur.appLaunch=0
 

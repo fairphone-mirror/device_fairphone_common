@@ -15,3 +15,11 @@ PRODUCT_SYSTEM_NAME := FP4eea   # ro.product.system.name
 # Device Dimensions
 TARGET_SCREEN_HEIGHT := 2340
 TARGET_SCREEN_WIDTH := 1080
+
+
+# Boot animation
+PRODUCT_SOONG_NAMESPACES += \
+    vendor/fairphone/media/bootanimation/FP4
+
+PRODUCT_PACKAGES += \
+    fp4-bootanimation

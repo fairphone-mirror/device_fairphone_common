@@ -8,3 +8,11 @@ $(call inherit-product, device/fairphone/common/device-common.mk)
 # Device Dimensions
 TARGET_SCREEN_HEIGHT := 2700
 TARGET_SCREEN_WIDTH := 1224
+
+
+# Boot animation
+PRODUCT_SOONG_NAMESPACES += \
+    vendor/fairphone/media/bootanimation/FP5
+
+PRODUCT_PACKAGES += \
+    fp5-bootanimation
