@@ -17,6 +17,10 @@ TARGET_SCREEN_HEIGHT := 2340
 TARGET_SCREEN_WIDTH := 1080
 
 
+# System prop file
+TARGET_SYSTEM_PROP += $(COMMON_PATH)/FP4/system.prop
+
+
 # Overlays
 PRODUCT_PACKAGES += \
     FrameworksResFP4 \

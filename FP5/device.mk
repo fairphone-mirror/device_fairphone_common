@@ -10,6 +10,10 @@ TARGET_SCREEN_HEIGHT := 2700
 TARGET_SCREEN_WIDTH := 1224
 
 
+# System prop file
+TARGET_SYSTEM_PROP += $(COMMON_PATH)/FP5/system.prop
+
+
 # Overlays
 PRODUCT_PACKAGES += \
     FrameworksResFP5 \
