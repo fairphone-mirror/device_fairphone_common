@@ -151,4 +151,7 @@
     <!-- Whether to use the explicit vendor HAL API: IWifiStaIface.setRoamingState for disabling fw roaming (only needed if
          setting the bssid on the connection alone does not disable fw roaming on this chip) -->
     <bool translatable="false" name="config_wifiUseHalApiToDisableFwRoaming">true</bool>
+
+    <!-- Default access point SSID used for tethering -->
+    <string name="wifi_tether_configure_ssid_default" translatable="false">Fairphone 5 5G AP</string>
 </resources>
