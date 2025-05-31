@@ -81,8 +81,7 @@ PRODUCT_PACKAGES += \
     FrameworksSettingsCommon \
     SettingsResCommon \
     SystemUIResCommon \
-    TelephonyResCommon \
-    WifiOverlay
+    TelephonyResCommon
 
 
 # Dynamic partition

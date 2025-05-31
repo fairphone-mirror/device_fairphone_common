@@ -12,7 +12,8 @@ TARGET_SCREEN_WIDTH := 1224
 
 # Overlays
 PRODUCT_PACKAGES += \
-    FrameworksResFP5
+    FrameworksResFP5 \
+    WifiOverlayFP5
 
 
 # Boot animation

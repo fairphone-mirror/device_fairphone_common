@@ -19,7 +19,8 @@ TARGET_SCREEN_WIDTH := 1080
 
 # Overlays
 PRODUCT_PACKAGES += \
-    FrameworksResFP4
+    FrameworksResFP4 \
+    WifiOverlayFP4
 
 
 # Boot animation
