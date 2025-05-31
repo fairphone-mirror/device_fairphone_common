@@ -17,6 +17,11 @@ TARGET_SCREEN_HEIGHT := 2340
 TARGET_SCREEN_WIDTH := 1080
 
 
+# Overlays
+PRODUCT_PACKAGES += \
+    FrameworksResFP4
+
+
 # Boot animation
 PRODUCT_SOONG_NAMESPACES += \
     vendor/fairphone/media/bootanimation/FP4
