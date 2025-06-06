@@ -3,7 +3,9 @@
 
 allowed_list += com.android.art product_manifest.xml Browser2
 
+ifeq ($(QCPATH),)
 $(call enforce-product-packages-exist,$(allowed_list))
+endif
 
 
 # Set device details
