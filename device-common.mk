@@ -107,6 +107,7 @@ PRODUCT_PACKAGES += \
 
 # Audio
 include $(COMMON_PATH)/audio_properties.mk
+include vendor/qcom/opensource/commonsys/audio/configs/qssi/audio_system_product.mk
 
 ### Debug-only packages
 
