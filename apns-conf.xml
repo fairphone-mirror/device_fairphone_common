@@ -295,6 +295,10 @@
         mmsproxy="" mnc="08" mvno_match_data="" mvno_type="" password="" port="" protocol="IP"
         proxy="" roaming_protocol="IP"
         server="" type="xcap" user="" user_editable="false" user_visible="false" />
+    <apn apn="sos" carrier="sos" class="" mcc="204" mmsc="" mmsport="" mmsproxy="" mnc="08"
+        mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server="" type="emergency" user="" user_editable="false"
+        user_visible="false" />
     <apn apn="data.lycamobile.nl" authtype="1" carrier="Lyca Mobile Internet" class=""
         mcc="204" mmsc="" mmsport="" mmsproxy="" mnc="09" mvno_match_data="" mvno_type="" password="plus"
         port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
@@ -323,7 +327,7 @@
         mcc="204" mmsc="" mmsport="" mmsproxy="" mnc="15" mvno_match_data="" mvno_type="" password="ziggo"
         port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
         type="default" user="ziggo" user_editable="true" user_visible="true" />
-    <apn apn="internet.mobiel" authtype="1" carrier="Internet" class=""
+    <apn apn="internet.mobiel" authtype="1" bearer_bitmask="" carrier="Internet" class=""
         mcc="204" mmsc="" mmsport="" mmsproxy="" mnc="16" mvno_match_data="" mvno_type="" password=""
         port="" protocol="IPV4V6" proxy="" roaming_protocol="IP" server=""
         type="default" user="" user_editable="true" user_visible="true" />
@@ -371,7 +375,7 @@
         mvno_type="gid" password="mms" port="" protocol="IP" proxy=""
         roaming_protocol="IP" server="" type="mms" user="mms" user_editable="true"
         user_visible="true" />
-    <apn apn="internet.proximus.be" authtype="1" carrier="Proximus Internet" class=""
+    <apn apn="internet.proximus.be" authtype="0" carrier="Proximus Internet" class=""
         mcc="206" mmsc="" mmsport="" mmsproxy="" mnc="01" mvno_match_data="F004" mvno_type="gid" password=""
         port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
         type="default,supl" user="" user_editable="true" user_visible="true" />
@@ -440,7 +444,7 @@
         user="" user_editable="true" user_visible="true" />
     <apn apn="" carrier="IA" mcc="206" mnc="01" protocol="IP" type="ia"
         user_editable="false" user_visible="false" />
-    <apn apn="internet.proximus.be" authtype="1" carrier="Proximus Internet" class=""
+    <apn apn="internet.proximus.be" authtype="0" carrier="Proximus Internet" class=""
         mcc="206" mmsc="" mmsport="" mmsproxy="" mnc="01" mvno_match_data="" mvno_type="" password=""
         port="" protocol="IPV4V6" proxy="" roaming_protocol="IP" server=""
         type="default,supl" user="" user_editable="true" user_visible="true" />
@@ -458,14 +462,22 @@
         mmsport="" mmsproxy="" mnc="018" mvno_match_data="" mvno_type="" password="" port="" protocol="IP"
         proxy="" roaming_protocol="IP" server="" type="default,supl" user=""
         user_editable="true" user_visible="true" />
-    <apn apn="mms.be" authtype="0" carrier="Telenet mms" class="" mcc="206" mmsc="http://mmsc.telenet.be"
+    <apn apn="" carrier="IA" mcc="206" mnc="05" protocol="IPV4V6" roaming_protocol="IPV4V6" type="ia"
+        user_editable="false" user_visible="false" />
+    <apn apn="ims" carrier="Telenet IMS" mcc="206" mnc="05" protocol="IPV4V6" roaming_protocol="IPV4V6"
+        type="ims" user_editable="false" user_visible="false" />
+    <apn apn="mms.be" authtype="0" carrier="Telenet MMS" class="" mcc="206" mmsc="http://mmsc.telenet.be"
         mmsport="80" mmsproxy="195.130.149.100" mnc="05" mvno_match_data="" mvno_type=""
         password="" port="" protocol="IP" proxy="" roaming_protocol="IP"
         server="" type="mms" user="" user_editable="true" user_visible="true" />
-    <apn apn="telenetwap.be" authtype="0" carrier="Telenet data" class="" mcc="206" mmsc=""
+    <apn apn="telenetwap.be" authtype="0" carrier="Telenet Internet" class="" mcc="206" mmsc=""
         mmsport="" mmsproxy="" mnc="05" mvno_match_data="" mvno_type="" password="" port=""
-        protocol="IP" proxy="" roaming_protocol="IP" server="" type="default,supl"
+        protocol="IPV4V6" proxy="" roaming_protocol="IP" server="" type="default"
         user="" user_editable="true" user_visible="true" />
+    <apn apn="xcap" carrier="XCAP" class="" mcc="206" mmsc="" mmsport="" mmsproxy=""
+        mnc="05" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6"
+        proxy="" roaming_protocol="IPV4V6"
+        server="" type="xcap" user="" user_editable="false" user_visible="false" />
     <apn apn="data.lycamobile.be" carrier="Lyca Internet" class="" mcc="206"
         mmsc="" mmsport="" mmsproxy="" mnc="06" mvno_match_data="" mvno_type="" password="plus" port=""
         protocol="IP" proxy="" roaming_protocol="IP" server="" type="default"
@@ -482,19 +494,27 @@
         mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6" proxy=""
         roaming_protocol="IP" server=""
         type="ims" user="" user_editable="false" user_visible="false" />
-    <apn apn="mms.base.be" authtype="1" carrier="BASE MMS Belgium" class="" mcc="206"
+    <apn apn="" carrier="IA" mcc="206" mnc="20" protocol="IPV4V6" roaming_protocol="IPV4V6" type="ia"
+        user_editable="false" user_visible="false" />
+    <apn apn="ims" carrier="Telenet IMS" mcc="206" mnc="20" protocol="IPV4V6" roaming_protocol="IPV4V6"
+        type="ims" user_editable="false" user_visible="false" />
+    <apn apn="mms.base.be" authtype="1" carrier="BASE MMS" class="" mcc="206"
         mmsc="http://mmsc.base.be" mmsport="8080" mmsproxy="217.72.235.1" mnc="20" mvno_match_data="" mvno_type=""
-        password="base" port="" protocol="IP" proxy="" roaming_protocol="IP"
-        server="" type="mms" user="base" user_editable="true" user_visible="true" />
-    <apn apn="gprs.base.be" authtype="1" carrier="BASE Belgium" class="" mcc="206"
-        mmsc="" mmsport="" mmsproxy="" mnc="20" mvno_match_data="" mvno_type="" password="base" port=""
-        protocol="IP" proxy="" roaming_protocol="IP" server="" type="default,supl"
-        user="base" user_editable="true" user_visible="true" />
+        password="" port="" protocol="IP" proxy="" roaming_protocol="IP"
+        server="" type="mms" user="" user_editable="true" user_visible="true" />
+    <apn apn="gprs.base.be" authtype="1" carrier="BASE Internet" class="" mcc="206"
+        mmsc="" mmsport="" mmsproxy="" mnc="20" mvno_match_data="" mvno_type="" password="" port=""
+        protocol="IPV4V6" proxy="" roaming_protocol="IP" server="" type="default"
+        user="" user_editable="true" user_visible="true" />
     <apn apn="goto.virginmobile.uk" authtype="0" carrier="Virgin Mobile" class="" mcc="206"
         mmsc="http://mms.virginmobile.co.uk:8002" mmsport="8080" mmsproxy="193.030.166.002" mnc="20"
         mvno_match_data="894443" mvno_type="iccid" password="" port=""
         protocol="IP" proxy="" roaming_protocol="IP" server="" spn="Virgin"
         type="default,mms,supl" user="" user_editable="false" user_visible="true" />
+    <apn apn="xcap" carrier="XCAP" class="" mcc="206" mmsc="" mmsport="" mmsproxy=""
+        mnc="20" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6"
+        proxy="" roaming_protocol="IPV4V6"
+        server="" type="xcap" user="" user_editable="false" user_visible="false" />
     <apn apn="mms.pt.lu" carrier="Luxgsm MMS" class="" mcc="207" mmsc="http://mmsc.pt.lu" mmsport="8080"
         mmsproxy="194.154.192.088" mnc="01" mvno_match_data="" mvno_type="" password=""
         port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
@@ -503,11 +523,11 @@
         mmsproxy="" mnc="01" mvno_match_data="" mvno_type="" password="wap" port="8080"
         protocol="IP" proxy="194.154.192.098" roaming_protocol="IP" server="" type="default"
         user="wap" user_editable="true" user_visible="true" />
-    <apn apn="orange" carrier="Orange World" class="" mcc="208" mmsc="http://mms.orange.fr"
+    <apn apn="orange" carrier="Orange World" class="" mcc="208" mmsc="http://mms.orange.fr/"
         mmsport="" mmsproxy="" mnc="01" mvno_match_data="" mvno_type=""
         password="orange" port="" protocol="IPV6"
         proxy="" roaming_protocol="IP"
-        server="" spn="Orange F" type="default,supl,mms,xcap,dun" user="orange" user_editable="true"
+        server="" spn="Orange F" type="default,supl,xcap,mms,dun" user="orange" user_editable="true"
         user_visible="true" />
     <apn apn="" carrier="IA" mcc="208" mnc="01" protocol="IPV6" type="ia"
         user_editable="false" user_visible="false" />
@@ -542,17 +562,29 @@
         server="" type="mms" user="orange" user_editable="true"
         user_visible="true" />
     <apn apn="VOWIFIORANGE" authtype="1" carrier="Orange MMS(wifi)" class="" mcc="208"
-        mmsc="http://mms.orange.fr/" mmsport="" mmsproxy="" mnc="01" mvno_match_data="" mvno_type="" password="orange"
+        mmsc="http://mms.orange.fr/" mmsport="" mmsproxy="" mnc="01" mvno_match_data="" mvno_type="" password="orange" bearer_bitmask="18"
         port="" protocol="IPV4V6" proxy="" roaming_protocol="IPV4V6"
         server="" type="mms" user="orange" user_editable="false"
         user_visible="false" />
     <apn apn="sl2sfr" authtype="0" carrier="SFR webphone" class="" mcc="208" mmsc="http://mms1"
         mmsport="8080" mmsproxy="10.151.0.1" mnc="09" password="" port="" protocol="IPV4V6" proxy=""
-        roaming_protocol="IP" server="" spn="F SFR" type="default,hipri,mms,xcap,supl,dun" user=""
+        roaming_protocol="IP" server="" spn="" type="default,hipri,mms,dun,xcap,supl" user=""
         user_editable="true" user_visible="true" />
     <apn apn="mmssfr" carrier="MMS" class="" mcc="208" mmsc="http://mms1" mmsport="8080" mmsproxy="10.151.0.1"
         mnc="09" port="" protocol="IP" proxy="" roaming_protocol="IP" server="" type="mms"
         user_editable="false" user_visible="false" />
+    <apn apn="ims" carrier="SFR IMS" class="" mcc="208" mmsc="" mmsport="" mmsproxy=""
+        mnc="09" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6"
+        proxy="" roaming_protocol="IPV4V6"
+        server="" type="ims" user="" user_editable="false" user_visible="false" />
+    <apn apn="" carrier="SFR IA" class="" mcc="208" mmsc="" mmsport="" mmsproxy="" mnc="09"
+        mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server="" type="ia" user="" user_editable="false"
+        user_visible="false" />
+    <apn apn="sos" carrier="sos" class="" mcc="208" mmsc="" mmsport="" mmsproxy="" mnc="09"
+        mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server="" type="emergency" user="" user_editable="false"
+        user_visible="false" />
     <apn apn="net.hotm" carrier="Internet HOT mobile" class="" mcc="208" mmsc=""
         mmsport="" mmsproxy="" mnc="09" mvno_match_data="8997207" mvno_type="iccid" password="" port="" protocol="IP"
         proxy="" roaming_protocol="IP" server="" type="default,supl" user=""
@@ -565,10 +597,6 @@
         mmsproxy="" mnc="09" mvno_match_data="8997207" mvno_type="iccid" password="" port="" protocol="IP"
         proxy="" roaming_protocol="IP" server="" type="dun" user=""
         user_editable="true" user_visible="true" />
-    <apn apn="pda.newcomobile.com" carrier="Internet" class="" mcc="208" mmsc=""
-        mmsport="" mmsproxy="" mnc="09" mvno_match_data="" mvno_type="" password="" port=""
-        protocol="IPV4V6" proxy="" roaming_protocol="IPV4V6" server=""
-        type="default,supl" user="" user_editable="false" user_visible="true" />
     <apn apn="sl2sfr" authtype="1" carrier="internetcoriolis" class="" mcc="208" mmsc="http://mms1"
         mmsport="8080" mmsproxy="10.151.0.1" mnc="10" mvno_match_data="CORIOLIS" mvno_type="spn"
         password="" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
@@ -587,7 +615,7 @@
         user="" user_editable="true" user_visible="true" />
     <apn apn="sl2sfr" authtype="0" carrier="SFR webphone" class="" mcc="208" mmsc="http://mms1"
         mmsport="8080" mmsproxy="10.151.0.1" mnc="10" password="" port="" protocol="IPV4V6" proxy=""
-        roaming_protocol="IP" server="" spn="F SFR" type="default,hipri,mms,xcap,supl,dun" user=""
+        roaming_protocol="IP" server="" spn="" type="default,hipri,mms,dun,xcap,supl" user=""
         user_editable="true" user_visible="true" />
     <apn apn="mms68" authtype="1" carrier="DARTY MMS" class="" mcc="208" mmsc="http://mms68/" mmsport="8080"
         mmsproxy="10.143.156.11" mnc="10" mvno_match_data="Darty" mvno_type="spn" password=""
@@ -609,6 +637,10 @@
         mvno_type="spn" password="" port="8080" protocol="IP" proxy="192.168.21.9"
         roaming_protocol="IP" server="http://wap.leclercmobile.fr" spn="LeclercMobile" type="default,supl"
         user="" user_editable="true" user_visible="true" />
+    <apn apn="" carrier="SFR IA" class="" mcc="208" mmsc="" mmsport="" mmsproxy="" mnc="10"
+        mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server="" type="ia" user="" user_editable="false"
+        user_visible="false" />
     <apn apn="ims" carrier="SFR IMS" class="" mcc="208" mmsc="" mmsport="" mmsproxy=""
         mnc="10" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IPV4V6"
@@ -628,9 +660,8 @@
         roaming_protocol="IPV4V6" server="" type="ims" user=""
         user_editable="false" user_visible="false" />
     <apn apn="sl2sfr" authtype="0" carrier="SFR webphone" class="" mcc="208" mmsc="http://mms1"
-        mmsport="8080" mmsproxy="10.151.0.1" mnc="11" mvno_match_data="F SFR" mvno_type="spn"
-        password="" port="" protocol="IP" proxy=""
-        roaming_protocol="IP" server="" spn="F SFR" type="default,hipri,mms,xcap,supl,dun" user=""
+        mmsport="8080" mmsproxy="10.151.0.1" mnc="11" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IP" server="" spn="" type="default,hipri,mms,dun,xcap,supl" user=""
         user_editable="true" user_visible="true" />
     <apn apn="truphone.com" authtype="0" carrier="Truphone" class="" mcc="208" mmsc="http://mmsc.truphone.com:1981/mm1"
         mmsport="" mmsproxy="" mnc="12" mvno_match_data="" mvno_type=""
@@ -638,9 +669,8 @@
         roaming_protocol="IPV6" server="" type="default,supl,mms,dun" user="" user_editable="true"
         user_visible="true" />
     <apn apn="sl2sfr" authtype="0" carrier="SFR webphone" class="" mcc="208" mmsc="http://mms1"
-        mmsport="8080" mmsproxy="10.151.0.1" mnc="13" mvno_match_data="F SFR" mvno_type="spn"
-        password="" port="" protocol="IP" proxy=""
-        roaming_protocol="IP" server="" spn="F SFR" type="default,hipri,mms,xcap,supl,dun" user=""
+        mmsport="8080" mmsproxy="10.151.0.1" mnc="13" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IP" server="" spn="" type="default,hipri,mms,dun,xcap,supl" user=""
         user_editable="true" user_visible="true" />
     <apn apn="mmsfree" authtype="0" carrier="Free MMS" class="" mcc="208" mmsc="http://mms.free.fr" mmsport=""
         mmsproxy="" mnc="15" mvno_match_data="" mvno_type="" password="" port=""
@@ -693,6 +723,10 @@
         mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6" proxy=""
         roaming_protocol="IPV6" server=""
         type="ims" user="" user_editable="false" user_visible="false" />
+    <apn apn="sos" carrier="SOS" class="" mcc="208" mmsc="" mmsport="" mmsproxy="" mnc="20"
+        mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server="" type="emergency" user="" user_editable="false"
+        user_visible="false" />
     <apn apn="mmsbouygtel.com" authtype="1" carrier="Bouygues Telecom" class="" mcc="208"
         mmsc="http://mms.bouyguestelecom.fr/mms/wapenc" mmsport="" mmsproxy="" mnc="21" mvno_match_data=""
         mvno_type="" password="" port="" protocol="IPV6"
@@ -1595,6 +1629,10 @@
         mnc="10" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV6" proxy=""
         roaming_protocol="IPV6" server=""
         type="ims" user="" user_editable="false" user_visible="false" />
+    <apn apn="event.swisscom.ch" authtype="0" carrier="Swisscom MMS" class="" mcc="228"
+        mmsc="http://mms.natel.ch:8079" mmsport="8080" mmsproxy="192.168.210.2" mnc="01" mvno_match_data=""
+        mvno_type="" password="" port="" protocol="IP" proxy="" roaming_protocol="IP"
+        server="" type="mms" user="" user_editable="false" user_visible="true" />
     <apn apn="gprs.swisscom.ch" authtype="0" carrier="Swisscom Services" class="" mcc="228"
         mmsc="" mmsport="" mmsproxy="" mnc="01" mvno_match_data="" mvno_type="" password="" port=""
         protocol="IP" proxy="" roaming_protocol="IP" server="" type="default,supl"
@@ -1616,6 +1654,10 @@
         mnc="01" mvno_match_data="" mvno_type="" password="" port="" protocol="IP" proxy=""
         roaming_protocol="IP" server=""
         type="xcap" user="" user_editable="false" user_visible="false" />
+    <apn apn="mms.sunrise.ch" carrier="Sunrise MMS" class="" mcc="228" mmsc="http://mmsc.sunrise.ch"
+        mmsport="8080" mmsproxy="212.35.34.75" mnc="02" mvno_match_data="" mvno_type=""
+        password="mms" port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
+        type="mms" user="mms" user_editable="true" user_visible="true" />
     <apn apn="internet" carrier="Sunrise INTERNET" class="" mcc="228" mmsc="" mmsport=""
         mmsproxy="" mnc="02" mvno_match_data="" mvno_type="" password="" port="" protocol="IP"
         proxy="" roaming_protocol="IP" server="" type="default,supl" user=""
@@ -1779,14 +1821,196 @@
         mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6" proxy=""
         roaming_protocol="IPV4V6" server=""
         type="ims" user="" user_editable="false" user_visible="false" />
-    <apn apn="drei.at" authtype="1" carrier="drei.at" class="" mcc="232" mmsc="http://mmsc" mmsport="8799"
+
+    <apn apn="internet.t-mobile.at" authtype="1" carrier="Internet" class="" mcc="232"
+        mmsc="" mmsport="" mmsproxy="" mnc="03" mvno_match_data="70" mvno_type="gid" password="tm"
+        port="" protocol="IPV4V6" proxy="" roaming_protocol="IP" server=""
+        type="default,supl" user="T" user_editable="true" user_visible="true" />
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="232" mmsc="http://mmsc.t-mobile.at/servlets/mms" mmsport="80"
+        mmsproxy="010.012.000.020" mnc="03" mvno_match_data="70" mvno_type="gid"
+        password="tm" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
+        server="" type="mms,xcap" user="t-mobile" user_editable="false" user_visible="false" />
+    <apn apn="ims" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy="" mnc="03"
+        mvno_match_data="70" mvno_type="gid" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
+
+    <apn apn="internet.t-mobile.at" authtype="1" carrier="Internet" class="" mcc="232"
+        mmsc="" mmsport="" mmsproxy="" mnc="03" mvno_match_data="72" mvno_type="gid" password="tm"
+        port="" protocol="IPV4V6" proxy="" roaming_protocol="IP" server=""
+        type="default,supl" user="T" user_editable="true" user_visible="true" />
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="232" mmsc="http://mmsc.t-mobile.at/servlets/mms" mmsport="80"
+        mmsproxy="010.012.000.020" mnc="03" mvno_match_data="72" mvno_type="gid"
+        password="tm" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
+        server="" type="mms,xcap" user="t-mobile" user_editable="false" user_visible="false" />
+    <apn apn="ims" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy="" mnc="03"
+        mvno_match_data="72" mvno_type="gid" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
+
+    <apn apn="internet.t-mobile.at" authtype="1" carrier="Internet" class="" mcc="232"
+        mmsc="" mmsport="" mmsproxy="" mnc="03" mvno_match_data="74" mvno_type="gid" password="tm"
+        port="" protocol="IPV4V6" proxy="" roaming_protocol="IP" server=""
+        type="default,supl" user="T" user_editable="true" user_visible="true" />
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="232" mmsc="http://mmsc.t-mobile.at/servlets/mms" mmsport="80"
+        mmsproxy="010.012.000.020" mnc="03" mvno_match_data="74" mvno_type="gid"
+        password="tm" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
+        server="" type="mms,xcap" user="t-mobile" user_editable="false" user_visible="false" />
+    <apn apn="ims" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy="" mnc="03"
+        mvno_match_data="74" mvno_type="gid" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
+
+    <apn apn="internet.t-mobile.at" authtype="1" carrier="Internet" class="" mcc="232"
+        mmsc="" mmsport="" mmsproxy="" mnc="03" mvno_match_data="75" mvno_type="gid" password="tm"
+        port="" protocol="IPV4V6" proxy="" roaming_protocol="IP" server=""
+        type="default,supl" user="T" user_editable="true" user_visible="true" />
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="232" mmsc="http://mmsc.t-mobile.at/servlets/mms" mmsport="80"
+        mmsproxy="010.012.000.020" mnc="03" mvno_match_data="75" mvno_type="gid"
+        password="tm" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
+        server="" type="mms,xcap" user="t-mobile" user_editable="false" user_visible="false" />
+    <apn apn="ims" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy="" mnc="03"
+        mvno_match_data="75" mvno_type="gid" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
+
+    <apn apn="internet.t-mobile.at" authtype="1" carrier="Internet" class="" mcc="232"
+        mmsc="" mmsport="" mmsproxy="" mnc="04" mvno_match_data="70" mvno_type="gid" password="tm"
+        port="" protocol="IPV4V6" proxy="" roaming_protocol="IP" server=""
+        type="default,supl" user="T" user_editable="true" user_visible="true" />
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="232" mmsc="http://mmsc.t-mobile.at/servlets/mms" mmsport="80"
+        mmsproxy="010.012.000.020" mnc="04" mvno_match_data="70" mvno_type="gid"
+        password="tm" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
+        server="" type="mms,xcap" user="t-mobile" user_editable="false" user_visible="false" />
+    <apn apn="ims" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy="" mnc="04"
+        mvno_match_data="70" mvno_type="gid" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
+
+    <apn apn="internet.t-mobile.at" authtype="1" carrier="Internet" class="" mcc="232"
+        mmsc="" mmsport="" mmsproxy="" mnc="04" mvno_match_data="72" mvno_type="gid" password="tm"
+        port="" protocol="IPV4V6" proxy="" roaming_protocol="IP" server=""
+        type="default,supl" user="T" user_editable="true" user_visible="true" />
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="232" mmsc="http://mmsc.t-mobile.at/servlets/mms" mmsport="80"
+        mmsproxy="010.012.000.020" mnc="04" mvno_match_data="72" mvno_type="gid"
+        password="tm" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
+        server="" type="mms,xcap" user="t-mobile" user_editable="false" user_visible="false" />
+    <apn apn="ims" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy="" mnc="04"
+        mvno_match_data="72" mvno_type="gid" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
+
+    <apn apn="internet.t-mobile.at" authtype="1" carrier="Internet" class="" mcc="232"
+        mmsc="" mmsport="" mmsproxy="" mnc="04" mvno_match_data="74" mvno_type="gid" password="tm"
+        port="" protocol="IPV4V6" proxy="" roaming_protocol="IP" server=""
+        type="default,supl" user="T" user_editable="true" user_visible="true" />
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="232" mmsc="http://mmsc.t-mobile.at/servlets/mms" mmsport="80"
+        mmsproxy="010.012.000.020" mnc="04" mvno_match_data="74" mvno_type="gid"
+        password="tm" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
+        server="" type="mms,xcap" user="t-mobile" user_editable="false" user_visible="false" />
+    <apn apn="ims" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy="" mnc="04"
+        mvno_match_data="74" mvno_type="gid" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
+
+    <apn apn="internet.t-mobile.at" authtype="1" carrier="Internet" class="" mcc="232"
+        mmsc="" mmsport="" mmsproxy="" mnc="04" mvno_match_data="75" mvno_type="gid" password="tm"
+        port="" protocol="IPV4V6" proxy="" roaming_protocol="IP" server=""
+        type="default,supl" user="T" user_editable="true" user_visible="true" />
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="232" mmsc="http://mmsc.t-mobile.at/servlets/mms" mmsport="80"
+        mmsproxy="010.012.000.020" mnc="04" mvno_match_data="75" mvno_type="gid"
+        password="tm" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
+        server="" type="mms,xcap" user="t-mobile" user_editable="false" user_visible="false" />
+    <apn apn="ims" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy="" mnc="04"
+        mvno_match_data="75" mvno_type="gid" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
+
+    <apn apn="internet.t-mobile.at" authtype="1" carrier="Internet" class="" mcc="232"
+        mmsc="" mmsport="" mmsproxy="" mnc="07" mvno_match_data="70" mvno_type="gid" password="tm"
+        port="" protocol="IPV4V6" proxy="" roaming_protocol="IP" server=""
+        type="default,supl" user="T" user_editable="true" user_visible="true" />
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="232" mmsc="http://mmsc.t-mobile.at/servlets/mms" mmsport="80"
+        mmsproxy="010.012.000.020" mnc="07" mvno_match_data="70" mvno_type="gid"
+        password="tm" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
+        server="" type="mms,xcap" user="t-mobile" user_editable="false" user_visible="false" />
+    <apn apn="ims" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy="" mnc="07"
+        mvno_match_data="70" mvno_type="gid" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
+
+    <apn apn="internet.t-mobile.at" authtype="1" carrier="Internet" class="" mcc="232"
+        mmsc="" mmsport="" mmsproxy="" mnc="07" mvno_match_data="72" mvno_type="gid" password="tm"
+        port="" protocol="IPV4V6" proxy="" roaming_protocol="IP" server=""
+        type="default,supl" user="T" user_editable="true" user_visible="true" />
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="232" mmsc="http://mmsc.t-mobile.at/servlets/mms" mmsport="80"
+        mmsproxy="010.012.000.020" mnc="07" mvno_match_data="72" mvno_type="gid"
+        password="tm" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
+        server="" type="mms,xcap" user="t-mobile" user_editable="false" user_visible="false" />
+    <apn apn="ims" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy="" mnc="07"
+        mvno_match_data="72" mvno_type="gid" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
+
+    <apn apn="internet.t-mobile.at" authtype="1" carrier="Internet" class="" mcc="232"
+        mmsc="" mmsport="" mmsproxy="" mnc="07" mvno_match_data="74" mvno_type="gid" password="tm"
+        port="" protocol="IPV4V6" proxy="" roaming_protocol="IP" server=""
+        type="default,supl" user="T" user_editable="true" user_visible="true" />
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="232" mmsc="http://mmsc.t-mobile.at/servlets/mms" mmsport="80"
+        mmsproxy="010.012.000.020" mnc="07" mvno_match_data="74" mvno_type="gid"
+        password="tm" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
+        server="" type="mms,xcap" user="t-mobile" user_editable="false" user_visible="false" />
+    <apn apn="ims" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy="" mnc="07"
+        mvno_match_data="74" mvno_type="gid" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
+
+    <apn apn="internet.t-mobile.at" authtype="1" carrier="Internet" class="" mcc="232"
+        mmsc="" mmsport="" mmsproxy="" mnc="07" mvno_match_data="75" mvno_type="gid" password="tm"
+        port="" protocol="IPV4V6" proxy="" roaming_protocol="IP" server=""
+        type="default,supl" user="T" user_editable="true" user_visible="true" />
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="232" mmsc="http://mmsc.t-mobile.at/servlets/mms" mmsport="80"
+        mmsproxy="010.012.000.020" mnc="07" mvno_match_data="75" mvno_type="gid"
+        password="tm" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
+        server="" type="mms,xcap" user="t-mobile" user_editable="false" user_visible="false" />
+    <apn apn="ims" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy="" mnc="07"
+        mvno_match_data="75" mvno_type="gid" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
+
+    <apn apn="drei.at" authtype="1" carrier="Planet 3" class="" mcc="232" mmsc="http://mmsc" mmsport="8799"
         mmsproxy="213.94.78.133" mnc="05" mvno_match_data="" mvno_type="" password=""
         port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
-        type="default,mms,supl" user="" user_editable="true" user_visible="true" />
+        type="default,mms,supl,xcap" user="" user_editable="true" user_visible="true" />
+    <apn apn="ims" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy="" mnc="05"
+        password="" port="" protocol="IPV6" proxy=""
+        roaming_protocol="IPV4V6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
+    <apn apn="mmsaut" authtype="1" carrier="HoT MMS" class="" mcc="232" mmsc="http://mmsaut.at/send" mmsport="80"
+        mmsproxy="212.95.31.50" mnc="07" mvno_match_data="" mvno_type="spn" password=""
+        port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
+        type="mms" user="" user_editable="true" user_visible="true" />
+    <apn apn="mms" authtype="1" carrier="tele.ring MMS" class="" mcc="232"
+        mmsc="http://relay.mms.telering.at" mmsport="8080" mmsproxy="212.95.31.50" mnc="07" mvno_match_data=""
+        mvno_type="spn" password="wap" port="" protocol="IP" proxy=""
+        roaming_protocol="IP" server="" type="mms" user="wap@telering.at" user_editable="true"
+        user_visible="true" />
+    <apn apn="web" authtype="1" carrier="tele.ring web" class="" mcc="232" mmsc="" mmsport=""
+        mmsproxy="" mnc="07" mvno_match_data="" mvno_type="spn" password="" port="" protocol="IP"
+        proxy="" roaming_protocol="IP" server="" type="default" user=""
+        user_editable="true" user_visible="true" />
+    <apn apn="webaut" authtype="1" carrier="HoT Internet" class="" mcc="232" mmsc=""
+        mmsport="" mmsproxy="" mnc="07" mvno_match_data="" mvno_type="spn" password="" port=""
+        protocol="IP" proxy="" roaming_protocol="IP" server="" type="default"
+        user="" user_editable="true" user_visible="true" />
     <apn apn="ims" authtype="1" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy=""
         mnc="07" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IPV4V6"
         server="" type="ims" user="" user_editable="true" user_visible="false" />
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="232" mmsc="http://relay.mms.telering.at"
+        mmsport="80" mmsproxy="212.095.031.050" mnc="07" mvno_match_data="" mvno_type="spn"
+        password="wap" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
+        server="" type="mms,xcap" user="wap@telering.at" user_editable="false" user_visible="true" />
     <apn apn="internet.t-mobile.at" authtype="1" carrier="Internet" class="" mcc="232"
         mmsc="" mmsport="" mmsproxy="" mnc="07" mvno_match_data="" mvno_type="" password="tm" port=""
         protocol="IPV4V6" proxy="" roaming_protocol="IP" server="" type="default"
@@ -1795,10 +2019,22 @@
         mmsproxy="010.012.000.020" mnc="07" mvno_match_data="" mvno_type=""
         password="tm" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
         server="" type="mms,xcap" user="t-mobile" user_editable="false" user_visible="false" />
-    <apn apn="drei.at" authtype="1" carrier="drei.at" class="" mcc="232" mmsc="http://mmsc" mmsport="8799"
+    <apn apn="drei.at" authtype="1" carrier="Planet 3" class="" mcc="232" mmsc="http://mmsc" mmsport="8799"
         mmsproxy="213.94.78.133" mnc="10" mvno_match_data="" mvno_type="" password=""
         port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
-        type="default,mms,supl" user="" user_editable="true" user_visible="true" />
+        type="default,mms,supl,xcap" user="" user_editable="true" user_visible="true" />
+    <apn apn="ims" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy="" mnc="10"
+        password="" port="" protocol="IPV6" proxy=""
+        roaming_protocol="IPV4V6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
+    <apn apn="drei.at" authtype="1" carrier="Planet 3" class="" mcc="232" mmsc="http://mmsc" mmsport="8799"
+        mmsproxy="213.94.78.133" mnc="14" mvno_match_data="" mvno_type="" password=""
+        port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
+        type="default,mms,supl,xcap" user="" user_editable="true" user_visible="true" />
+    <apn apn="ims" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy="" mnc="14"
+        password="" port="" protocol="IPV6" proxy=""
+        roaming_protocol="IPV4V6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
     <apn apn="mms.bob.at" authtype="3" carrier="data.bob MMS" class=""
         mcc="232" mmsc="http://mmsc.bob.at" mmsport="8001" mmsproxy="194.48.124.7" mnc="11" mvno_match_data=""
         mvno_type="" password="ppp" port="" protocol="IP" proxy="" roaming_protocol="IP"
@@ -1824,6 +2060,14 @@
         mvno_type="spn" password="" port="" protocol="IP" proxy=""
         roaming_protocol="IP" server="" spn="UPC AT" type="mms" user=""
         user_editable="true" user_visible="true" />
+    <apn apn="drei.at" authtype="1" carrier="Planet 3" class="" mcc="232" mmsc="http://mmsc" mmsport="8799"
+        mmsproxy="213.94.78.133" mnc="14" mvno_match_data="" mvno_type="" password=""
+        port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
+        type="default,mms,supl,xcap" user="" user_editable="true" user_visible="true" />
+    <apn apn="ims" carrier="IMS" class="" mcc="232" mmsc="" mmsport="" mmsproxy="" mnc="14"
+        password="" port="" protocol="IPV6" proxy=""
+        roaming_protocol="IPV4V6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
     <apn apn="mass.at" carrier="spusu" class="" mcc="232" mmsc="" mmsport="" mmsproxy=""
         mnc="17" mvno_match_data="spusu" mvno_type="spn" password="" port="" protocol="IP" proxy=""
         roaming_protocol="IP" server="" spn="spusu" type="default" user=""
@@ -1882,7 +2126,7 @@
     <apn apn="mobile.o2.co.uk" authtype="1" carrier="O2 Pay Monthly" class="" mcc="234"
         mmsc="http://mmsc.mms.o2.co.uk:8002" mmsport="" mmsproxy="" mnc="10" mvno_match_data="" mvno_type=""
         password="p" port="" protocol="IPV4V6" proxy=""
-        roaming_protocol="IP" server="" spn="O2 - UK  [postpay]" type="default,supl,mms,xcap" user="o2"
+        roaming_protocol="IPV4V6" server="" spn="O2 - UK  [postpay]" type="default,supl,mms,xcap" user="o2"
         user_editable="false" user_visible="true" />
     <apn apn="payandgo.o2.co.uk" authtype="1" carrier="O2 Pay As You Go" class=""
         mcc="234" mmsc="http://mmsc.mms.o2.co.uk:8002" mmsport="" mmsproxy="" mnc="10" mvno_match_data="61"
@@ -2032,15 +2276,22 @@
         mvno_type="gid" password="" port="" protocol="IP"
         proxy="" roaming_protocol="IP"
         server="" type="default,supl,mms,xcap" user="" user_editable="false" user_visible="true" />
+
+    <apn apn="three.co.uk" carrier="HonestMMS" class="" mcc="234" mmsc="http://mms.um.three.co.uk:10021/mmsc" mmsport="8799" mmsproxy="mms.three.co.uk"
+        mnc="20" mvno_match_data="030B" mvno_type="gid"
+        password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server="" type="mms,xcap" user="" user_editable="false"
+        user_visible="true" />
+    <apn apn="gamma" carrier="Honest" class="" mcc="234" mmsc="" mmsport="" mmsproxy=""
+        mnc="20" mvno_match_data="030B" mvno_type="gid"
+        password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server="" type="default,supl" user="" user_editable="true"
+        user_visible="true" />
     <apn apn="ims" authtype="0" carrier="IMS" class="" mcc="234" mmsc="" mmsport="" mmsproxy=""
         mnc="20" mvno_match_data="030B" mvno_type="gid" password="" port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IPV4V6"
         server="" type="ims" user="" user_editable="false" user_visible="false" />
-    <apn apn="three.co.uk" carrier="gamma" class="" mcc="234" mmsc="http://mms.um.three.co.uk:10021/mmsc" mmsport="8799" mmsproxy="mms.three.co.uk"
-        mnc="20" mvno_match_data="030B" mvno_type="gid"
-        password="" port="" protocol="IP" proxy=""
-        roaming_protocol="IP" server="" type="default,supl,mms,xcap" user="" user_editable="false"
-        user_visible="true" />
+
     <apn apn="ims" authtype="0" carrier="IMS" class="" mcc="234" mmsc="" mmsport="" mmsproxy=""
         mnc="20" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IPV4V6"
@@ -2069,7 +2320,7 @@
         server="" spn="BT" type="mms" user="eesecure" user_editable="false"
         user_visible="true" />
     <apn apn="eezone" authtype="1" carrier="MMS" class="" mcc="234" mmsc="http://mms/"
-        mmsport="8080" mmsproxy="149.254.201.135" mnc="30" mvno_match_data="EE" mvno_type="pnn" password="secure"
+        mmsport="8080" mmsproxy="149.254.201.135" mnc="30" mvno_match_data="EE" mvno_type="spn" password="secure"
         port="" protocol="IP"
         proxy="" roaming_protocol="IP"
         server="" spn="EE" type="mms" user="eesecure" user_editable="false"
@@ -2086,13 +2337,13 @@
         proxy="" roaming_protocol="IP"
         server="" type="mms,xcap" user="" user_editable="false" user_visible="true" />
     <apn apn="eezone" authtype="1" carrier="Asda MMS" class="" mcc="234"
-        mmsc="http://mms/" mmsport="8080" mmsproxy="149.254.201.135" mnc="30" mvno_match_data="ASDA Mobile" mvno_type="pnn"
+        mmsc="http://mms/" mmsport="8080" mmsproxy="149.254.201.135" mnc="30" mvno_match_data="ASDA Mobile" mvno_type="spn"
         password="secure" port="" protocol="IP"
         proxy="" roaming_protocol="IP"
         server="" type="mms" user="eesecure" user_editable="false"
         user_visible="true" />
     <apn apn="everywhere" authtype="1" carrier="Internet" class="" mcc="234"
-        mmsc="" mmsport="" mmsproxy="" mnc="30" mvno_match_data="EE" mvno_type="pnn" password="secure"
+        mmsc="" mmsport="" mmsproxy="" mnc="30" mvno_match_data="EE" mvno_type="spn" password="secure"
         port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
         server="" spn="EE" type="default,supl" user="eesecure" user_editable="false"
         user_visible="true" />
@@ -2116,7 +2367,7 @@
         port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
         server="" type="default,supl" user="" user_editable="false" user_visible="true" />
     <apn apn="everywhere" authtype="1" carrier="Asda Internet" class=""
-        mcc="234" mmsc="" mmsport="" mmsproxy="" mnc="30" mvno_match_data="ASDA Mobile" mvno_type="pnn"
+        mcc="234" mmsc="" mmsport="" mmsproxy="" mnc="30" mvno_match_data="ASDA Mobile" mvno_type="spn"
         password="secure" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
         server="" spn="Asda Mobile" type="default,supl" user="eesecure"
         user_editable="false" user_visible="true" />
@@ -2129,11 +2380,11 @@
         proxy="" roaming_protocol="IPV4V6"
         server="" type="ims" user="" user_editable="false" user_visible="false" />
     <apn apn="SOS" authtype="1" carrier="SOS(wifi)" class="" mcc="234" mmsc="" mmsport=""
-        mmsproxy="" mnc="30" mvno_match_data="EE" mvno_type="pnn" network_type_bitmask="18" password=""
+        mmsproxy="" mnc="30" mvno_match_data="EE" mvno_type="spn" network_type_bitmask="18" password=""
         port="" protocol="IPV4V6" proxy="" roaming_protocol="IP" server=""
         type="emergency" user="" user_editable="false" user_visible="false" />
     <apn apn="" authtype="1" carrier="SOS" class="" mcc="234" mmsc="" mmsport="" mmsproxy=""
-        mnc="30" mvno_match_data="EE" mvno_type="pnn" password="" port="" protocol="IPV4V6"
+        mnc="30" mvno_match_data="EE" mvno_type="spn" password="" port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IP" server="" type="emergency" user=""
         user_editable="false" user_visible="false" />
     <apn apn="ims" authtype="1" carrier="IMS" class="" mcc="234" mmsc="" mmsport="" mmsproxy=""
@@ -2145,7 +2396,7 @@
         proxy="" roaming_protocol="IP"
         server="" type="ims" user="" user_editable="true" user_visible="false" />
     <apn apn="ims" authtype="1" carrier="IMS" class="" mcc="234" mmsc="" mmsport="" mmsproxy=""
-        mnc="30" mvno_match_data="ASDA Mobile" mvno_type="pnn" password="" port="" protocol="IPV4V6"
+        mnc="30" mvno_match_data="ASDA Mobile" mvno_type="spn" password="" port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IP"
         server="" type="ims" user="" user_editable="true"
         user_visible="false" />
@@ -2160,12 +2411,12 @@
         roaming_protocol="IP" server="" type="xcap" user="eesecure" user_editable="true"
         user_visible="false" />
     <apn apn="eezone" authtype="1" carrier="xcap" class="" mcc="234" mmsc=""
-        mmsport="" mmsproxy="" mnc="30" mvno_match_data="ASDA Mobile" mvno_type="pnn" password="secure" port=""
+        mmsport="" mmsproxy="" mnc="30" mvno_match_data="ASDA Mobile" mvno_type="spn" password="secure" port=""
         protocol="IP" proxy=""
         roaming_protocol="IP" server="" type="xcap" user="eesecure"
         user_editable="true" user_visible="false" />
     <apn apn="eezone" authtype="1" carrier="xcap" class="" mcc="234" mmsc=""
-        mmsport="" mmsproxy="" mnc="30" mvno_match_data="EE" mvno_type="pnn" password="secure" port=""
+        mmsport="" mmsproxy="" mnc="30" mvno_match_data="EE" mvno_type="spn" password="secure" port=""
         protocol="IP" proxy=""
         roaming_protocol="IP" server="" type="xcap" user="eesecure" user_editable="true"
         user_visible="false" />
@@ -2183,7 +2434,7 @@
         roaming_protocol="IP" server="" type="emergency" user="" user_editable="false"
         user_visible="false" />
     <apn apn="ims" authtype="1" carrier="IMS" class="" mcc="234" mmsc="" mmsport="" mmsproxy=""
-        mnc="30" mvno_match_data="EE" mvno_type="pnn" password="" port="" protocol="IPV4V6"
+        mnc="30" mvno_match_data="EE" mvno_type="spn" password="" port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IP"
         server="" type="ims" user="" user_editable="false" user_visible="false" />
     <apn apn="eezone" authtype="1" carrier="MMS" class="" mcc="234" mmsc="http://mms/"
@@ -2264,24 +2515,24 @@
         user_editable="true" user_visible="true" />
     <apn apn="mobile.sky" authtype="0" carrier="Sky Internet" class="" mcc="234" mmsc="" mmsport=""
         mmsproxy="" mnc="57" mvno_match_data="" mvno_type="" password="" port=""
-        protocol="IP" proxy="" roaming_protocol="IP" server="" spn="SKY"
-        type="default,supl" user="" user_editable="false" user_visible="true" />
-    <apn apn="ims" authtype="0" carrier="IMS" class="" mcc="234" mmsc="" mmsport="" mmsproxy=""
-        mnc="57" mvno_match_data="" mvno_type="" password="" port="" protocol="IP"
-        proxy="" roaming_protocol="IP"
+        protocol="IPV4V6" proxy="" roaming_protocol="IPV4V6" server="" spn="SKY"
+        type="default,ia,supl" user="" user_editable="true" user_visible="true" />
+    <apn apn="ims" authtype="0" carrier="Sky IMS" class="" mcc="234" mmsc="" mmsport="" mmsproxy=""
+        mnc="57" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6"
+        proxy="" roaming_protocol="IPV4V6"
         server="" type="ims" user="" user_editable="false" user_visible="false" />
-    <apn apn="mms.mobile.sky" authtype="0" carrier="SKY MMS" class="" mcc="234" mmsc="http://185.110.178.96:38090/was"
+    <apn apn="mms.mobile.sky" authtype="0" carrier="Sky MMS" class="" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|19|20" mcc="234" mmsc="http://185.110.178.96:38090/was"
         mmsport="9028" mmsproxy="185.110.178.97" mnc="57" mvno_match_data=""
-        mvno_type="" password="" port="" protocol="IP"
-        proxy="" roaming_protocol="IP" server=""
-        spn="Sky" type="mms" user="" user_editable="false" user_visible="true" />
-    <apn apn="ut.mobile.sky" carrier="Ut" class="" mcc="234" mmsc="" mmsport="" mmsproxy=""
-        mnc="57" mvno_match_data="" mvno_type="" password="" port="" protocol="IP" proxy=""
-        roaming_protocol="IP" server=""
+        mvno_type="" password="" port="" protocol="IPV4V6"
+        proxy="" roaming_protocol="IPV4V6" server=""
+        spn="Sky" type="mms" user="" user_editable="false" user_visible="false" />
+    <apn apn="ut.mobile.sky" carrier="Sky Ut" class="" mcc="234" mmsc="" mmsport="" mmsproxy=""
+        mnc="57" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server=""
         type="xcap" user="" user_editable="false" user_visible="false" />
-    <apn apn="wifi.mms.mobile.sky" carrier="MMS over WiFi" class="" mcc="234" mmsc=""
-        mmsport="" mmsproxy="" mnc="57" mvno_match_data="" mvno_type="" password="" port="" protocol="IP"
-        proxy="" roaming_protocol="IP" server="" type="mms" user=""
+    <apn apn="wifi.mms.mobile.sky" carrier="Sky MMS WiFi" class="" mcc="234" mmsc="" bearer_bitmask="18"
+        mmsport="" mmsproxy="" mnc="57" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6"
+        proxy="" roaming_protocol="IPV4V6" server="" type="mms" user=""
         user_editable="false" user_visible="false" />
     <apn apn="3gpronto" carrier="Manx Telecom" class="" mcc="234" mmsc="http://mms.manxpronto.net:8002" mmsport=""
         mmsproxy="" mnc="58" mvno_match_data="" mvno_type=""
@@ -2304,19 +2555,19 @@
         mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6" proxy=""
         roaming_protocol="IPV4V6" server=""
         type="ims" user="" user_editable="true" user_visible="false" />
-    <apn apn="mms" authtype="1" carrier="MMS" class="" mcc="238" mmsc="http://mmsc.tdc.dk:8002" mmsport="8080"
+    <apn apn="mms" authtype="1" bearer_bitmask="" carrier="MMS" class="" mcc="238" mmsc="http://mmsc.tdc.dk:8002" mmsport="8080"
         mmsproxy="inetproxy.tdc.dk" mnc="01" mvno_match_data="" mvno_type="" password=""
         port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
         type="mms" user="" user_editable="true" user_visible="true" />
-    <apn apn="internet" authtype="1" carrier="Internet" class="" mcc="238" mmsc="" mmsport=""
+    <apn apn="internet" authtype="1" bearer_bitmask="" carrier="Internet" class="" mcc="238" mmsc="" mmsport=""
         mmsproxy="" mnc="01" mvno_match_data="" mvno_type="" password="" port=""
         protocol="IPV4V6" proxy="" roaming_protocol="IPV4V6" server="" type="default,supl"
         user="" user_editable="true" user_visible="true" />
-    <apn apn="ims" carrier="IMS" class="" mcc="238" mnc="01" protocol="IPV6"
+    <apn apn="ims" bearer_bitmask="" carrier="IMS" class="" mcc="238" mnc="01" protocol="IPV6"
         roaming_protocol="IPV6" type="ims" user_editable="true" user_visible="false" />
-    <apn apn="xcap" carrier="HOS" class="" mcc="238" mnc="01" protocol="IPV6" roaming_protocol="IP" type="xcap"        user_editable="false" user_visible="false" />
-    <apn apn="sos" carrier="SOS"  mcc="238"  mnc="01" protocol="IPV6" type="emergency" user_editable="false" user_visible="false" />
-    <apn apn="telenor" authtype="1" carrier="CBB MMS" class="" mcc="238" mmsc="http://mms.telenor.dk" mmsport="8080"
+    <apn apn="xcap" bearer_bitmask="" carrier="HOS" class="" mcc="238" mnc="01" protocol="IPV6" roaming_protocol="IP" type="xcap"        user_editable="false" user_visible="false" />
+    <apn apn="sos" bearer_bitmask="" carrier="SOS"  mcc="238"  mnc="01" protocol="IPV6" type="emergency" user_editable="false" user_visible="false" />
+    <apn apn="telenor" authtype="1" bearer_bitmask="" carrier="CBB MMS" class="" mcc="238" mmsc="http://mms.telenor.dk" mmsport="8080"
         mmsproxy="212.88.64.8" mnc="02" mvno_match_data="" mvno_type="" password=""
         port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
         type="mms" user="" user_editable="true" user_visible="true" />
@@ -2350,18 +2601,18 @@
         user_visible="false" />
     <apn apn="ims" carrier="3 DK IMS" mcc="238" mnc="06" protocol="IPV4V6" roaming_protocol="IPV4V6"
         type="ims" />
-    <apn apn="mms" authtype="1" carrier="MMS" class="" mcc="238" mmsc="http://mmsc.tdc.dk:8002" mmsport="8080"
+    <apn apn="mms" authtype="1" bearer_bitmask="" carrier="MMS" class="" mcc="238" mmsc="http://mmsc.tdc.dk:8002" mmsport="8080"
         mmsproxy="inetproxy.tdc.dk" mnc="10" mvno_match_data="" mvno_type="" password=""
         port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
         type="mms" user="" user_editable="true" user_visible="true" />
-    <apn apn="internet" authtype="1" carrier="Internet" class="" mcc="238" mmsc="" mmsport=""
+    <apn apn="internet" authtype="1" bearer_bitmask="" carrier="Internet" class="" mcc="238" mmsc="" mmsport=""
         mmsproxy="" mnc="10" mvno_match_data="" mvno_type="" password="" port=""
         protocol="IPV4V6" proxy="" roaming_protocol="IPV4V6" server="" type="default,supl"
         user="" user_editable="true" user_visible="true" />
-    <apn apn="ims" carrier="IMS" class="" mcc="238" mnc="10" protocol="IPV6"
+    <apn apn="ims" bearer_bitmask="" carrier="IMS" class="" mcc="238" mnc="10" protocol="IPV6"
         roaming_protocol="IPV6" type="ims" user_editable="true" user_visible="false" />
-    <apn apn="xcap" carrier="HOS" class="" mcc="238" mnc="10" protocol="IPV6" roaming_protocol="IP" type="xcap"        user_editable="false" user_visible="false" />
-    <apn apn="sos" carrier="SOS"  mcc="238"  mnc="10" protocol="IPV6" type="emergency" user_editable="false" user_visible="false" />
+    <apn apn="xcap" bearer_bitmask="" carrier="HOS" class="" mcc="238" mnc="10" protocol="IPV6" roaming_protocol="IP" type="xcap"        user_editable="false" user_visible="false" />
+    <apn apn="sos" bearer_bitmask="" carrier="SOS"  mcc="238"  mnc="10" protocol="IPV6" type="emergency" user_editable="false" user_visible="false" />
     <apn apn="data.lycamobile.dk" carrier="Lyca Internet" class="" mcc="238"
         mmsc="" mmsport="" mmsproxy="" mnc="12" mvno_match_data="" mvno_type="" password="plus" port=""
         protocol="IP" proxy="" roaming_protocol="IP" server="" type="default"
@@ -2486,61 +2737,57 @@
         password="" port="" protocol="IP" proxy="" roaming_protocol="IP"
         server="" type="default,mms,supl" user="" user_editable="true" user_visible="true" />
     <apn apn="internet" carrier="Internet" class="" mcc="240" mmsc="" mmsport="" mmsproxy=""
-        mnc="06" mvno_match_data="24006" mvno_type="imsi" password="" port="" protocol="IPV4V6"
-        proxy="" roaming_protocol="IPV4V6" server="" type="default,ia,supl" user=""
+        mnc="06" mvno_match_data="24006" mvno_type="imsi" password="" port="" protocol="IP"
+        proxy="" roaming_protocol="IP" server="" type="default,supl" user=""
         user_editable="true" user_visible="true" />
     <apn apn="mms" carrier="MMS" class="" mcc="240" mmsc="http://mms.media" mmsport="" mmsproxy="" mnc="06"
-        mvno_match_data="24006" mvno_type="imsi" password="" port="" protocol="IPV4V6"
-        proxy="" roaming_protocol="IPV4V6" server="" type="mms" user=""
+        mvno_match_data="24006" mvno_type="imsi" password="" port="" protocol="IP"
+        proxy="" roaming_protocol="IP" server="" type="mms" user=""
         user_editable="true" user_visible="true" />
-    <apn apn="ims" carrier="Vimla IMS" class="" mcc="240" mmsc="" mmsport="" mmsproxy="" mnc="06"
+    <apn apn="ims" carrier="IMS" class="" mcc="240" mmsc="" mmsport="" mmsproxy="" mnc="06"
         mvno_match_data="24006" mvno_type="imsi" password="" port="" protocol="IPV4V6" proxy=""
         roaming_protocol="IPV4V6" server=""
         type="ims" user="" user_editable="false" user_visible="false" />
-    <apn apn="hos" carrier="Vimla Ut" class="" mcc="240" mmsc="" mmsport="" mmsproxy=""
-        mnc="06" mvno_match_data="24006" mvno_type="imsi" password="" port="" protocol="IPV4V6" proxy=""
-        roaming_protocol="IPV4V6" server=""
-        type="xcap" user="" user_editable="false" user_visible="false" />
     <apn apn="internet.tele2.se" carrier="Tele2 Data" class="" mcc="240" mmsc="http://mmsc.tele2.se" mmsport="8080" mmsproxy="mmsproxy.tele2.se"
         mnc="07" mvno_match_data="" mvno_type="" password=""
         port="" protocol="IPV4V6" proxy="" roaming_protocol="IPV4V6"
         server="" type="default,mms,supl" user="" user_editable="true" user_visible="true" />
-    <apn apn="mobile.sky" authtype="0" carrier="SKY" class="" mcc="240" mmsc="" mmsport=""
+    <apn apn="mobile.sky" authtype="0" carrier="Sky Internet" class="" mcc="240" mmsc="" mmsport=""
         mmsproxy="" mnc="07" mvno_match_data="0C" mvno_type="gid" password="" port=""
-        protocol="IP" proxy="" roaming_protocol="IP" server="" type="default,supl"
-        user="" user_editable="false" user_visible="true" />
-    <apn apn="mms.mobile.sky" authtype="0" carrier="SKY MMS" class="" mcc="240" mmsc="http://185.110.178.96:38090/was"
+        protocol="IPV4V6" proxy="" roaming_protocol="IPV4V6" server="" type="default,ia,supl"
+        user="" user_editable="true" user_visible="true" />
+    <apn apn="mms.mobile.sky" authtype="0" carrier="Sky MMS" class="" mcc="240" mmsc="http://185.110.178.96:38090/was"
         mmsport="9028" mmsproxy="185.110.178.97" mnc="07" mvno_match_data="0C"
-        mvno_type="gid" password="" port="" protocol="IP" proxy=""
-        roaming_protocol="IP" server="" type="mms" user="" user_editable="false"
-        user_visible="true" />
-    <apn apn="ims" authtype="0" carrier="IMS" class="" mcc="240" mmsc="" mmsport="" mmsproxy=""
-        mnc="07" mvno_match_data="0C" mvno_type="gid" password="" port="" protocol="IP"
-        proxy="" roaming_protocol="IP"
+        mvno_type="gid" password="" port="" protocol="IPV4V6" proxy="" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|19|20"
+        roaming_protocol="IPV4V6" server="" type="mms" user="" user_editable="false"
+        user_visible="false" />
+    <apn apn="ims" authtype="0" carrier="Sky IMS" class="" mcc="240" mmsc="" mmsport="" mmsproxy=""
+        mnc="07" mvno_match_data="0C" mvno_type="gid" password="" port="" protocol="IPV4V6"
+        proxy="" roaming_protocol="IPV4V6"
         server="" type="ims" user="" user_editable="false" user_visible="false" />
-    <apn apn="ut.mobile.sky" carrier="Ut" class="" mcc="240" mmsc="" mmsport="" mmsproxy=""
-        mnc="07" mvno_match_data="0C" mvno_type="gid" password="" port="" protocol="IP" proxy=""
-        roaming_protocol="IP" server=""
+    <apn apn="ut.mobile.sky" carrier="Sky Ut" class="" mcc="240" mmsc="" mmsport="" mmsproxy=""
+        mnc="07" mvno_match_data="0C" mvno_type="gid" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IPV4V6" server=""
         type="xcap" user="" user_editable="false" user_visible="false" />
-    <apn apn="wifi.mms.mobile.sky" carrier="MMS over WiFi" class="" mcc="240" mmsc=""
-        mmsport="" mmsproxy="" mnc="07" mvno_match_data="0C" mvno_type="gid" password="" port="" protocol="IP"
-        proxy="" roaming_protocol="IP" server="" type="mms" user=""
-        user_editable="false" user_visible="true" />
+    <apn apn="wifi.mms.mobile.sky" carrier="Sky MMS WiFi" class="" mcc="240" mmsc=""
+        mmsport="" mmsproxy="" mnc="07" mvno_match_data="0C" mvno_type="gid" password="" port="" protocol="IPV4V6"
+        proxy="" roaming_protocol="IPV4V6" server="" type="mms" user="" bearer_bitmask="18"
+        user_editable="false" user_visible="false" />
     <apn apn="services.telenor.se" carrier="Telenor Mobilsurf" class="" mcc="240"
         mmsc="" mmsport="" mmsproxy="" mnc="08" mvno_match_data="24008" mvno_type="imsi" password="" port=""
         protocol="IPV4V6" proxy="" roaming_protocol="IPV4V6" server=""
-        type="default,ia,supl" user="" user_editable="true" user_visible="true" />
+        type="default,supl" user="" user_editable="true" user_visible="true" />
     <apn apn="mms" carrier="Telenor MMS" class="" mcc="240" mmsc="http://mms" mmsport="8799" mmsproxy="172.30.253.241"
         mnc="08" mvno_match_data="24008" mvno_type="imsi" password="" port="" protocol="IP"
         proxy="" roaming_protocol="IP" server="" type="mms" user=""
         user_editable="true" user_visible="true" />
-    <apn apn="ims" carrier="Telenor IMS" class="" mcc="240" mmsc="" mmsport="" mmsproxy="" mnc="08"
+    <apn apn="ims" carrier="IMS" class="" mcc="240" mmsc="" mmsport="" mmsproxy="" mnc="08"
         mvno_match_data="24008" mvno_type="imsi" password="" port="" protocol="IPV4V6" proxy=""
         roaming_protocol="IPV4V6" server=""
         type="ims" user="" user_editable="false" user_visible="false" />
-    <apn apn="hos" carrier="Telenor Ut" class="" mcc="240" mmsc="" mmsport="" mmsproxy="" mnc="08"
-        mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6" proxy=""
-        roaming_protocol="IPV4V6" server=""
+    <apn apn="hos" carrier="HOS" class="" mcc="240" mmsc="" mmsport="" mmsproxy="" mnc="08"
+        mvno_match_data="" mvno_type="" password="" port="" protocol="IPV6" proxy=""
+        roaming_protocol="IP" server=""
         type="xcap" user="" user_editable="false" user_visible="false" />
     <apn apn="data.lycamobile.se" carrier="Lyca Internet" class="" mcc="240"
         mmsc="" mmsport="" mmsproxy="" mnc="12" mvno_match_data="" mvno_type="" password="plus" port=""
@@ -2550,47 +2797,23 @@
         mmsproxy="" mnc="24" mvno_match_data="" mvno_type="" password="" port="" protocol="IP"
         proxy="" roaming_protocol="IP" server="" type="default" user=""
         user_editable="true" user_visible="true" />
-    <apn apn="telenor.smart" authtype="1" carrier="Telenor Internet" class="" mcc="242"
-        mmsc="http://mmsc/" mmsport="8080" mmsproxy="mms-proxy.telenor.no" mnc="01" mvno_match_data=""
-        mvno_type="" password="" port="" protocol="IP" proxy=""
-        roaming_protocol="IP" server="" type="default,supl,mms" user="" user_editable="true"
+    <apn apn="telenor.smart" carrier="Telenor Smart" class="" mcc="242"
+        mmsc="" mmsport="" mmsproxy="" mnc="01" mvno_match_data=""
+        mvno_type="" password="" port="" protocol="IPV4V6" proxy=""
+        roaming_protocol="IP" server="" type="default" user="" user_editable="true"
         user_visible="true" />
-    <apn apn="Telenor.mbb" carrier="Telenor" class="" mcc="242" mmsc="" mmsport=""
-        mmsproxy="" mnc="01" mvno_match_data="" mvno_type="" password="" port="" protocol="IP"
-        proxy="" roaming_protocol="IP" server="" type="default" user=""
-        user_editable="true" user_visible="true" />
-    <apn apn="mms.ventelo.no" carrier="Ventelo MMS" class="" mcc="242"
-        mmsc="http://mmsc/" mmsport="8080" mmsproxy="10.10.10.11" mnc="01" mvno_match_data="" mvno_type=""
-        password="1111" port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
-        type="mms" user="ventelo" user_editable="true" user_visible="true" />
-    <apn apn="internet.ventelo.no" carrier="Ventelo" class="" mcc="242" mmsc=""
-        mmsport="" mmsproxy="" mnc="01" mvno_match_data="" mvno_type="" password="" port="" protocol="IP"
-        proxy="" roaming_protocol="IP" server="" type="default" user=""
-        user_editable="true" user_visible="true" />
-    <apn apn="telenor" carrier="Talkmore MMS" class="" mcc="242" mmsc="http://mmsc/" mmsport="8080"
-        mmsproxy="10.10.10.11" mnc="01" mvno_match_data="" mvno_type="" password="dj" port=""
-        protocol="IP" proxy="" roaming_protocol="IP" server="" type="mms"
-        user="dj" user_editable="true" user_visible="true" />
-    <apn apn="telenor" carrier="Talkmore" class="" mcc="242" mmsc="" mmsport="" mmsproxy=""
-        mnc="01" mvno_match_data="" mvno_type="" password="" port="" protocol="IP"
-        proxy="" roaming_protocol="IP" server="" type="default,supl" user=""
-        user_editable="true" user_visible="true" />
-    <apn apn="telenor" carrier="Mobitalk MMS" class="" mcc="242" mmsc="http://mmsc/" mmsport="8080"
-        mmsproxy="10.10.10.11" mnc="01" mvno_match_data="" mvno_type="" password="dj" port=""
-        protocol="IP" proxy="" roaming_protocol="IP" server="" type="mms"
-        user="dj" user_editable="true" user_visible="true" />
-    <apn apn="telenor" carrier="Mobitalk Internet" class="" mcc="242" mmsc=""
-        mmsport="" mmsproxy="" mnc="01" mvno_match_data="" mvno_type="" password="dj" port="8080"
-        protocol="IP" proxy="10.10.10.10" roaming_protocol="IP" server="" type="default,supl"
-        user="dj" user_editable="true" user_visible="true" />
-    <apn apn="mms.ventelo.no" carrier="Ludo MMS" class="" mcc="242" mmsc="http://mmsc/"
-        mmsport="8080" mmsproxy="10.10.10.11" mnc="01" mvno_match_data="" mvno_type="" password="1111"
-        port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
-        type="mms" user="ventelo" user_editable="true" user_visible="true" />
-    <apn apn="internet.ventelo.no" carrier="Ludo Internet" class="" mcc="242" mmsc=""
-        mmsport="" mmsproxy="" mnc="01" mvno_match_data="" mvno_type="" password="" port="" protocol="IP"
-        proxy="" roaming_protocol="IP" server="" type="default,supl" user=""
-        user_editable="true" user_visible="true" />
+    <apn apn="ims" carrier="IMS" class="" mcc="242" mmsc="" mmsport="" mmsproxy="" mnc="01"
+        mvno_match_data="" mvno_type="" password="" port="" protocol="IPV6" proxy=""
+        roaming_protocol="IPV6" server=""
+        type="ims" user="" user_editable="false" user_visible="false" />
+    <apn apn="telenor.mms" carrier="Telenor MMS" class="" mcc="242"
+        mmsc="http://mmsc/" mmsport="8080" mmsproxy="mms-proxy.telenor.no" mnc="01" mvno_match_data="" mvno_type=""
+        password="" port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
+        type="mms" user="" user_editable="true" user_visible="true" />
+    <apn apn="hos" carrier="HOS" class="" mcc="242" mmsc="" mmsport="" mmsproxy="" mnc="01"
+        mvno_match_data="" mvno_type="" password="" port="" protocol="IPV6" proxy=""
+        roaming_protocol="IPV6" server=""
+        type="xcap" user="" user_editable="false" user_visible="false" />
     <apn apn="telia" authtype="1" carrier="Telia Internett" class="" mcc="242" mmsc=""
         mmsport="" mmsproxy="" mnc="02" mvno_match_data="Telia N" mvno_type="spn" password="" port=""
         protocol="IPV4V6" proxy="" roaming_protocol="IPV4V6" server="" type="default,supl"
@@ -2663,6 +2886,10 @@
         mnc="05" mvno_match_data="" mvno_type="" password="" port=""
         protocol="IP" proxy="" roaming_protocol="IP" server="" type="mms"
         user="" user_editable="true" user_visible="true" />
+    <apn apn="xcap" carrier="Elisa XCAP" class="" mcc="244" mmsc="" mmsport=""
+        mmsproxy="" mnc="05" mvno_match_data="" mvno_type="" password="" port=""
+        protocol="IPV4V6" proxy="" roaming_protocol="IPV4V6" server="" type="xcap"
+        user="" user_editable="false" user_visible="false" />
     <apn apn="internet" authtype="1" carrier="Elisa FI" class="" mcc="244" mmsc="" mmsport=""
         mmsproxy="" mnc="05" mvno_match_data="" mvno_type="" password="" port=""
         protocol="IP" proxy="" roaming_protocol="IP" server="" type="default,supl"
@@ -3005,17 +3232,13 @@
         mmsport="" mmsproxy="" mnc="01" mvno_match_data="" mvno_type="" password="" port=""
         protocol="IP" proxy="" roaming_protocol="IP" server="" type="default"
         user="" user_editable="true" user_visible="true" />
-    <apn apn="mms" authtype="1" carrier="MMS" class="" mcc="260" mmsc="http://mms/servlets/mms" mmsport="8080" mmsproxy="213.158.194.226"
-        mnc="02" mvno_match_data="" mvno_type="" password=""
-        port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
-        type="mms" user="" user_editable="true" user_visible="true" />
     <apn apn="internet" authtype="1" carrier="Internet" class="" mcc="260" mmsc="" mmsport=""
         mmsproxy="" mnc="02" mvno_match_data="" mvno_type="" password="" port=""
         protocol="IPV4V6" proxy="" roaming_protocol="IP" server="" type="default,supl"
         user="" user_editable="true" user_visible="true" />
     <apn apn="ims" carrier="IMS" class="" mcc="260" mmsc="" mmsport="" mmsproxy="" mnc="02"
         mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6" proxy=""
-        roaming_protocol="IP" server=""
+        roaming_protocol="IPV4V6" server=""
         type="ims" user="" user_editable="false" user_visible="false" />
     <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="260" mmsc="http://mms/servlets/mms" mmsport="8080" mmsproxy="213.158.194.226"
         mnc="02" mvno_match_data="" mvno_type="" password=""
@@ -3122,12 +3345,26 @@
         protocol="IPV4V6" proxy=""
         roaming_protocol="IPV4V6" server="" type="default,supl,xcap" user="" user_editable="false"
         user_visible="true" />
+    <apn apn="event.vodafone.de" carrier="VF DE Event" class="" mcc="262" mmsc="http://139.7.24.1/servlets/mms"
+        mmsport="80" mmsproxy="139.7.29.17" mnc="02" mvno_match_data="" mvno_type=""
+        password="" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
+        server="" type="mms" user="" user_editable="false" user_visible="true" />
     <apn apn="ims" carrier="Vodafone DE IMS" class="" mcc="262" mmsc="" mmsport=""
         mmsproxy="" mnc="02" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IPV6"
         server="" type="ims" user="" user_editable="false" user_visible="false" />
-    <apn apn="internet" carrier="o2 Internet" class=""
+    <apn apn="" carrier="IA" mcc="262" mnc="02" protocol="IPV4V6" type="ia"
+        user_editable="false" user_visible="false" />
+    <apn apn="internet"  authtype="0" carrier="o2 Internet" class=""
         mcc="262" mmsc="http://10.81.0.7:8002" mmsport="8080" mmsproxy="82.113.100.5" mnc="03" mvno_match_data="" mvno_type="" password=""
+        port="" protocol="IPV4V6" proxy="" roaming_protocol="IPV4V6" server=""
+        type="default,mms" user="" user_editable="true" user_visible="true" />
+    <apn apn="internet"  authtype="0" carrier="o2 Internet" class=""
+        mcc="262" mmsc="http://10.81.0.7:8002" mmsport="8080" mmsproxy="82.113.100.5" mnc="07" mvno_match_data="" mvno_type="" password=""
+        port="" protocol="IPV4V6" proxy="" roaming_protocol="IPV4V6" server=""
+        type="default,mms" user="" user_editable="true" user_visible="true" />
+    <apn apn="internet"  authtype="0" carrier="o2 Internet" class=""
+        mcc="262" mmsc="http://10.81.0.7:8002" mmsport="8080" mmsproxy="82.113.100.5" mnc="11" mvno_match_data="" mvno_type="" password=""
         port="" protocol="IPV4V6" proxy="" roaming_protocol="IPV4V6" server=""
         type="default,mms" user="" user_editable="true" user_visible="true" />
     <apn apn="ims" carrier="Telekom Deutschland" class="" mcc="262" mmsc="" mmsport=""
@@ -3147,25 +3384,38 @@
         mmsproxy="" mnc="06" mvno_match_data="44" mvno_type="gid" password="" port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IPV4V6"
         server="" type="ims" user="" user_editable="false" user_visible="false" />
-    <apn apn="internet" authtype="0" carrier="o2 Internet" class="" mcc="262" mmsc="http://10.81.0.7:8002"
-        mmsport="8080" mmsproxy="82.113.100.5" mnc="07" mvno_match_data="" mvno_type=""
-        password="" port="" protocol="IP" proxy="" roaming_protocol="IP"
-        server="" type="default,mms,xcap" user="" user_editable="true" user_visible="true" />
     <apn apn="web32.testnetz-vd2.de" authtype="3" carrier="VF DE Web" class="" mcc="262"
         mmsc="" mmsport="" mmsproxy="" mnc="09" mvno_match_data="" mvno_type="" password=""
         port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IPV4V6"
-        server="" type="default,supl,xcap" user="" user_editable="false" user_visible="true" />
+        server="" type="default,supl,xcap" user="" user_editable="true" user_visible="true" />
     <apn apn="ims32.testnetz-vd2.de" carrier="Vodafone DE IMS" class="" mcc="262"
         mmsc="" mmsport="" mmsproxy="" mnc="09" mvno_match_data="" mvno_type="" password="" port=""
         protocol="IPV4V6" proxy=""
         roaming_protocol="IPV4V6" server=""
-        type="ims" user="" user_editable="false" user_visible="false" />
+        type="ims" user="" user_editable="true" user_visible="true" />
     <apn apn="event.vodafone.de" authtype="0" carrier="VF DE Event" class="" mcc="262"
         mmsc="http://139.7.24.1/servlets/mms" mmsport="80" mmsproxy="139.7.29.17" mnc="09" mvno_match_data=""
         mvno_type="" password="" port="" protocol="IPV4V6" proxy=""
         roaming_protocol="IP" server="" type="mms" user="" user_editable="false"
         user_visible="true" />
+    <apn apn="internet" authtype="1" carrier="internet" class=""
+        mcc="262" mmsc="" mmsport="" mmsproxy="" mnc="23" mvno_match_data="" mvno_type=""
+        password="" port="" protocol="IPV4V6" proxy="" roaming_protocol="IPV4V6"
+        server="" type="default" user="" user_editable="true" user_visible="true" />
+    <apn apn="ims" carrier="IMS" class="" mcc="262" mmsc="" mmsport=""
+        mmsproxy="" mnc="23" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6"
+        proxy="" roaming_protocol="IPV4V6"
+        server="" type="ims" user="" user_editable="false" user_visible="false" />
+    <apn apn="mms" carrier="MMS" class="" mcc="262" mmsc="http://mms.1und1-mobilfunk.de" mmsport="80" mmsproxy="2a00:0fbc:2200:c999:0109:1f87:2:1"
+        mnc="23" mvno_match_data="" mvno_type="" password=""
+        port="" protocol="IPV6" proxy="" roaming_protocol="IPV6" server=""
+        type="mms" user="" user_editable="true" user_visible="true" />
+    <apn apn="hos" authtype="1" carrier="hos" class="" mcc="262" mmsc=""
+        mmsport="" mmsproxy="" mnc="23" mvno_match_data=""
+        mvno_type="" password="" port="" protocol="IPV4V6"
+        proxy="" roaming_protocol="IPV4V6"
+        server="" type="xcap" user="" user_editable="false" user_visible="false" />
     <apn apn="truphone.com" carrier="Truphone" class="" mcc="262" mmsc="http://mmsc.truphone.com:1981/mm1" mmsport=""
         mmsproxy="" mnc="42" mvno_match_data="" mvno_type="" password=""
         port="" protocol="IP" proxy="" roaming_protocol="IP"
@@ -3247,13 +3497,13 @@
         protocol="IP" proxy="" roaming_protocol="IP" server="" type="default"
         user="web" user_editable="true" user_visible="true" />
     <apn apn="hos" carrier="POST XCAP" class="" mcc="270" mmsc="" mmsport="" mmsproxy="" mnc="01"
-        mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6" proxy=""
+        mvno_match_data="" mvno_type="" password="" port="" protocol="IPV6" proxy=""
         roaming_protocol="IP" server=""
-        type="xcap" user="" user_editable="true" user_visible="true" />
+        type="xcap" user="" user_editable="false" user_visible="false" />
     <apn apn="ims" carrier="POST IMS" class="" mcc="270" mmsc=""
         mmsport="" mmsproxy="" mnc="01" mvno_match_data="" mvno_type=""
-        password="" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
-        server="" type="ims" user="" user_editable="true" user_visible="true" />
+        password="" port="" protocol="IPV6" proxy="" roaming_protocol="IP"
+        server="" type="ims" user="" user_editable="false" user_visible="false" />
     <apn apn="internet" authtype="0" carrier="Tango Internet" class="" mcc="270" mmsc="http://mms.tango.lu"
         mmsport="8080" mmsproxy="212.66.75.3" mnc="77" mvno_match_data="Tango" mvno_type="spn"
         password="tango" port="" protocol="IP" proxy="" roaming_protocol="IP"
@@ -3262,7 +3512,7 @@
         mmsport="" mmsproxy="" mnc="77" mvno_match_data="Tango" mvno_type="spn"
         password="" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
         server="" type="ims" user="" user_editable="true" user_visible="true" />
-    <apn apn="internet" carrier="Tango MMS" class="" mcc="270" mmsc="http://mms.tango.lu"
+    <apn apn="mms" carrier="Tango MMS" class="" mcc="270" mmsc="http://mms.tango.lu"
         mmsport="8080" mmsproxy="212.66.75.3" mnc="77" mvno_match_data="Tango" mvno_type="spn" password=""
         port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
         type="mms" user="" user_editable="true" user_visible="true" />
@@ -10589,11 +10839,11 @@
         user_editable="true" user_visible="true" />
     <apn apn="VIBO" carrier="Taiwan VIBO" class="" mcc="466" mmsc="http://mms" mmsport="8080" mmsproxy="172.24.128.36"
         mnc="89" mvno_match_data="" mvno_type="" password="" port=""
-        protocol="IP" proxy="" roaming_protocol="IP" server="" type="mms,default"
+        protocol="IP" proxy="" roaming_protocol="IP" server="" type="default,supl"
         user="" user_editable="true" user_visible="true" />
     <apn apn="internet" carrier="T STAR internet" class="" mcc="466" mmsc="" mmsport=""
-        mmsproxy="" mnc="89" mvno_match_data="" mvno_type="" password="" port="" protocol="IP"
-        proxy="" roaming_protocol="IP" server="" type="default,supl" user=""
+        mmsproxy="" mnc="89" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6"
+        proxy="" roaming_protocol="IPV4V6" server="" type="default,ia,supl" user=""
         user_editable="true" user_visible="true" />
     <apn apn="viboone" carrier="VIBOONE" class="" mcc="466" mmsc="" mmsport="" mmsproxy=""
         mnc="89" mvno_match_data="" mvno_type="" password="" port="" protocol="IP"
@@ -10601,8 +10851,8 @@
         user_editable="true" user_visible="true" />
     <apn apn="internet" carrier="T STAR MMS" class="" mcc="466" mmsc="http://mms.vibo.net.tw" mmsport="8080"
         mmsproxy="172.24.128.36" mnc="89" mvno_match_data="" mvno_type="" password=""
-        port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
-        type="default" user="" user_editable="true" user_visible="true" />
+        port="" protocol="IPV4V6" proxy="" roaming_protocol="IPV4V6" server=""
+        type="mms" user="" user_editable="true" user_visible="true" />
     <apn apn="internet" carrier="CHT internet" class="" mcc="466" mmsc="" mmsport=""
         mmsproxy="" mnc="92" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IP" server="" type="default,supl" user=""
