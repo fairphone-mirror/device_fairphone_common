@@ -81,7 +81,8 @@ PRODUCT_PACKAGES += \
     FrameworksSettingsCommon \
     SettingsResCommon \
     SystemUIResCommon \
-    TelephonyResCommon
+    TelephonyResCommon \
+    WigigTetheringCommon
 
 
 # Dynamic partition
