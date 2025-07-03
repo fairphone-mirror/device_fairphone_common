@@ -32,4 +32,6 @@
     <integer name="def_wifi_scan_always_available">1</integer>
 
     <integer name="def_screen_off_timeout">30000</integer>
+
+    <string name="def_operator_applist">","</string>
 </resources>
