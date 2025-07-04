@@ -109,7 +109,8 @@ include device/qcom/sepolicy/SEPolicy.mk
 SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/system_ext/public
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += \
     $(COMMON_PATH)/sepolicy/system_ext/private \
-    $(COMMON_PATH)/sepolicy/automation_setup
+    $(COMMON_PATH)/sepolicy/automation_setup \
+    $(COMMON_PATH)/sepolicy/tuxera/private
 PRODUCT_PUBLIC_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/product/public
 PRODUCT_PRIVATE_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/product/private
 
