@@ -2540,17 +2540,15 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         </string-array>
         <boolean name="voicemail_notification_persistent_bool" value="true"/>
 
-        <string-array name="preferred_network_mode_choices" num="4">
+        <string-array name="preferred_network_mode_choices" num="3">
             <item value="Automatic (5G &amp; 4G &amp; 3G &amp; 2G)"/>
             <item value="Automatic (4G &amp; 3G &amp; 2G)"/>
             <item value="Automatic (3G &amp; 2G)"/>
-            <item value="2G Only"/>
         </string-array>
-        <string-array name="preferred_network_mode_values" num="4">
+        <string-array name="preferred_network_mode_values" num="3">
             <item value="26"/>
             <item value="9"/>
             <item value="0"/>
-            <item value="1"/>
         </string-array>
         <int name="default_network_mode" value="26"/>
 
