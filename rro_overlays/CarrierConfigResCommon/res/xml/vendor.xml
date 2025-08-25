@@ -149,7 +149,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <int name="maxMessageSize" value="307200"/>
 
         <!-- volte settings -->
-        <!--[BUG]-Modify by shaopan.tang 2022-10-14 [FP4S-688]Enable volte and vowifi -->
         <boolean name="carrier_volte_available_bool" value="true"/>
         <boolean name="enhanced_4g_lte_on_by_default_bool" value="false"/>
         <boolean name="hide_enhanced_4g_lte_bool" value="false"/>
@@ -162,11 +161,9 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="show_volte_calling_icon_in_status_bar_bool" value="false"/>
 
         <!-- wfc settings -->
-        <!--[BUG]-Modify Begin by shaopan.tang 2022-10-14 [FP4S-688]Enable volte and vowifi -->
         <boolean name="carrier_wfc_ims_available_bool" value="true"/>
         <boolean name="carrier_default_wfc_ims_enabled_bool" value="false"/>
         <boolean name="wfc_toggle_show" value="true"/>
-        <!--[BUG]-Modify End by shaopan.tang -->
         <boolean name="carrier_default_wfc_ims_roaming_enabled_bool" value="false"/>
         <string name="wifi_calling_settings_title">Wi-Fi Calling</string>
         <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true"/>
@@ -232,10 +229,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
          <boolean name="show_operator_name_in_statusbar_bool" value="true" />
 
-        <!--[BUG]-Modify by shaopan.tang 2021-08-02 [FP4-2174]Show iccid in sim status -->
         <boolean name="show_iccid_in_sim_status_bool" value="true" />
 
-        <!--[BUG]-Modify by shaopan.tang 2024-03-07 FP4T-909 CallForwarding error -->
         <int name="carrier_cfnr_timer_default_int" value="0"/>
 
         <string name="config_ims_package_override_string">com.google.android.ims</string>
@@ -275,13 +270,11 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <string name="wifi_network_ssid2">COSMOTEWiFiAuto</string>
         <string name="wifi_security_mode2">EAP</string>
         <string name="wifi_eap_method2">SIM</string>
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <int name="gea_algorithm" value="5"/>
         <int name="smsToMmsTextThreshold" value="-1"/>
         <boolean name="hide_lte_plus_data_icon_bool" value="false"/>
         <boolean name="display_hd_audio_property_bool" value="false"/>
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2023-09-12 FP4T-610 UE stops RingBackTone upon reception of 183 Session Progress -->
         <boolean name="config_ignore_183_session_progress_bool" value="true"/>
     </carrier_config>
 
@@ -350,10 +343,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
         <boolean name="carrier_ut_provisioning_required_bool" value="false" />
 
-        <!-- [BUG]-Modify by shaopan.tang [FP4-3690]Support sms over ip for vodafone nl -->
         <boolean name="sms_ims_enabled" value="true"/>
 
-        <!-- [BUG]-Modify by shaopan.tang [FP4-3540]Hide deavtive all option in call barring for vodafone nl -->
         <boolean name="call_barring_supports_deactivate_all_bool" value="false"/>
 
         <boolean name="allow_emergency_numbers_in_call_log_bool" value="true"/>
@@ -450,7 +441,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <int name="wfc_flight_mode_spn_format_idx_int" value="4"/>
          <!-- ss over ims -->
         <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <int name="gea_algorithm" value="5"/>
         <boolean name="sms_cell_broadcast_enabled" value="true" />
         <int name="smsToMmsTextThreshold" value="-1"/>
@@ -466,7 +456,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2023-09-12 FP4T-610 UE stops RingBackTone upon reception of 183 Session Progress -->
         <boolean name="config_ignore_183_session_progress_bool" value="true"/>
     </carrier_config>
 
@@ -576,14 +565,11 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
         <boolean name="carrier_ut_provisioning_required_bool" value="false" />
         <string name="default_vm_number_string">1233</string>
-        <!--[BUG]-Modify by shaopan.tang 2021-08-13 [FP4-2292]Custom vm roaming number for kpn -->
         <string name="default_vm_number_roaming_string">+31 612 00 12 33</string>
         <boolean name="bluetooth_default_on" value="false"/>
 
-        <!--[BUG]-Modify by shaopan.tang 2023-08-03 FP4T-580 show HD when 2G for kpn -->
         <boolean name="display_hd_audio_property_bool" value="true"/>
         <boolean name="gsm_cdma_calls_can_be_hd_audio" value="true" />
-        <!--[BUG]-Modify by shaopan.tang 2023-09-07 FP4T-712 show HD+ when swb for kpn -->
         <boolean name="display_hd_plus_icon_bool" value="true"/>
 
         <!-- emergency call over ims -->
@@ -591,12 +577,10 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 		<!-- <string name="home_page">http://www.kpnvandaag.nl</string>-->
     </carrier_config>
 
-    <!--[BUG]-Modify-Begin by shaopan.tang 2021-08-13 [FP4-2292]Custom vm roaming number for Telfort -->
     <carrier_config mcc="204" mnc="12">
         <string name="default_vm_number_string">1233</string>
         <string name="default_vm_number_roaming_string">+31 626 00 12 33</string>
     </carrier_config>
-    <!--[BUG]-Modify-End by shaopan.tang -->
 
     <carrier_config mcc="204" mnc="69">
         <boolean name="carrier_volte_available_bool" value="true" />
@@ -720,7 +704,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="sms_ims_enabled" value="true"/>
         <boolean name="sms_cell_broadcast_enabled" value="true" />
 
-        <!--[BUG]-Modify by shaopan.tang 2023-08-22 FP4T-653 show HD for orange -->
         <boolean name="display_hd_audio_property_bool" value="true"/>
         <boolean name="gsm_cdma_calls_can_be_hd_audio" value="true" />
         <boolean name="wifi_calls_can_be_hd_audio" value="true" />
@@ -800,9 +783,7 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
     <!-- Carrier OFR -->
     <carrier_config mcc="208" mnc="01">
-        <!--[BUG]-Modify-Begin by shaopan.tang 2022-12-26 [FP4S-784]SMS ERROR SIP 403 When Roaming -->
         <boolean name="fallback_sms_not_allowed_in_roaming" value="false" />
-        <!--[BUG]-Modify-End by shaopan.tang -->
         <boolean name="carrier_volte_available_bool" value="true"/>
         <boolean name="vilte_data_is_metered_bool" value="false"/>
         <boolean name="carrier_supports_ss_over_ut_bool" value="true"/>
@@ -853,7 +834,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <string name="wifi_calling_settings_title">Appels Wi-Fi</string>
         <string name="status_hint_label_wifi_call">Appels Wi-Fi</string>
 
-        <!--[BUG]-Modify by shaopan.tang 2023-08-22 FP4T-653 show HD for orange -->
         <boolean name="display_hd_audio_property_bool" value="true"/>
         <boolean name="gsm_cdma_calls_can_be_hd_audio" value="true" />
         <boolean name="wifi_calls_can_be_hd_audio" value="true" />
@@ -865,9 +845,7 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
     <!-- Carrier OFR -->
     <carrier_config mcc="208" mnc="02">
-        <!--[BUG]-Modify-Begin by shaopan.tang 2022-12-26 [FP4S-784]SMS ERROR SIP 403 When Roaming -->
         <boolean name="fallback_sms_not_allowed_in_roaming" value="false" />
-        <!--[BUG]-Modify-End by shaopan.tang -->
         <boolean name="carrier_volte_available_bool" value="true"/>
         <boolean name="vilte_data_is_metered_bool" value="false"/>
         <boolean name="carrier_supports_ss_over_ut_bool" value="true"/>
@@ -919,7 +897,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <string name="wifi_calling_settings_title">Appels Wi-Fi</string>
         <string name="status_hint_label_wifi_call">Appels Wi-Fi</string>
 
-        <!--[BUG]-Modify by shaopan.tang 2023-08-22 FP4T-653 show HD for orange -->
         <boolean name="display_hd_audio_property_bool" value="true"/>
         <boolean name="gsm_cdma_calls_can_be_hd_audio" value="true" />
         <boolean name="wifi_calls_can_be_hd_audio" value="true" />
@@ -941,7 +918,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="show_4g_for_lte_data_icon_bool" value="true"/>
         <boolean name="hide_lte_plus_data_icon_bool" value="false"/>
         <boolean name="enhanced_4g_lte_on_by_default_bool" value="true"/>
-        <!-- [BUG]-Modify by shaopan.tang 2022-12-27 [FP4S-808]Hidie 4g calling option for SFR -->
         <boolean name="hide_enhanced_4g_lte_bool" value="true"/>
 
         <!-- wfc settings -->
@@ -1005,7 +981,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="show_4g_for_lte_data_icon_bool" value="true"/>
         <boolean name="hide_lte_plus_data_icon_bool" value="false"/>
         <boolean name="enhanced_4g_lte_on_by_default_bool" value="true"/>
-        <!-- [BUG]-Modify by shaopan.tang 2022-12-27 [FP4S-808]Hidie 4g calling option for SFR -->
         <boolean name="hide_enhanced_4g_lte_bool" value="true"/>
 
         <!-- wfc settings -->
@@ -1179,7 +1154,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="sms_cell_broadcast_enabled" value="true" />
 
         <string-array name="read_only_apn_types_string_array" num="0"/>
-        <!-- [BUG]-Modify by huan.sun [FP4S-985]2G cleanup of few features -->
         <int name="gea_algorithm" value="5"/>
     </carrier_config>
 
@@ -1256,7 +1230,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <boolean name="sms_cell_broadcast_enabled" value="true" />
 
-        <!--[BUG]-Modify by shaopan.tang 2023-08-22 FP4T-653 show HD for orange -->
         <boolean name="display_hd_audio_property_bool" value="true"/>
         <boolean name="gsm_cdma_calls_can_be_hd_audio" value="true" />
         <boolean name="wifi_calls_can_be_hd_audio" value="true" />
@@ -1339,7 +1312,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="show_ims_registration_status_bool" value="true" />
         <boolean name="display_hd_audio_property_bool" value="false"/>
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2023-09-12 FP4T-610 UE stops RingBackTone upon reception of 183 Session Progress -->
         <boolean name="config_ignore_183_session_progress_bool" value="true"/>
 
         <string-array name="bookmarks" num="8">
@@ -1622,7 +1594,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="carrier_wfc_ims_available_bool" value="true" />
         <boolean name="fallback_sms_not_allowed_in_roaming" value="true" />
 
-        <!--[BUG]-Modify by shaopan.tang 2023-08-22 FP4T-653 show HD for orange -->
         <boolean name="display_hd_audio_property_bool" value="true"/>
         <boolean name="gsm_cdma_calls_can_be_hd_audio" value="true" />
         <boolean name="wifi_calls_can_be_hd_audio" value="true" />
@@ -1631,24 +1602,20 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
     </carrier_config>
 
     <carrier_config mcc="226" mnc="03">
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <int name="gea_algorithm" value="5"/>
         <int name="smsToMmsTextThreshold" value="-1"/>
         <boolean name="hide_lte_plus_data_icon_bool" value="false"/>
         <boolean name="display_hd_audio_property_bool" value="false"/>
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2023-09-12 FP4T-610 UE stops RingBackTone upon reception of 183 Session Progress -->
         <boolean name="config_ignore_183_session_progress_bool" value="true"/>
     </carrier_config>
 
     <carrier_config mcc="226" mnc="06">
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <int name="gea_algorithm" value="5"/>
         <int name="smsToMmsTextThreshold" value="-1"/>
         <boolean name="hide_lte_plus_data_icon_bool" value="false"/>
         <boolean name="display_hd_audio_property_bool" value="false"/>
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2023-09-12 FP4T-610 UE stops RingBackTone upon reception of 183 Session Progress -->
         <boolean name="config_ignore_183_session_progress_bool" value="true"/>
     </carrier_config>
 
@@ -1747,17 +1714,14 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <int name="wfc_spn_format_idx_int" value="4"/>
         <int name="wfc_data_spn_format_idx_int" value="4"/>
         <int name="wfc_flight_mode_spn_format_idx_int" value="4"/>
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <int name="gea_algorithm" value="5"/>
         <int name="smsToMmsTextThreshold" value="-1"/>
         <boolean name="sms_ims_enabled" value="true"/>
         <string name="default_vm_number_string">+420603123311</string>
         <boolean name="carrier_supports_ss_over_ut_bool" value="true"/>
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2023-09-12 FP4T-610 UE stops RingBackTone upon reception of 183 Session Progress -->
         <boolean name="config_ignore_183_session_progress_bool" value="true"/>
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2021-08-05 [FP4-1982]LTE indicator following ISD FOR DT -->
         <boolean name="show_4g_for_lte_data_icon_bool" value="false"/>
         <boolean name="show_ims_registration_status_bool" value="true" />
         <boolean name="hide_lte_plus_data_icon_bool" value="false"/>
@@ -1765,7 +1729,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         </string-array>
         <string-array name="preferred_network_mode_values" num="0">
         </string-array>
-        <!--[BUG]-Modify-End by shaopan.tang -->
         <boolean name="display_hd_audio_property_bool" value="false"/>
     </carrier_config>
 
@@ -1784,7 +1747,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
     <carrier_config mcc="231" mnc="01">
         <boolean name="fallback_sms_not_allowed_in_roaming" value="true" />
 
-        <!--[BUG]-Modify by shaopan.tang 2023-08-22 FP4T-653 show HD for orange -->
         <boolean name="display_hd_audio_property_bool" value="true"/>
         <boolean name="gsm_cdma_calls_can_be_hd_audio" value="true" />
         <boolean name="wifi_calls_can_be_hd_audio" value="true" />
@@ -1793,15 +1755,12 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
     </carrier_config>
 
     <carrier_config mcc="231" mnc="02">
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <int name="gea_algorithm" value="5"/>
         <int name="smsToMmsTextThreshold" value="-1"/>
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2021-08-05 [FP4-1982]LTE indicator following ISD FOR DT -->
         <boolean name="hide_lte_plus_data_icon_bool" value="false"/>
         <boolean name="display_hd_audio_property_bool" value="false"/>
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2023-09-12 FP4T-610 UE stops RingBackTone upon reception of 183 Session Progress -->
         <boolean name="config_ignore_183_session_progress_bool" value="true"/>
     </carrier_config>
 
@@ -1825,7 +1784,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- wfc settings -->
         <boolean name="carrier_default_wfc_ims_enabled_bool" value="false"/>
         <boolean name="wfc_toggle_show" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2022-05-28 [FP4-3727]No vowifi icon when vowifi on for A1-AT -->
         <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true"/>
         <string name="wifi_calling_settings_title">WLAN-Anrufe</string>
         <boolean name="carrier_default_wfc_ims_roaming_enabled_bool" value="true"/>
@@ -1857,7 +1815,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- wfc settings -->
         <boolean name="carrier_default_wfc_ims_enabled_bool" value="false"/>
         <boolean name="wfc_toggle_show" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2022-05-28 [FP4-3727]No vowifi icon when vowifi on for A1-AT -->
         <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true"/>
         <string name="wifi_calling_settings_title">WLAN-Anrufe</string>
         <boolean name="carrier_default_wfc_ims_roaming_enabled_bool" value="true"/>
@@ -1909,7 +1866,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="show_ims_registration_status_bool" value="true" />
         <boolean name="sms_ims_enabled" value="true"/>
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2023-09-12 FP4T-610 UE stops RingBackTone upon reception of 183 Session Progress -->
         <boolean name="config_ignore_183_session_progress_bool" value="true"/>
 
         <string-array name="preferred_network_mode_choices" num="0">
@@ -2141,7 +2097,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <boolean name="sms_cell_broadcast_enabled" value="false" />
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2023-09-12 FP4T-610 UE stops RingBackTone upon reception of 183 Session Progress -->
         <boolean name="config_ignore_183_session_progress_bool" value="true"/>
 
         <string-array name="carrier_preinstall"  num="2">
@@ -2291,7 +2246,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- wfc settings -->
         <boolean name="carrier_default_wfc_ims_enabled_bool" value="false"/>
         <boolean name="wfc_toggle_show" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2022-05-28 [FP4-3727]No vowifi icon when vowifi on for A1-AT -->
         <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true"/>
         <string name="wifi_calling_settings_title">WLAN-Anrufe</string>
         <boolean name="carrier_default_wfc_ims_roaming_enabled_bool" value="true"/>
@@ -2323,7 +2277,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- wfc settings -->
         <boolean name="carrier_default_wfc_ims_enabled_bool" value="false"/>
         <boolean name="wfc_toggle_show" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2022-05-28 [FP4-3727]No vowifi icon when vowifi on for A1-AT -->
         <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true"/>
         <string name="wifi_calling_settings_title">WLAN-Anrufe</string>
         <boolean name="carrier_default_wfc_ims_roaming_enabled_bool" value="true"/>
@@ -2525,7 +2478,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
         <boolean name="carrier_ut_provisioning_required_bool" value="false" />
         <boolean name="bluetooth_default_on" value="false"/>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-16 [FP4-3533]GEA2 NOT SUPPORT FOR Vodafone UK -->
         <!-- update modem settings -->
         <int name="gea_algorithm" value="12"/>
 
@@ -2599,7 +2551,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
         <boolean name="carrier_ut_provisioning_required_bool" value="false" />
         <boolean name="bluetooth_default_on" value="false"/>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-16 [FP4-3533]GEA2 NOT SUPPORT FOR Vodafone UK -->
         <!-- update modem settings -->
         <int name="gea_algorithm" value="12"/>
 
@@ -2660,7 +2611,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- cdnr display -->
         <boolean name="enable_carrier_display_name_resolver_bool" value="true"/>
         <int name="spn_display_condition_override_int" value="4"/>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-12 [FP4-3458]GEA2 NOT SUPPORT FOR EE/BT -->
         <int name="gea_algorithm" value="4"/>
         <boolean name="hide_preferred_network_type_bool" value="true" />
     </carrier_config>
@@ -2699,7 +2649,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <int name="spn_display_condition_override_int" value="0"/>
         <boolean name="carrier_name_override_bool" value="true" />
         <string name="carrier_name_string">EE</string>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-12 [FP4-3458]GEA2 NOT SUPPORT FOR EE/BT -->
         <int name="gea_algorithm" value="4"/>
     </carrier_config>
 
@@ -2737,7 +2686,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <int name="spn_display_condition_override_int" value="0"/>
         <boolean name="carrier_name_override_bool" value="true" />
         <string name="carrier_name_string">EE</string>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-12 [FP4-3458]GEA2 NOT SUPPORT FOR EE/BT -->
         <int name="gea_algorithm" value="4"/>
     </carrier_config>
 
@@ -2779,7 +2727,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <int name="spn_display_condition_override_int" value="0"/>
         <boolean name="carrier_name_override_bool" value="true" />
         <string name="carrier_name_string">BT</string>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-12 [FP4-3458]GEA2 NOT SUPPORT FOR EE/BT -->
         <int name="gea_algorithm" value="4"/>
     </carrier_config>
 
@@ -2820,7 +2767,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <int name="spn_display_condition_override_int" value="0"/>
         <boolean name="carrier_name_override_bool" value="true" />
         <string name="carrier_name_string">BT</string>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-12 [FP4-3458]GEA2 NOT SUPPORT FOR EE/BT -->
         <int name="gea_algorithm" value="4"/>
     </carrier_config>
 
@@ -2861,7 +2807,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <int name="spn_display_condition_override_int" value="0"/>
         <boolean name="carrier_name_override_bool" value="true" />
         <string name="carrier_name_string">BT</string>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-12 [FP4-3458]GEA2 NOT SUPPORT FOR EE/BT -->
         <int name="gea_algorithm" value="4"/>
     </carrier_config>
 
@@ -2902,7 +2847,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <int name="spn_display_condition_override_int" value="0"/>
         <boolean name="carrier_name_override_bool" value="true" />
         <string name="carrier_name_string">BT</string>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-12 [FP4-3458]GEA2 NOT SUPPORT FOR EE/BT -->
         <int name="gea_algorithm" value="4"/>
     </carrier_config>
 
@@ -2939,7 +2883,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- cdnr display -->
         <boolean name="enable_carrier_display_name_resolver_bool" value="true"/>
         <int name="spn_display_condition_override_int" value="0"/>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-12 [FP4-3458]GEA2 NOT SUPPORT FOR EE/BT -->
         <int name="gea_algorithm" value="4"/>
         <boolean name="hide_preferred_network_type_bool" value="true" />
     </carrier_config>
@@ -2977,7 +2920,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- cdnr display -->
         <boolean name="enable_carrier_display_name_resolver_bool" value="true"/>
         <int name="spn_display_condition_override_int" value="0"/>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-12 [FP4-3458]GEA2 NOT SUPPORT FOR EE/BT -->
         <int name="gea_algorithm" value="4"/>
         <boolean name="hide_preferred_network_type_bool" value="true" />
     </carrier_config>
@@ -3015,7 +2957,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- cdnr display -->
         <boolean name="enable_carrier_display_name_resolver_bool" value="true"/>
         <int name="spn_display_condition_override_int" value="4"/>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-12 [FP4-3458]GEA2 NOT SUPPORT FOR EE/BT -->
         <int name="gea_algorithm" value="4"/>
         <boolean name="hide_preferred_network_type_bool" value="true" />
     </carrier_config>
@@ -3054,7 +2995,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <int name="spn_display_condition_override_int" value="0"/>
         <boolean name="carrier_name_override_bool" value="true" />
         <string name="carrier_name_string">EE</string>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-12 [FP4-3458]GEA2 NOT SUPPORT FOR EE/BT -->
         <int name="gea_algorithm" value="4"/>
     </carrier_config>
 
@@ -3092,7 +3032,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <int name="spn_display_condition_override_int" value="0"/>
         <boolean name="carrier_name_override_bool" value="true" />
         <string name="carrier_name_string">EE</string>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-12 [FP4-3458]GEA2 NOT SUPPORT FOR EE/BT -->
         <int name="gea_algorithm" value="4"/>
     </carrier_config>
 
@@ -3129,7 +3068,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- cdnr display -->
         <boolean name="enable_carrier_display_name_resolver_bool" value="true"/>
         <int name="spn_display_condition_override_int" value="0"/>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-12 [FP4-3458]GEA2 NOT SUPPORT FOR EE/BT -->
         <int name="gea_algorithm" value="4"/>
         <boolean name="hide_preferred_network_type_bool" value="true" />
     </carrier_config>
@@ -3259,7 +3197,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- cdnr display -->
         <boolean name="enable_carrier_display_name_resolver_bool" value="true"/>
         <int name="spn_display_condition_override_int" value="0"/>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-12 [FP4-3458]GEA2 NOT SUPPORT FOR EE/BT -->
         <int name="gea_algorithm" value="4"/>
         <boolean name="hide_preferred_network_type_bool" value="true" />
     </carrier_config>
@@ -3300,7 +3237,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <int name="carrier_default_wfc_ims_mode_int" value="2"/>
         <!-- ss over ims -->
         <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
-        <!--[BUG]-Modify by shaopan.tang 2022-03-12 [FP4-3458]GEA2 NOT SUPPORT FOR EE/BT -->
         <int name="gea_algorithm" value="4"/>
         <boolean name="hide_preferred_network_type_bool" value="true" />
     </carrier_config>
@@ -3785,21 +3721,17 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="editable_wfc_roaming_mode_bool" value="true" />
         <boolean name="carrier_wfc_supports_ims_preferred_bool" value="true" />
         <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <int name="gea_algorithm" value="5"/>
         <int name="smsToMmsTextThreshold" value="-1"/>
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2021-08-05 [FP4-1982]LTE indicator following ISD FOR DT -->
         <boolean name="show_4g_for_lte_data_icon_bool" value="false"/>
         <boolean name="hide_lte_plus_data_icon_bool" value="true"/>
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2023-09-12 FP4T-610 UE stops RingBackTone upon reception of 183 Session Progress -->
         <boolean name="config_ignore_183_session_progress_bool" value="true"/>
         <string-array name="preferred_network_mode_choices" num="0">
         </string-array>
         <string-array name="preferred_network_mode_values" num="0">
         </string-array>
-        <!--[BUG]-Modify-End by shaopan.tang -->
         <boolean name="display_hd_audio_property_bool" value="false"/>
     </carrier_config>
 
@@ -3808,7 +3740,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="carrier_wfc_ims_available_bool" value="true" />
         <boolean name="fallback_sms_not_allowed_in_roaming" value="true" />
 
-        <!--[BUG]-Modify by shaopan.tang 2023-08-22 FP4T-653 show HD for orange -->
         <boolean name="display_hd_audio_property_bool" value="true"/>
         <boolean name="gsm_cdma_calls_can_be_hd_audio" value="true" />
         <boolean name="wifi_calls_can_be_hd_audio" value="true" />
@@ -3821,7 +3752,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="carrier_wfc_ims_available_bool" value="true" />
         <boolean name="fallback_sms_not_allowed_in_roaming" value="true" />
 
-        <!--[BUG]-Modify by shaopan.tang 2023-08-22 FP4T-653 show HD for orange -->
         <boolean name="display_hd_audio_property_bool" value="true"/>
         <boolean name="gsm_cdma_calls_can_be_hd_audio" value="true" />
         <boolean name="wifi_calls_can_be_hd_audio" value="true" />
@@ -3849,10 +3779,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="carrier_default_data_roaming_enabled_bool" value="false"/>
 
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2021-07-30 [FP4-1982]Show LTE+ instead of 4G fot DT IOT -->
         <boolean name="show_4g_for_lte_data_icon_bool" value="false"/>
         <boolean name="hide_lte_plus_data_icon_bool" value="false"/>
-        <!--[BUG]-Modify-End by shaopan.tang -->
         <boolean name="carrier_wfc_ims_available_bool" value="true" />
         <boolean name="carrier_default_wfc_ims_enabled_bool" value="true"/>
         <boolean name="editable_wfc_roaming_mode_bool" value="false" />
@@ -3884,7 +3812,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="show_ims_registration_status_bool" value="true" />
         <boolean name="sms_ims_enabled" value="true"/>
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2023-09-12 FP4T-610 UE stops RingBackTone upon reception of 183 Session Progress -->
         <boolean name="config_ignore_183_session_progress_bool" value="true"/>
         <string-array name="preferred_network_mode_choices" num="0">
         </string-array>
@@ -3896,7 +3823,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
 
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
 
@@ -3931,7 +3857,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
 
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
 
@@ -3966,7 +3891,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
 
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
 
@@ -4000,7 +3924,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
 
@@ -4034,7 +3957,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
 
@@ -4067,7 +3989,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
          </string-array>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
 
@@ -4101,11 +4022,9 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
 
-    <!--[BUG]-Modify-Begin by shaopan.tang 2023-05-30 FP4S-849 fraenk SIM (congstar subbrand): SIM detection not correctly working -->
     <carrier_config mcc="262" mnc="01" gid1="44" spn="congstar">
         <string name="default_vm_number_string">3311</string>
         <boolean name="smsUsesSimpleCharactersOnly" value="true" />
@@ -4136,7 +4055,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
          </string-array>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
 
@@ -4157,10 +4075,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
          </string-array>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
-    <!--[BUG]-Modify-End by shaopan.tang -->
 
     <!-- Carrier Vodafone DE config in Cid 25-->
     <carrier_config mcc="262" mnc="02">
@@ -4211,7 +4127,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
 
         <boolean name="enabledMMS" value="false"/>
-        <!--[BUG]-Modify by shaopan.tang 2022-03-12 [FP4-3565]Enable GEA4,DISABLE GEA2 FOR Vodafone -->
         <int name="gea_algorithm" value="12"/>
         <boolean name="voicemail_notification_persistent_bool" value="true"/>
 
@@ -4283,7 +4198,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
         <boolean name="sms_cell_broadcast_enabled" value="true" />
 
-        <!--[BUG]-Modify by shaopan.tang 2022-07-08 [FP4-3565]Enable GEA4,DISABLE GEA2 FOR Vodafone -->
         <int name="gea_algorithm" value="12"/>
         <boolean name="voicemail_notification_persistent_bool" value="true"/>
 
@@ -4372,10 +4286,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="volte_roaming" value="true" />
         <boolean name="carrier_default_data_roaming_enabled_bool" value="false"/>
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2021-07-30 [FP4-1982]Show LTE+ instead of 4G fot DT IOT -->
         <boolean name="show_4g_for_lte_data_icon_bool" value="false"/>
         <boolean name="hide_lte_plus_data_icon_bool" value="false"/>
-        <!--[BUG]-Modify-End by shaopan.tang -->
         <boolean name="carrier_wfc_ims_available_bool" value="true" />
         <boolean name="carrier_default_wfc_ims_enabled_bool" value="true"/>
         <boolean name="editable_wfc_roaming_mode_bool" value="false" />
@@ -4407,7 +4319,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="show_ims_registration_status_bool" value="true" />
         <boolean name="sms_ims_enabled" value="true"/>
 
-        <!--[BUG]-Modify-Begin by shaopan.tang 2023-09-12 FP4T-610 UE stops RingBackTone upon reception of 183 Session Progress -->
         <boolean name="config_ignore_183_session_progress_bool" value="true"/>
         <string-array name="preferred_network_mode_choices" num="0">
         </string-array>
@@ -4418,7 +4329,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
 
@@ -4452,7 +4362,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
 
@@ -4485,7 +4394,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
          </string-array>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
 
@@ -4518,7 +4426,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
          </string-array>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
 
@@ -4552,7 +4459,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
 
@@ -4586,7 +4492,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
 
@@ -4620,7 +4525,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
 
@@ -4655,7 +4559,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
-        <!--[BUG]-Modify by shaopan.tang 2023-05-24 FP4S-990 ISD update for DT -->
         <boolean name="sms_cell_broadcast_enabled" value="false" />
     </carrier_config>
 
@@ -6768,7 +6671,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="sms_cell_broadcast_enabled" value="true" />
         <int name="maxMessageSize" value="614400"/>
 
-        <!-- [BUG]-Modify by shaopan.tang 2022-10-24 [FP4S-697]It show "No service" when switch SIMs -->
         <!-- cdnr display -->
         <boolean name="enable_carrier_display_name_resolver_bool" value="true"/>
 
@@ -6797,10 +6699,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         </string-array>
         <boolean name="allow_ussd_via_non_ut_bool" value="true" />
 
-        <!--[BUG]-Modify by shaopan.tang 2024-03-07 FP4T-909 CallForwarding error -->
         <int name="carrier_cfnr_timer_default_int" value="40"/>
 
-        <!--[BUG]-Modify by shaopan.tang 2024-03-18 FP4T-1073 CallBarring error -->
         <boolean name="carrier_cb_deactive_all_support_bool" value="false" />
         <!-- 0 is SERVICE_CLASS_NONE -->
         <int name="call_barring_default_service_class_int" value="0"/>
@@ -6867,10 +6767,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         </string-array>
         <boolean name="allow_ussd_via_non_ut_bool" value="true" />
 
-        <!--[BUG]-Modify by shaopan.tang 2024-03-07 FP4T-909 CallForwarding error -->
         <int name="carrier_cfnr_timer_default_int" value="40"/>
 
-        <!--[BUG]-Modify by shaopan.tang 2024-03-18 FP4T-1073 CallBarring error -->
         <boolean name="carrier_cb_deactive_all_support_bool" value="false" />
         <!-- 0 is SERVICE_CLASS_NONE -->
         <int name="call_barring_default_service_class_int" value="0"/>
@@ -6936,10 +6834,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         </string-array>
         <boolean name="allow_ussd_via_non_ut_bool" value="true" />
 
-        <!--[BUG]-Modify by shaopan.tang 2024-03-07 FP4T-909 CallForwarding error -->
         <int name="carrier_cfnr_timer_default_int" value="40"/>
 
-        <!--[BUG]-Modify by shaopan.tang 2024-03-18 FP4T-1073 CallBarring error -->
         <boolean name="carrier_cb_deactive_all_support_bool" value="false" />
         <!-- 0 is SERVICE_CLASS_NONE -->
         <int name="call_barring_default_service_class_int" value="0"/>
