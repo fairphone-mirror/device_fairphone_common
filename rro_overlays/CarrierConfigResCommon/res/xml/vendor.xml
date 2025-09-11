@@ -1314,18 +1314,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <boolean name="config_ignore_183_session_progress_bool" value="true"/>
 
-        <string-array name="bookmarks" num="8">
-            <item value="TV GO"/>
-            <item value="https://www.tvgo.hu/"/>
-            <item value="[freemail]"/>
-            <item value="http://m.freemail.hu/"/>
-            <item value="Life"/>
-            <item value="http://m.life.hu/"/>
-            <item value="Telekom ajánlatok"/>
-            <item value="http://www.telekom.hu/"/>
-        </string-array>
-        <string name="home_page">http://www.telekom.hu/</string>
-        <string name="bookmarks_folder_name">Telekom</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -1375,12 +1363,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <string name="status_hint_label_wifi_call">HT HR WiFi calling</string>
 
-        <string-array name="bookmarks"  num="2">
-            <item value="tportal"/>
-            <item value="http://m.tportal.hr"/>
-        </string-array>
-        <string name="home_page">http://m.tportal.hr</string>
-        <string name="bookmarks_folder_name">T-Mobile</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -1396,12 +1378,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <string name="status_hint_label_wifi_call">HT HR WiFi calling</string>
 
-        <string-array name="bookmarks"  num="2">
-            <item value="tportal"/>
-            <item value="http://m.tportal.hr"/>
-        </string-array>
-        <string name="home_page">http://m.tportal.hr</string>
-        <string name="bookmarks_folder_name">T-Mobile</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -1417,12 +1393,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <string name="status_hint_label_wifi_call">HT HR WiFi calling</string>
 
-        <string-array name="bookmarks"  num="2">
-            <item value="tportal"/>
-            <item value="http://m.tportal.hr"/>
-        </string-array>
-        <string name="home_page">http://m.tportal.hr</string>
-        <string name="bookmarks_folder_name">T-Mobile</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -1438,12 +1408,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <string name="status_hint_label_wifi_call">HT HR WiFi calling</string>
 
-        <string-array name="bookmarks"  num="2">
-            <item value="tportal"/>
-            <item value="http://m.tportal.hr"/>
-        </string-array>
-        <string name="home_page">http://m.tportal.hr</string>
-        <string name="bookmarks_folder_name">T-Mobile</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -1459,12 +1423,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <string name="status_hint_label_wifi_call">HT HR WiFi calling</string>
 
-        <string-array name="bookmarks"  num="2">
-            <item value="tportal"/>
-            <item value="http://m.tportal.hr"/>
-        </string-array>
-        <string name="home_page">http://m.tportal.hr</string>
-        <string name="bookmarks_folder_name">T-Mobile</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -1479,14 +1437,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <string name="status_hint_label_wifi_call">bonbon WiFi calling</string>
 
-        <string-array name="bookmarks"  num="4">
-            <item value="bonbon Twitter"/>
-            <item value="http://www.twitter.com/mojbonbon"/>
-            <item value="bonbon Facebook"/>
-            <item value="http://www.facebook.com/mojbonbon"/>
-        </string-array>
-        <string name="home_page">http://m.bonbon.hr/</string>
-        <string name="bookmarks_folder_name">bonbon</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -1501,15 +1451,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <string name="status_hint_label_wifi_call">bonbon WiFi calling</string>
 
-
-        <string-array name="bookmarks"  num="4">
-            <item value="bonbon Twitter"/>
-            <item value="http://www.twitter.com/mojbonbon"/>
-            <item value="bonbon Facebook"/>
-            <item value="http://www.facebook.com/mojbonbon"/>
-        </string-array>
-        <string name="home_page">http://m.bonbon.hr/</string>
-        <string name="bookmarks_folder_name">bonbon</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -1524,15 +1465,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <string name="status_hint_label_wifi_call">bonbon WiFi calling</string>
 
-
-        <string-array name="bookmarks"  num="4">
-            <item value="bonbon Twitter"/>
-            <item value="http://www.twitter.com/mojbonbon"/>
-            <item value="bonbon Facebook"/>
-            <item value="http://www.facebook.com/mojbonbon"/>
-        </string-array>
-        <string name="home_page">http://m.bonbon.hr/</string>
-        <string name="bookmarks_folder_name">bonbon</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -1896,24 +1828,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="bookmarks" num="14">
-            <item value="web'n'walk"/>
-            <item value="https://www.magenta.at/wnw/bm2wnw"/>
-            <item value="Downloads"/>
-            <item value="https://www.magenta.at/wnw/bm2downloads"/>
-            <item value="Videos"/>
-            <item value="https://www.magenta.at/wnw/bm2videos"/>
-            <item value="Musik"/>
-            <item value="https://www.magenta.at/wnw/bm2music"/>
-            <item value="Spiele"/>
-            <item value="https://www.magenta.at/wnw/bm2games"/>
-            <item value="Freizeichentöne"/>
-            <item value="https://www.magenta.at/wnw/bm2soundlogo"/>
-            <item value="Infodienste"/>
-            <item value="https://www.magenta.at/wnw/bm2infodienste"/>
-        </string-array>
-        <string name="home_page">http://www.magenta.at/favoriten</string>
-        <string name="bookmarks_folder_name">T</string>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
 
@@ -1932,25 +1846,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableGroupMms" value="false" />
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
-        <string-array name="bookmarks" num="14">
-            <item value="web'n'walk"/>
-            <item value="https://www.magenta.at/wnw/bm2wnw"/>
-            <item value="Downloads"/>
-            <item value="https://www.magenta.at/wnw/bm2downloads"/>
-            <item value="Videos"/>
-            <item value="https://www.magenta.at/wnw/bm2videos"/>
-            <item value="Musik"/>
-            <item value="https://www.magenta.at/wnw/bm2music"/>
-            <item value="Spiele"/>
-            <item value="https://www.magenta.at/wnw/bm2games"/>
-            <item value="Freizeichentöne"/>
-            <item value="https://www.magenta.at/wnw/bm2soundlogo"/>
-            <item value="Infodienste"/>
-            <item value="https://www.magenta.at/wnw/bm2infodienste"/>
-        </string-array>
-
-        <string name="home_page">http://www.magenta.at/favoriten</string>
-        <string name="bookmarks_folder_name">T</string>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
 
@@ -1969,25 +1864,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableGroupMms" value="false" />
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
-        <string-array name="bookmarks" num="14">
-            <item value="web'n'walk"/>
-            <item value="https://www.magenta.at/wnw/bm2wnw"/>
-            <item value="Downloads"/>
-            <item value="https://www.magenta.at/wnw/bm2downloads"/>
-            <item value="Videos"/>
-            <item value="https://www.magenta.at/wnw/bm2videos"/>
-            <item value="Musik"/>
-            <item value="https://www.magenta.at/wnw/bm2music"/>
-            <item value="Spiele"/>
-            <item value="https://www.magenta.at/wnw/bm2games"/>
-            <item value="Freizeichentöne"/>
-            <item value="https://www.magenta.at/wnw/bm2soundlogo"/>
-            <item value="Infodienste"/>
-            <item value="https://www.magenta.at/wnw/bm2infodienste"/>
-        </string-array>
-
-        <string name="home_page">http://www.magenta.at/favoriten</string>
-        <string name="bookmarks_folder_name">T</string>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
 
@@ -2115,24 +1991,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableGroupMms" value="false" />
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
-        <string-array name="bookmarks" num="14">
-            <item value="web'n'walk"/>
-            <item value="https://www.magenta.at/wnw/bm2wnw"/>
-            <item value="Downloads"/>
-            <item value="https://www.magenta.at/wnw/bm2downloads"/>
-            <item value="Videos"/>
-            <item value="https://www.magenta.at/wnw/bm2videos"/>
-            <item value="Musik"/>
-            <item value="https://www.magenta.at/wnw/bm2music"/>
-            <item value="Spiele"/>
-            <item value="https://www.magenta.at/wnw/bm2games"/>
-            <item value="Freizeichentöne"/>
-            <item value="https://www.magenta.at/wnw/bm2soundlogo"/>
-            <item value="Infodienste"/>
-            <item value="https://www.magenta.at/wnw/bm2infodienste"/>
-        </string-array>
-        <string name="home_page">http://www.magenta.at/favoriten</string>
-        <string name="bookmarks_folder_name">T</string>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
 
@@ -2151,24 +2009,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableGroupMms" value="false" />
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
-        <string-array name="bookmarks" num="14">
-            <item value="web'n'walk"/>
-            <item value="https://www.magenta.at/wnw/bm2wnw"/>
-            <item value="Downloads"/>
-            <item value="https://www.magenta.at/wnw/bm2downloads"/>
-            <item value="Videos"/>
-            <item value="https://www.magenta.at/wnw/bm2videos"/>
-            <item value="Musik"/>
-            <item value="https://www.magenta.at/wnw/bm2music"/>
-            <item value="Spiele"/>
-            <item value="https://www.magenta.at/wnw/bm2games"/>
-            <item value="Freizeichentöne"/>
-            <item value="https://www.magenta.at/wnw/bm2soundlogo"/>
-            <item value="Infodienste"/>
-            <item value="https://www.magenta.at/wnw/bm2infodienste"/>
-        </string-array>
-        <string name="home_page">http://www.magenta.at/favoriten</string>
-        <string name="bookmarks_folder_name">T</string>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
         <string-array name="carrier_preinstall"  num="2">
@@ -2186,24 +2026,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableGroupMms" value="false" />
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
-        <string-array name="bookmarks" num="14">
-            <item value="web'n'walk"/>
-            <item value="https://www.magenta.at/wnw/bm2wnw"/>
-            <item value="Downloads"/>
-            <item value="https://www.magenta.at/wnw/bm2downloads"/>
-            <item value="Videos"/>
-            <item value="https://www.magenta.at/wnw/bm2videos"/>
-            <item value="Musik"/>
-            <item value="https://www.magenta.at/wnw/bm2music"/>
-            <item value="Spiele"/>
-            <item value="https://www.magenta.at/wnw/bm2games"/>
-            <item value="Freizeichentöne"/>
-            <item value="https://www.magenta.at/wnw/bm2soundlogo"/>
-            <item value="Infodienste"/>
-            <item value="https://www.magenta.at/wnw/bm2infodienste"/>
-        </string-array>
-        <string name="home_page">http://www.magenta.at/favoriten</string>
-        <string name="bookmarks_folder_name">T</string>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
 
@@ -3835,20 +3657,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="bookmarks" num="10">
-            <item value="Telekom.de"/>
-            <item value="https://www.telekom.de/?wt_mc=rs_z_preinstallationbookmark"/>
-            <item value="Puls Startseite"/>
-            <item value="https://www.telekom.de/favorit"/>
-            <item value="TopApps"/>
-            <item value="http://app.telekom.de/0221/"/>
-            <item value="Hilfe &amp; Service"/>
-            <item value="https://www.telekom.de/hilfe?wt_mc=prce_sz_001 "/>
-            <item value="Telekom hilft Community"/>
-            <item value="https://telekomhilft.telekom.de?wt_mc=prce_sz_001 "/>
-        </string-array>
-        <string name="home_page">https://www.telekom.de/favorit</string>
-        <string name="bookmarks_folder_name">Telekom</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -3869,20 +3677,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="bookmarks" num="10">
-            <item value="Telekom.de"/>
-            <item value="https://www.telekom.de/?wt_mc=rs_z_preinstallationbookmark"/>
-            <item value="Puls Startseite"/>
-            <item value="https://www.telekom.de/favorit"/>
-            <item value="TopApps"/>
-            <item value="http://app.telekom.de/0221/"/>
-            <item value="Hilfe &amp; Service"/>
-            <item value="https://www.telekom.de/hilfe?wt_mc=prce_sz_001 "/>
-            <item value="Telekom hilft Community"/>
-            <item value="https://telekomhilft.telekom.de?wt_mc=prce_sz_001 "/>
-        </string-array>
-        <string name="home_page">https://www.telekom.de/favorit</string>
-        <string name="bookmarks_folder_name">Telekom</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -3903,20 +3697,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="bookmarks" num="10">
-            <item value="Telekom.de"/>
-            <item value="https://www.telekom.de/?wt_mc=rs_z_preinstallationbookmark"/>
-            <item value="Puls Startseite"/>
-            <item value="https://www.telekom.de/favorit"/>
-            <item value="TopApps"/>
-            <item value="http://app.telekom.de/0221/"/>
-            <item value="Hilfe &amp; Service"/>
-            <item value="https://www.telekom.de/hilfe?wt_mc=prce_sz_001 "/>
-            <item value="Telekom hilft Community"/>
-            <item value="https://telekomhilft.telekom.de?wt_mc=prce_sz_001 "/>
-        </string-array>
-        <string name="home_page">https://www.telekom.de/favorit</string>
-        <string name="bookmarks_folder_name">Telekom</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -3936,20 +3716,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="bookmarks" num="10">
-            <item value="Telekom.de"/>
-            <item value="https://www.telekom.de/?wt_mc=rs_z_preinstallationbookmark"/>
-            <item value="Puls Startseite"/>
-            <item value="https://www.telekom.de/favorit"/>
-            <item value="TopApps"/>
-            <item value="http://app.telekom.de/0221/"/>
-            <item value="Hilfe &amp; Service"/>
-            <item value="https://www.telekom.de/hilfe?wt_mc=prce_sz_001 "/>
-            <item value="Telekom hilft Community"/>
-            <item value="https://telekomhilft.telekom.de?wt_mc=prce_sz_001 "/>
-        </string-array>
-        <string name="home_page">https://www.telekom.de/favorit</string>
-        <string name="bookmarks_folder_name">Telekom</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -3969,20 +3735,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="bookmarks" num="10">
-            <item value="Telekom.de"/>
-            <item value="https://www.telekom.de/?wt_mc=rs_z_preinstallationbookmark"/>
-            <item value="Puls Startseite"/>
-            <item value="https://www.telekom.de/favorit"/>
-            <item value="TopApps"/>
-            <item value="http://app.telekom.de/0221/"/>
-            <item value="Hilfe &amp; Service"/>
-            <item value="https://www.telekom.de/hilfe?wt_mc=prce_sz_001 "/>
-            <item value="Telekom hilft Community"/>
-            <item value="https://telekomhilft.telekom.de?wt_mc=prce_sz_001 "/>
-        </string-array>
-        <string name="home_page">https://www.telekom.de/favorit</string>
-        <string name="bookmarks_folder_name">Telekom</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -4001,20 +3753,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="bookmarks" num="10">
-            <item value="Telekom.de"/>
-            <item value="https://www.telekom.de/?wt_mc=rs_z_preinstallationbookmark"/>
-            <item value="Puls Startseite"/>
-            <item value="https://www.telekom.de/favorit"/>
-            <item value="TopApps"/>
-            <item value="http://app.telekom.de/0221/"/>
-            <item value="Hilfe &amp; Service"/>
-            <item value="https://www.telekom.de/hilfe?wt_mc=prce_sz_001 "/>
-            <item value="Telekom hilft Community"/>
-            <item value="https://telekomhilft.telekom.de?wt_mc=prce_sz_001 "/>
-        </string-array>
-        <string name="home_page">https://www.telekom.de/favorit</string>
-         <string name="bookmarks_folder_name">Telekom</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -4039,16 +3777,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="carrier_name_override_bool" value="true"/>
         <string name="carrier_name_string">congstar</string>
 
-        <string-array name="bookmarks" num="6">
-            <item value="congstar.de"/>
-            <item value="https://www.congstar.de"/>
-            <item value="Kundencenter"/>
-            <item value="https://www.congstar.de/meincongstar/"/>
-            <item value="congstar Forum"/>
-            <item value="http://www.congstar-forum.de/"/>
-        </string-array>
-        <string name="home_page">https://www.congstar.de</string>
-        <string name="bookmarks_folder_name">congstar</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -4342,20 +4070,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="bookmarks" num="10">
-            <item value="Telekom.de"/>
-            <item value="https://www.telekom.de/?wt_mc=rs_z_preinstallationbookmark"/>
-            <item value="Puls Startseite"/>
-            <item value="https://www.telekom.de/favorit"/>
-            <item value="TopApps"/>
-            <item value="http://app.telekom.de/0221/"/>
-            <item value="Hilfe &amp; Service"/>
-            <item value="https://www.telekom.de/hilfe?wt_mc=prce_sz_001 "/>
-            <item value="Telekom hilft Community"/>
-            <item value="https://telekomhilft.telekom.de?wt_mc=prce_sz_001 "/>
-        </string-array>
-        <string name="home_page">https://www.telekom.de/favorit</string>
-        <string name="bookmarks_folder_name">Telekom</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -4375,20 +4089,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="bookmarks" num="10">
-            <item value="Telekom.de"/>
-            <item value="https://www.telekom.de/?wt_mc=rs_z_preinstallationbookmark"/>
-            <item value="Puls Startseite"/>
-            <item value="https://www.telekom.de/favorit"/>
-            <item value="TopApps"/>
-            <item value="http://app.telekom.de/0221/"/>
-            <item value="Hilfe &amp; Service"/>
-            <item value="https://www.telekom.de/hilfe?wt_mc=prce_sz_001 "/>
-            <item value="Telekom hilft Community"/>
-            <item value="https://telekomhilft.telekom.de?wt_mc=prce_sz_001 "/>
-        </string-array>
-        <string name="home_page">https://www.telekom.de/favorit</string>
-        <string name="bookmarks_folder_name">Telekom</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -4407,20 +4107,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="bookmarks" num="10">
-            <item value="Telekom.de"/>
-            <item value="https://www.telekom.de/?wt_mc=rs_z_preinstallationbookmark"/>
-            <item value="Puls Startseite"/>
-            <item value="https://www.telekom.de/favorit"/>
-            <item value="TopApps"/>
-            <item value="http://app.telekom.de/0221/"/>
-            <item value="Hilfe &amp; Service"/>
-            <item value="https://www.telekom.de/hilfe?wt_mc=prce_sz_001 "/>
-            <item value="Telekom hilft Community"/>
-            <item value="https://telekomhilft.telekom.de?wt_mc=prce_sz_001 "/>
-        </string-array>
-        <string name="home_page">https://www.telekom.de/favorit</string>
-        <string name="bookmarks_folder_name">Telekom</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -4439,20 +4125,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="bookmarks" num="10">
-            <item value="Telekom.de"/>
-            <item value="https://www.telekom.de/?wt_mc=rs_z_preinstallationbookmark"/>
-            <item value="Puls Startseite"/>
-            <item value="https://www.telekom.de/favorit"/>
-            <item value="TopApps"/>
-            <item value="http://app.telekom.de/0221/"/>
-            <item value="Hilfe &amp; Service"/>
-            <item value="https://www.telekom.de/hilfe?wt_mc=prce_sz_001 "/>
-            <item value="Telekom hilft Community"/>
-            <item value="https://telekomhilft.telekom.de?wt_mc=prce_sz_001 "/>
-        </string-array>
-        <string name="home_page">https://www.telekom.de/favorit</string>
-        <string name="bookmarks_folder_name">Telekom</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -4472,20 +4144,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="bookmarks" num="10">
-            <item value="Telekom.de"/>
-            <item value="https://www.telekom.de/?wt_mc=rs_z_preinstallationbookmark"/>
-            <item value="Puls Startseite"/>
-            <item value="https://www.telekom.de/favorit"/>
-            <item value="TopApps"/>
-            <item value="http://app.telekom.de/0221/"/>
-            <item value="Hilfe &amp; Service"/>
-            <item value="https://www.telekom.de/hilfe?wt_mc=prce_sz_001 "/>
-            <item value="Telekom hilft Community"/>
-            <item value="https://telekomhilft.telekom.de?wt_mc=prce_sz_001 "/>
-        </string-array>
-        <string name="home_page">https://www.telekom.de/favorit</string>
-        <string name="bookmarks_folder_name">Telekom</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -4505,20 +4163,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="bookmarks" num="10">
-            <item value="Telekom.de"/>
-            <item value="https://www.telekom.de/?wt_mc=rs_z_preinstallationbookmark"/>
-            <item value="Puls Startseite"/>
-            <item value="https://www.telekom.de/favorit"/>
-            <item value="TopApps"/>
-            <item value="http://app.telekom.de/0221/"/>
-            <item value="Hilfe &amp; Service"/>
-            <item value="https://www.telekom.de/hilfe?wt_mc=prce_sz_001 "/>
-            <item value="Telekom hilft Community"/>
-            <item value="https://telekomhilft.telekom.de?wt_mc=prce_sz_001 "/>
-        </string-array>
-        <string name="home_page">https://www.telekom.de/favorit</string>
-        <string name="bookmarks_folder_name">Telekom</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
@@ -4543,16 +4187,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="carrier_name_override_bool" value="true"/>
         <string name="carrier_name_string">congstar</string>
 
-        <string-array name="bookmarks" num="6">
-            <item value="congstar.de"/>
-            <item value="https://www.congstar.de"/>
-            <item value="Kundencenter"/>
-            <item value="https://www.congstar.de/meincongstar/"/>
-            <item value="congstar Forum"/>
-            <item value="http://www.congstar-forum.de/"/>
-        </string-array>
-        <string name="home_page">https://www.congstar.de</string>
-        <string name="bookmarks_folder_name">congstar</string>
         <string-array name="carrier_preinstall"  num="2">
             <item value="de.telekom.tsc"/>
             <item value="com.aura.oobe.deutsche"/>
