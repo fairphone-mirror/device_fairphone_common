@@ -484,7 +484,29 @@ $(call inherit-product, vendor/fairphone/common/device-vendor.mk)
 
 
 # Inherit the proprietary setup
-$(call inherit-product, device/fairphone/fp-proprietary/device-vendor.mk)
+# Call this in the end so that flags if required can be utilized.
+ifeq ($(FPx_PROPRIETARY_PATH),)
+FPx_PROPRIETARY_PATH := device/fairphone/fp-proprietary
+endif
+
+EXPECTED_BLOBS_VERSION := 15.4.0
+
+GET_BLOBS_CMD = vendor/fairphone/tools/bin/get_blobs.py --device FP --build-id $(EXPECTED_BLOBS_VERSION) --blobs-dir $(FPx_PROPRIETARY_PATH)
+
+# Check the presence of proprietary blobs
+ifeq ("$(wildcard $(FPx_PROPRIETARY_PATH)/device-vendor.mk)","")
+define BLOBS_INSTRUCTION
+Cannot find FP binary blobs.
+Please run
+  $(GET_BLOBS_CMD)
+and accept the terms of agreement.
+endef
+$(error $(BLOBS_INSTRUCTION))
+endif
+
+# Call this in the end so that flags if required can be utilized.
+$(call inherit-product, $(FPx_PROPRIETARY_PATH)/device-vendor.mk)
+
 
 ###################################################################################
 # Now, Pickup other split product.mk files:
