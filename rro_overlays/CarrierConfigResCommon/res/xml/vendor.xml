@@ -463,9 +463,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <string name="default_vm_number_string">+31624001233</string>
         <boolean name="editable_voicemail_number_setting_bool" value="false"/>
 
-         <string-array name="carrier_preinstall"  num="2">
+         <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
 
         <!-- emergency call over ims -->
@@ -478,9 +477,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <string name="default_vm_number_string">+31624001233</string>
         <boolean name="editable_voicemail_number_setting_bool" value="false"/>
 
-         <string-array name="carrier_preinstall"  num="2">
+         <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
 
         <!-- emergency call over ims -->
@@ -493,9 +491,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <string name="default_vm_number_string">+31624001233</string>
         <boolean name="editable_voicemail_number_setting_bool" value="false"/>
 
-         <string-array name="carrier_preinstall"  num="2">
+         <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
 
         <!-- emergency call over ims -->
@@ -1315,9 +1312,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <boolean name="config_ignore_183_session_progress_bool" value="true"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
 
     </carrier_config>
@@ -1364,9 +1360,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <string name="status_hint_label_wifi_call">HT HR WiFi calling</string>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
     </carrier_config>
 
@@ -1379,9 +1374,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <string name="status_hint_label_wifi_call">HT HR WiFi calling</string>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
     </carrier_config>
 
@@ -1394,9 +1388,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <string name="status_hint_label_wifi_call">HT HR WiFi calling</string>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
     </carrier_config>
 
@@ -1409,9 +1402,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <string name="status_hint_label_wifi_call">HT HR WiFi calling</string>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
     </carrier_config>
 
@@ -1424,9 +1416,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <string name="status_hint_label_wifi_call">HT HR WiFi calling</string>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
     </carrier_config>
 
@@ -1438,9 +1429,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <string name="status_hint_label_wifi_call">bonbon WiFi calling</string>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
     </carrier_config>
 
@@ -1452,9 +1442,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <string name="status_hint_label_wifi_call">bonbon WiFi calling</string>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
     </carrier_config>
 
@@ -1466,9 +1455,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <string name="status_hint_label_wifi_call">bonbon WiFi calling</string>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
     </carrier_config>
 
@@ -1811,9 +1799,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <boolean name="sms_cell_broadcast_enabled" value="false" />
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
 
     </carrier_config>
@@ -1832,9 +1819,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
     </carrier_config>
 
@@ -1850,9 +1836,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
     </carrier_config>
 
@@ -1868,9 +1853,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
     </carrier_config>
 
@@ -1921,9 +1905,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <boolean name="sms_cell_broadcast_enabled" value="false" />
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
 
     </carrier_config>
@@ -1976,9 +1959,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
 
         <boolean name="config_ignore_183_session_progress_bool" value="true"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
     </carrier_config>
 
@@ -1995,9 +1977,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
     </carrier_config>
 
@@ -2012,9 +1993,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
     </carrier_config>
 
@@ -2030,9 +2010,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
         </string-array>
     </carrier_config>
 
@@ -3658,9 +3637,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
 
         <!-- emergency call over ims -->
@@ -3678,9 +3656,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
 
         <!-- emergency call over ims -->
@@ -3698,9 +3675,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
 
         <!-- emergency call over ims -->
@@ -3717,9 +3693,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
 
         <!-- emergency call over ims -->
@@ -3736,9 +3711,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
@@ -3754,9 +3728,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
 
         <!-- emergency call over ims -->
@@ -3778,9 +3751,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="carrier_name_override_bool" value="true"/>
         <string name="carrier_name_string">congstar</string>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
@@ -3798,9 +3770,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <!-- cdnr display -->
         <boolean name="enable_carrier_display_name_resolver_bool" value="false"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
@@ -4071,9 +4042,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
 
         <!-- emergency call over ims -->
@@ -4090,9 +4060,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
@@ -4108,9 +4077,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
         <!-- emergency call over ims -->
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true"/>
@@ -4126,9 +4094,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
 
         <!-- emergency call over ims -->
@@ -4145,9 +4112,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
 
         <!-- emergency call over ims -->
@@ -4164,9 +4130,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSDeliveryReports" value="false"/>
         <boolean name="enableMMSReadReports" value="false"/>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
 
         <!-- emergency call over ims -->
@@ -4188,9 +4153,8 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="carrier_name_override_bool" value="true"/>
         <string name="carrier_name_string">congstar</string>
 
-        <string-array name="carrier_preinstall"  num="2">
+        <string-array name="carrier_preinstall"  num="1">
             <item value="de.telekom.tsc"/>
-            <item value="com.aura.oobe.deutsche"/>
          </string-array>
 
         <!-- emergency call over ims -->
