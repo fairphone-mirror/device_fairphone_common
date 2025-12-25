@@ -2578,7 +2578,7 @@
     <apn apn="data.tre.dk" authtype="1" carrier="3 Internet" class="" mcc="238" mmsc=""
         mmsport="" mmsproxy="" mnc="06" mvno_match_data="" mvno_type="" password="" port=""
         protocol="IP" proxy="" roaming_protocol="IP" server="" type="default,supl"
-        user="" user_editable="true" user_visible="true" />
+        user="" user_editable="true" user_visible="false" />
     <apn apn="data.tre.dk" authtype="1" carrier="3 DK" class="" mcc="238" mmsc="http://mms.3.dk" mmsport="8799"
         mmsproxy="mmsproxy.3.dk" mnc="06" mvno_match_data="" mvno_type=""
         password="" port="" protocol="IP" proxy="" roaming_protocol="IP"
@@ -2592,7 +2592,7 @@
         roaming_protocol="IPV4V6" server="" type="emergency" user="" user_editable="false"
         user_visible="false" />
     <apn apn="ims" carrier="3 DK IMS" mcc="238" mnc="06" protocol="IPV4V6" roaming_protocol="IPV4V6"
-        type="ims" />
+        type="ims" user_visible="false" />
     <apn apn="mms" authtype="1" bearer_bitmask="" carrier="MMS" class="" mcc="238" mmsc="http://mmsc.tdc.dk:8002" mmsport="8080"
         mmsproxy="inetproxy.tdc.dk" mnc="10" mvno_match_data="" mvno_type="" password=""
         port="" protocol="IP" proxy="" roaming_protocol="IP" server=""
