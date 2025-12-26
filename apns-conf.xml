@@ -2580,7 +2580,7 @@
         protocol="IP" proxy="" roaming_protocol="IP" server="" type="default,supl"
         user="" user_editable="true" user_visible="true" />
     <apn apn="data.tre.dk" authtype="1" carrier="3 DK" class="" mcc="238" mmsc="http://mms.3.dk" mmsport="8799"
-        mmsproxy="172.16.53.12" mnc="06" mvno_match_data="" mvno_type=""
+        mmsproxy="mmsproxy.3.dk" mnc="06" mvno_match_data="" mvno_type=""
         password="" port="" protocol="IP" proxy="" roaming_protocol="IP"
         server="" type="default,mms,supl" user="" user_editable="true" user_visible="true" />
     <apn apn="services" carrier="HOS" class="" mcc="238" mmsc="" mmsport="" mmsproxy="" mnc="06"
