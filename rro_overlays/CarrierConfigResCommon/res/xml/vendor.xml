@@ -3749,7 +3749,7 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <!-- cdnr display -->
         <boolean name="enable_carrier_display_name_resolver_bool" value="true"/>
-        <int name="spn_display_condition_override_int" value="8"/>
+        <int name="spn_display_condition_override_int" value="2"/>
         <boolean name="carrier_name_override_bool" value="true"/>
         <string name="carrier_name_string">congstar</string>
 
@@ -4151,7 +4151,7 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="enableMMSReadReports" value="false"/>
         <!-- cdnr display -->
         <boolean name="enable_carrier_display_name_resolver_bool" value="true"/>
-        <int name="spn_display_condition_override_int" value="8"/>
+        <int name="spn_display_condition_override_int" value="2"/>
         <boolean name="carrier_name_override_bool" value="true"/>
         <string name="carrier_name_string">congstar</string>
 
