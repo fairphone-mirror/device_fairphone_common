@@ -163,6 +163,15 @@ PRODUCT_PACKAGES += \
 PRODUCT_SYSTEM_PROPERTIES += ro.launcher.blur.appLaunch=0
 
 
+# Dex props
+PRODUCT_SYSTEM_PROPERTIES += \
+    dalvik.vm.restore-dex2oat-threads=2 \
+    dalvik.vm.restore-dex2oat-cpu-set=0,1 \
+    dalvik.vm.background-dex2oat-threads=2 \
+    dalvik.vm.background-dex2oat-cpu-set=0,1 \
+    dalvik.vm.dex2oat-threads=2 \
+    dalvik.vm.dex2oat-cpu-set=0,1
+
 # Fairphone Charger
 PRODUCT_PACKAGES += \
     fairphone_charger_animation
