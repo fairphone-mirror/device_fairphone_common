@@ -489,7 +489,7 @@ ifeq ($(FPx_PROPRIETARY_PATH),)
 FPx_PROPRIETARY_PATH := device/fairphone/fp-proprietary
 endif
 
-EXPECTED_BLOBS_VERSION := 15.4.0
+EXPECTED_BLOBS_VERSION := 15.16.0
 
 GET_BLOBS_CMD = vendor/fairphone/tools/bin/get_blobs.py --device FP --build-id $(EXPECTED_BLOBS_VERSION) --blobs-dir $(FPx_PROPRIETARY_PATH)
 
