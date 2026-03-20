@@ -3307,11 +3307,11 @@
         mmsproxy="" mnc="01" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IPV4V6"
         server="" type="ims" user="" user_editable="true" user_visible="false" />
-    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="262" mmsc="http://mms.t-mobile.de/servlets/mms"
-        mmsport="8008" mmsproxy="mmsproxy.telekom.de" mnc="01" mvno_match_data=""
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="262" mmsc=""
+        mmsport="" mmsproxy="" mnc="01" mvno_match_data=""
         mvno_type="" password="telekom" port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IP"
-        server="" type="mms,xcap" user="telekom" user_editable="false" user_visible="false" />
+        server="" type="xcap" user="telekom" user_editable="false" user_visible="false" />
     <apn apn="internet.v6.telekom" authtype="1" carrier="Internet" class=""
         mcc="262" mmsc="" mmsport="" mmsproxy="" mnc="01" mvno_match_data="44" mvno_type="gid" password="telekom"
         port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
@@ -3320,16 +3320,16 @@
         mcc="262" mmsc="" mmsport="" mmsproxy="" mnc="06" mvno_match_data="44" mvno_type="gid" password="telekom"
         port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
         server="" type="default,supl,ia" user="telekom" user_editable="true" user_visible="true" />
-    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="262" mmsc="http://mms.t-mobile.de/servlets/mms"
-        mmsport="8008" mmsproxy="mmsproxy.telekom.de" mnc="06" mvno_match_data="44"
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="262" mmsc=""
+        mmsport="" mmsproxy="" mnc="06" mvno_match_data="44"
         mvno_type="gid" password="telekom" port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IP"
-        server="" type="mms,xcap" user="telekom" user_editable="false" user_visible="false" />
-    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="262" mmsc="http://mms.t-mobile.de/servlets/mms"
-        mmsport="8008" mmsproxy="mmsproxy.telekom.de" mnc="01" mvno_match_data="44"
+        server="" type="xcap" user="telekom" user_editable="false" user_visible="false" />
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="262" mmsc=""
+        mmsport="" mmsproxy="" mnc="01" mvno_match_data="44"
         mvno_type="gid" password="telekom" port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IP"
-        server="" type="mms,xcap" user="telekom" user_editable="false" user_visible="false" />
+        server="" type="xcap" user="telekom" user_editable="false" user_visible="false" />
     <apn apn="ims" carrier="Telekom Deutschland" mcc="262" mnc="01" protocol="IPV4V6" roaming_protocol="IPV4V6"
         type="ims" />
     <apn apn="web.vodafone.de" authtype="3" carrier="VF DE Web" class="" mcc="262" mmsc=""
@@ -3363,11 +3363,11 @@
         mmsproxy="" mnc="06" mvno_match_data="" mvno_type="" password="" port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IPV4V6"
         server="" type="ims" user="" user_editable="true" user_visible="false" />
-    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="262" mmsc="http://mms.t-mobile.de/servlets/mms"
-        mmsport="8008" mmsproxy="mmsproxy.telekom.de" mnc="06" mvno_match_data=""
+    <apn apn="hos" authtype="1" carrier="HOS" class="" mcc="262" mmsc=""
+        mmsport="" mmsproxy="" mnc="06" mvno_match_data=""
         mvno_type="" password="telekom" port="" protocol="IPV4V6"
         proxy="" roaming_protocol="IP"
-        server="" type="mms,xcap" user="telekom" user_editable="false" user_visible="false" />
+        server="" type="xcap" user="telekom" user_editable="false" user_visible="false" />
     <apn apn="internet.v6.telekom" authtype="1" carrier="Internet" class=""
         mcc="262" mmsc="" mmsport="" mmsproxy="" mnc="06" mvno_match_data="" mvno_type=""
         password="telekom" port="" protocol="IPV4V6" proxy="" roaming_protocol="IP"
