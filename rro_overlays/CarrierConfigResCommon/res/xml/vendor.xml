@@ -964,7 +964,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="display_hd_audio_property_bool" value="true"/>
         <boolean name="gsm_cdma_calls_can_be_hd_audio" value="true"/>
         <boolean name="call_barring_visibility_bool" value="false"/>
-        <string name="home_page">http://m.sfr.re</string>
     </carrier_config>
 
     <!-- Carrier SFR-->
@@ -1027,7 +1026,6 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.-->
         <boolean name="display_hd_audio_property_bool" value="true"/>
         <boolean name="gsm_cdma_calls_can_be_hd_audio" value="true"/>
         <boolean name="call_barring_visibility_bool" value="false"/>
-        <string name="home_page">http://m.sfr.re</string>
     </carrier_config>
 
     <carrier_config mcc="208" mnc="11">
